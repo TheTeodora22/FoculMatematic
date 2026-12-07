@@ -123,7 +123,7 @@ jobs:
       - name: Start image and verify HTTP readiness
         run: |
           docker run -d --name focul-smoke -p 127.0.0.1:8000:8000 -e DEBUG=False -e SECRET_KEY=ci-only-key-for-container-at-least-thirty-two-characters -e ALLOWED_HOSTS=127.0.0.1 -e SECURE_SSL_REDIRECT=False focul-ci:${{ github.sha }}
-          curl --fail --retry 20 --retry-delay 2 --retry-connrefused http://127.0.0.1:8000/health/ready/
+          curl --fail --max-time 5 --retry 20 --retry-delay 2 --retry-all-errors --retry-max-time 60 http://127.0.0.1:8000/health/ready/
           curl --fail http://127.0.0.1:8000/ > /dev/null
       - name: Container logs
         if: failure()
