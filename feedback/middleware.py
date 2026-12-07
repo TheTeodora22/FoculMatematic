@@ -20,8 +20,9 @@ class ErrorCaptureMiddleware:
             return None
 
         try:
+            route = getattr(getattr(request, 'resolver_match', None), 'route', 'unresolved')
             report = create_server_report(
-                page_url=request.path,
+                page_url='/' + route,
                 user_agent=request.META.get("HTTP_USER_AGENT", ""),
                 exception_type=type(exception).__name__,
                 traceback_text='\n'.join(f'{frame.name}:{frame.lineno}' for frame in traceback.extract_tb(exception.__traceback__)),

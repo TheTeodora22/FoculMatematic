@@ -65,7 +65,7 @@ https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-ima
 
 `check` și detectarea migrărilor lipsă trec. Cele 30 de șabloane se compilează,
 sintaxa celor 12 fișiere JavaScript este validă și cele 99 de teste Node trec.
-Suita backend rulează 197 de teste pe SQLite, cu cele 3 teste de concurență
+Suita backend rulează 198 de teste pe SQLite, cu cele 3 teste de concurență
 omise explicit până la rularea PostgreSQL. Cele 2 teste reale de browser trec.
 Cele 84 de regresii
 frontend trec și ele. Problemele detectate inițial au fost corectate: reluarea

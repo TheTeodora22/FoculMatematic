@@ -61,7 +61,7 @@ asupra domeniului. Reverse proxy-ul trebuie să gestioneze corect header-ele HTT
 - [x] `/health/live/` verifică procesul; `/health/ready/` verifică baza și întoarce 503 la indisponibilitate. Ambele sunt publice, fără cache sau detalii interne.
 - [x] ID generat pentru fiecare cerere în `X-Request-ID` și loguri; valorile trimise de client nu sunt considerate de încredere.
 - [x] Raportarea erorilor nu înlocuiește excepția originală dacă baza este indisponibilă.
-- [x] Rapoartele server păstrează tipul și pozițiile din cod, fără mesajul excepției sau query string. Logurile HTTP sunt sanitizate.
+- [x] Rapoartele server păstrează tipul, pozițiile din cod și șablonul rutei, fără mesajul excepției, tokenuri din URL sau query string. Logurile HTTP sunt sanitizate.
 - [x] Eșecurile salvării sunt raportate cu metadate limitate: tip, ID întrebare, ID cerere; fără răspunsuri sau texte arbitrare.
 - [x] Raportările client și notificările repetitive sunt limitate în cache.
 - [x] Backup SQLite consistent inclusiv în WAL; PostgreSQL folosește baza conexiunii Django, inclusiv în teste.

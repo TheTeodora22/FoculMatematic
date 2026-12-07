@@ -32,6 +32,15 @@ class ObservabilityTests(TestCase):
         with patch('feedback.middleware.create_server_report', side_effect=RuntimeError('database unavailable')):
             self.assertIsNone(ErrorCaptureMiddleware(lambda request: None).process_exception(request, ValueError('secret')))
 
+    def test_server_reports_store_route_pattern_without_reset_tokens(self):
+        from types import SimpleNamespace
+        request = RequestFactory().get('/accounts/reset/private-user/private-token/?password=secret')
+        request.resolver_match = SimpleNamespace(route='accounts/reset/<uidb64>/<token>/')
+        ErrorCaptureMiddleware(lambda request: None).process_exception(request, ValueError('private-token'))
+        report = ErrorReport.objects.get()
+        self.assertEqual(report.page_url, '/accounts/reset/<uidb64>/<token>/')
+        self.assertNotIn('private-token', report.traceback)
+
     @override_settings(FEEDBACK_NOTIFY_EMAIL='alerts@example.invalid')
     def test_duplicate_server_notifications_are_limited(self):
         report = ErrorReport.objects.create(kind='server', page_url='/fixture/', exception_type='Example')
