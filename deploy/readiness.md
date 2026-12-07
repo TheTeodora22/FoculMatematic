@@ -15,7 +15,7 @@ testarea pe dispozitive fizice rămân verificări distincte.
 - [x] Test HTTP al containerului: readiness și pagina de start, cu bază temporară migrată.
 - [x] Dovadă că eșecul oprește livrarea: rularea inițială GitHub #5 a eșuat la backend, Quality gate a eșuat și deliver a fost omis.
 - [x] Verificările aplicației confirmate pe GitHub: SQLite, PostgreSQL, browser, frontend, audit și Docker; rularea #14.
-- [ ] Publicarea imaginii exacte în GHCR confirmată după integrarea în `deploy`.
+- [x] Publicarea imaginii exacte în GHCR confirmată după integrarea în `deploy`; rularea #32 a trecut inclusiv jobul `deliver`.
 - [x] Activare Dependabot: PR #3, verificat și integrat, adaugă doar configurația pe ramura implicită `main`; actualizările țintesc `deploy`.
 
 ## 2. Identitate și import de conținut
@@ -99,6 +99,11 @@ Nu este configurat un server de producție. Nu certificăm o lansare pe baza
 testelor locale sau a simplei existențe a unei imagini Docker.
 
 ## Dovezi
+
+- Flux complet, inclusiv publicare: https://github.com/TheTeodora22/FoculMatematic/actions/runs/47820334682
+- Imagine verificată: `ghcr.io/theteodora22/foculmatematic:0dfe1279aaf2869ed9a3cd24bce4aca9d1622696`.
+- Digest publicat: `sha256:4ecd45e02da1c5f821051ea8315a1eeb45d4edfb20f8b1728ddb6ddf66749fe4`.
+- Ultima suită backend: 198 de teste pe SQLite și PostgreSQL; verificările specifice fiecărui motor sunt omise numai pe celălalt motor. Cele 2 teste de browser trec separat.
 
 - PR implementare: https://github.com/TheTeodora22/FoculMatematic/pull/2
 - PR activare Dependabot pe ramura implicită: https://github.com/TheTeodora22/FoculMatematic/pull/3
