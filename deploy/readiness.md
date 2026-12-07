@@ -14,9 +14,9 @@ testarea pe dispozitive fizice rămân verificări distincte.
 - [x] Teste SQLite/PostgreSQL, browser, catalog, frontend, Docker și audit ca dependențe ale Quality gate.
 - [x] Test HTTP al containerului: readiness și pagina de start, cu bază temporară migrată.
 - [x] Dovadă că eșecul oprește livrarea: rularea inițială GitHub #5 a eșuat la backend, Quality gate a eșuat și deliver a fost omis.
-- [ ] Rularea completă a versiunii noi în GitHub confirmată verde.
+- [x] Verificările aplicației confirmate pe GitHub: SQLite, PostgreSQL, browser, frontend, audit și Docker; rularea #14.
 - [ ] Publicarea imaginii exacte în GHCR confirmată după integrarea în `deploy`.
-- [ ] Activare Dependabot: fișierul `.github/dependabot.yml` trebuie să existe și pe ramura implicită `main`; PR-urile de actualizare țintesc `deploy`.
+- [x] Activare Dependabot: PR #3, verificat și integrat, adaugă doar configurația pe ramura implicită `main`; actualizările țintesc `deploy`.
 
 ## 2. Identitate și import de conținut
 
@@ -97,3 +97,12 @@ de consolă. Aceste limite trebuie rezolvate în configurarea găzduirii.
 
 Nu este configurat un server de producție. Nu certificăm o lansare pe baza
 testelor locale sau a simplei existențe a unei imagini Docker.
+
+## Dovezi
+
+- PR implementare: https://github.com/TheTeodora22/FoculMatematic/pull/2
+- PR activare Dependabot pe ramura implicită: https://github.com/TheTeodora22/FoculMatematic/pull/3
+- Rularea GitHub #9 a confirmat PostgreSQL: 197 de teste, succes, cu testul specific WAL SQLite omis; testele de concurență și restaurare au rulat efectiv.
+- Rularea #14 a confirmat și testul HTTP al containerului după corectarea reîncercărilor pentru resetarea TCP de la pornire.
+- Browser local: Edge headless, desktop 1365×900 și viewport 390×844; Chromium pe runner. Este o verificare de viewport, nu o certificare Safari/iPhone fizic.
+- Local: 99 de teste Node, 84 de regresii frontend și 13.738 de randări de catalog.
