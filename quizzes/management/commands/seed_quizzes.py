@@ -1,4 +1,6 @@
 from django.core.management.base import BaseCommand, CommandError
+from django.db import transaction
+from quizzes.models import Quiz, Question, AnswerOption
 
 from quizzes.seed_loader import SeedValidationError, load_all_quizzes, quizzes_data_dir
 
@@ -10,6 +12,7 @@ class Command(BaseCommand):
     )
 
     def add_arguments(self, parser):
+        parser.add_argument('--dry-run', action='store_true', help='Simulează importul și anulează toate scrierile.')
         parser.add_argument(
             "--file",
             help=(
@@ -18,7 +21,10 @@ class Command(BaseCommand):
             ),
         )
 
+    @transaction.atomic
     def handle(self, *args, **options):
+        before = {model.__name__: {row['id']: row for row in model.all_objects.values()}
+                  for model in (Quiz, Question, AnswerOption)} if options['dry_run'] else {}
         data_dir = quizzes_data_dir()
         if not data_dir.exists():
             raise CommandError(
@@ -63,3 +69,14 @@ class Command(BaseCommand):
                 f"Gata: {created_count} noi, {updated_count} actualizate."
             )
         )
+        if options['dry_run']:
+            for model in (Quiz, Question, AnswerOption):
+                previous = before[model.__name__]
+                current = {row['id']: row for row in model.all_objects.values()}
+                created = len(current.keys() - previous.keys())
+                archived = sum(not previous.get(pk, {}).get('is_archived', False) and row['is_archived']
+                               for pk, row in current.items())
+                updated = sum(pk in previous and row != previous[pk] for pk, row in current.items())
+                self.stdout.write(f'{model.__name__}: create={created}, update={updated}, archive={archived}')
+            transaction.set_rollback(True)
+            self.stdout.write('DRY RUN: toate scrierile au fost anulate (secvențele PostgreSQL pot avansa).')

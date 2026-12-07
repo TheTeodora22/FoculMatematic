@@ -61,6 +61,7 @@ INSTALLED_APPS = [
 ]
 
 MIDDLEWARE = [
+    "FoculMatematicProiect.observability.RequestIdMiddleware",
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "corsheaders.middleware.CorsMiddleware",
@@ -156,6 +157,11 @@ SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 if not DEBUG:
     SESSION_COOKIE_SECURE = True
     CSRF_COOKIE_SECURE = True
+    SECURE_SSL_REDIRECT = os.getenv('SECURE_SSL_REDIRECT', 'True') == 'True'
+    SECURE_HSTS_SECONDS = int(os.getenv('SECURE_HSTS_SECONDS', '3600'))
+    SECURE_HSTS_INCLUDE_SUBDOMAINS = os.getenv('SECURE_HSTS_INCLUDE_SUBDOMAINS', 'False') == 'True'
+    SECURE_HSTS_PRELOAD = os.getenv('SECURE_HSTS_PRELOAD', 'False') == 'True'
+    SECURE_REDIRECT_EXEMPT = [r'^health/(live|ready)/$']
 
 CORS_ALLOWED_ORIGINS = [
     o.strip()
@@ -200,18 +206,21 @@ LOGS_DIR.mkdir(exist_ok=True)
 LOGGING = {
     "version": 1,
     "disable_existing_loggers": False,
+    "filters": {'request_id': {'()': 'FoculMatematicProiect.observability.RequestIdFilter'}},
     "formatters": {
         "verbose": {
-            "format": "{levelname} {asctime} {module} {message}",
+            "format": "{levelname} {asctime} {module} request_id={request_id} {message}",
             "style": "{",
         },
     },
     "handlers": {
         "console": {
+            "filters": ['request_id'],
             "class": "logging.StreamHandler",
             "formatter": "verbose",
         },
         "file": {
+            "filters": ['request_id'],
             "class": "logging.FileHandler",
             "filename": LOGS_DIR / "django.log",
             "formatter": "verbose",

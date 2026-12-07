@@ -1,5 +1,16 @@
 import json
 
+
+def public_answers(question, answer):
+    if question.question_type not in {'factor_match', 'power_match', 'base_match'}:
+        return answer
+    from .public_config import config
+    values = json.loads(answer['values'])
+    choices = config(question)['match_choices']
+    pairs = question.interactive_data['pairs']
+    return {'values': json.dumps({key: str(choices.index(pairs[int(value)]['right']))
+                                  for key, value in values.items()})}
+
 from django.contrib.auth.models import User
 from django.test import Client, TestCase
 from django.urls import reverse
@@ -395,7 +406,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -469,7 +480,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -510,7 +521,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -565,7 +576,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, "values": json.dumps(values)},
+                    {"question_id": question.id, **public_answers(question, {"values": json.dumps(values)})},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -626,7 +637,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -661,7 +672,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -691,7 +702,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -714,7 +725,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
         for index, (question_type, interactive, answer) in enumerate(cases):
             with self.subTest(question_type=question_type):
                 question = Question.objects.create(quiz=self.topic, text=f"Împărțire interactivă {index}", question_type=question_type, format_tag=Question.FORMAT_INTERACTIVE, interactive_data=interactive)
-                response = self.client.post(reverse("training_submit", args=[self.topic.pk]), {"question_id": question.id, **answer})
+                response = self.client.post(reverse("training_submit", args=[self.topic.pk]), {"question_id": question.id, **public_answers(question, answer)})
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
 
@@ -810,7 +821,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])
@@ -884,7 +895,7 @@ class TrainingTests(TopicModeTestMixin, TestCase):
                 )
                 response = self.client.post(
                     reverse("training_submit", args=[self.topic.pk]),
-                    {"question_id": question.id, **answer},
+                    {"question_id": question.id, **public_answers(question, answer)},
                 )
                 self.assertEqual(response.status_code, 200)
                 self.assertTrue(response.json()["is_correct"])

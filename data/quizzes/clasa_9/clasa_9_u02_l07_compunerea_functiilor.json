@@ -12,19 +12,23 @@
       "options": [
         {
           "text": "4/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "aaff2cf8-62c1-4b47-8a1b-f2d0838b2100"
         },
         {
           "text": "1/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d532f082-2c30-4957-9040-6a5ffd125f6d"
         },
         {
           "text": "7/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "828c2e4e-abfd-4700-b972-73e7ed20f2dd"
         },
         {
           "text": "10/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6fce757a-1c19-44b5-be7b-3ff5f521e87e"
         }
       ],
       "catalog": {
@@ -33,7 +37,8 @@
         "type_name": "Compunere de funcții inverse cu radicali",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7773e7ed-49d7-4a87-a7e6-b6e5de2562a7"
     },
     {
       "text": "Fie f(x)=2x+1, g(x)=x−1, ambele pe ℝ. Care este formula lui f∘g?",
@@ -44,19 +49,23 @@
       "options": [
         {
           "text": "(f∘g)(x)=2x+1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5dd06222-d84f-4dfb-8bb4-b846474f31cf"
         },
         {
           "text": "(f∘g)(x)=2x−1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a71a77ef-46ff-4e5a-b467-fd5144fc9aa6"
         },
         {
           "text": "(f∘g)(x)=2x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "655fa8a8-98be-45bf-9951-cfec7fa8c007"
         },
         {
           "text": "(f∘g)(x)=2x−2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eea439e5-6867-495a-994b-f0225bcf8c76"
         }
       ],
       "catalog": {
@@ -65,7 +74,8 @@
         "type_name": "Compunerea funcțiilor explicite",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "156b27f8-6ce0-4e6a-bdce-f7029fa7ecfd"
     },
     {
       "text": "Fie f(x)=|x| și g(x)=x−1, pe ℝ. Calculați (f∘g)(−2)−(g∘f)(−2).",
@@ -76,19 +86,23 @@
       "options": [
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bcf17ead-99b7-4e13-af49-8a398750ecfb"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aaf0ba1b-976a-42ed-9dd2-f11b2949ad22"
         },
         {
           "text": "2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c01b1931-bec6-45de-85aa-9b4190b45935"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "696499c6-67f5-4608-8a44-369fca3c22b1"
         }
       ],
       "catalog": {
@@ -97,7 +111,8 @@
         "type_name": "Compunerea cu module",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6d82f907-41bc-4b11-ae07-c64d21478dbe"
     },
     {
       "text": "Pe ℕ={0,1,…}, f(n) este ultima cifră a lui 3ⁿ, iar g(n) ultima cifră a lui 2ⁿ. Calculați (f∘g)(4).",
@@ -108,19 +123,23 @@
       "options": [
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b2ab4fb-f8ba-4870-9f55-cd7917807941"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b51740fa-ad37-48fd-981a-6b58418d1c38"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "425ecd5c-7d95-40c0-81b2-c496e5b540ae"
         },
         {
           "text": "9",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a7055a12-4228-4a11-b1b5-7cccdbf83c44"
         }
       ],
       "catalog": {
@@ -129,7 +148,8 @@
         "type_name": "Compunerea funcțiilor aritmetice",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5ca9ba0a-185a-4d49-8a58-f7c37290b4e6"
     },
     {
       "text": "Fie \\(f(t)=\\begin{cases}t^2,&t<0\\\\t+1,&t\\ge0\\end{cases}\\), t∈ℝ, și g(x)=x−1. Care este f∘g?",
@@ -140,19 +160,23 @@
       "options": [
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-1)^2,&x<1\\\\x-1+1,&x\\ge 1\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5cfd51d6-1a39-4f29-9809-00c17b5811ad"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-1)^2,&x<0\\\\x-1+1,&x\\ge0\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f20db453-3534-44bf-89ed-5a8bcc28c302"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-1)^2,&x\\le 1\\\\x-1+1,&x>1\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f0658e25-76d7-40dd-a80c-750655d63e7f"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}x^2-1,&x<1\\\\x-1+1,&x\\ge 1\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b87b9ff3-53cb-4483-b4e2-498d18e73ec8"
         }
       ],
       "catalog": {
@@ -161,7 +185,8 @@
         "type_name": "Compunerea funcțiilor pe ramuri",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "af01a93c-726a-4230-8ce3-1c68bf033d8d"
     },
     {
       "text": "Fie f(x)=2x+1 și g(x)=2x+a, x∈ℝ. Pentru ce a avem f∘g=g∘f?",
@@ -172,19 +197,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d1e15e40-bb47-427b-960a-04e608606626"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e543d528-f067-4e66-a515-53f6971ffba2"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d0344505-876b-43b3-b19b-4c69c92e2a3b"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b5a46431-d661-4186-ae88-c9938b07abde"
         }
       ],
       "catalog": {
@@ -193,7 +222,8 @@
         "type_name": "Comutarea compunerilor",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b72fe134-b11c-4b4c-be8e-95c9d103e75a"
     },
     {
       "text": "Fie f(x)=2x+1, x∈ℝ. Calculați f aplicată succesiv de 3 ori argumentului 1. Iterarea înseamnă compunere, nu ridicare la putere.",
@@ -204,19 +234,23 @@
       "options": [
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6ff78ede-0fbd-4195-b327-f4c97bb6c27d"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b95c5814-1410-4e14-970f-7e68947cc9f4"
         },
         {
           "text": "15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2e9b3ca9-698e-4279-986d-1a6610eba344"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "98739dd6-23dc-4bf4-b9ba-8cda9ff7c54a"
         }
       ],
       "catalog": {
@@ -225,7 +259,8 @@
         "type_name": "Iterarea unei funcții afine",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e531b335-e731-496c-b030-ff8fed0cb55e"
     },
     {
       "text": "Există o funcție monotonă f:ℝ→ℝ care satisface f(f(x))=−x+1 pentru orice x?",
@@ -236,19 +271,23 @@
       "options": [
         {
           "text": "Da, f(x)=−x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0659e507-78a0-459c-8452-ac4a1932315e"
         },
         {
           "text": "Da, f(x)=x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b75ea58d-2f29-48e2-a3c9-f7f5ac3fe8d8"
         },
         {
           "text": "Da, orice funcție constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "442d7c0d-6d3f-4bb6-82c0-624ed01063c0"
         },
         {
           "text": "Nu, compunerea f∘f ar fi ne-descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ab1e231e-67c0-498b-a03b-c47ff53de4dd"
         }
       ],
       "catalog": {
@@ -257,7 +296,8 @@
         "type_name": "Imposibilitate prin monotonie a compunerii",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "93d8bc4e-bda2-4524-9218-5e6da41ee34a"
     },
     {
       "text": "Dacă f,g:ℝ→ℝ sunt strict descrescătoare, ce monotonie are h(x)=f(g(x))+1?",
@@ -268,19 +308,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "259927d3-3491-4d75-9335-cb1419413151"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c0793259-9d20-4770-bec0-3e908e0b39fc"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "febc0d94-4d37-4a8e-8ded-153e8767bb75"
         },
         {
           "text": "Obligatoriu nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8be2a0d8-afd2-43a5-be51-95406f4c5274"
         }
       ],
       "catalog": {
@@ -289,7 +333,8 @@
         "type_name": "Monotonia compunerii",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "597f7377-907c-4993-b54f-9c514b61f509"
     },
     {
       "text": "Funcțiile f,g:ℝ→ℝ sunt impare și satisfac f(2)=2, g(2)=2. Ce paritate are h=f∘g?",
@@ -300,19 +345,23 @@
       "options": [
         {
           "text": "Pară, dar nu impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6a1308a1-4f47-43b2-8796-7ea651cb72ae"
         },
         {
           "text": "Impară, dar nu pară",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d8e1a80d-9695-4ade-b8a5-acc3ab82818e"
         },
         {
           "text": "Atât pară, cât și impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "da495eb0-a5d4-4129-941d-f3c952784797"
         },
         {
           "text": "Nici pară, nici impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "66d01942-3ae8-4212-a99b-9c06049bd572"
         }
       ],
       "catalog": {
@@ -321,7 +370,8 @@
         "type_name": "Paritatea compunerii",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "24e4f5ca-5e79-424e-8845-a02b2715d6e3"
     },
     {
       "text": "Definim f:ℝ→ℝ prin f(x)=x dacă x∈ℚ și f(x)=2−x dacă x∉ℚ. Ce proprietăți au f și f∘f?",
@@ -332,19 +382,23 @@
       "options": [
         {
           "text": "f este strict crescătoare, iar f∘f este constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a230e87f-21e0-4d7b-b6bc-e20f0dbafe8c"
         },
         {
           "text": "f este strict descrescătoare, iar f∘f este identitatea",
-          "is_correct": false
+          "is_correct": false,
+          "id": "773f4c6c-dc16-4d4b-967e-eb407b81d055"
         },
         {
           "text": "f este nemonotonă, iar f∘f este identitatea",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8e23c831-0106-458f-8cbc-03c7a0d7d7d2"
         },
         {
           "text": "f∘f este strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "49ff3997-3378-4458-a947-5e14ee741801"
         }
       ],
       "catalog": {
@@ -353,7 +407,8 @@
         "type_name": "Funcție nemonotonă cu pătrat compozițional monoton",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "96e2627d-80c0-42f4-b2cb-6b03019af38a"
     },
     {
       "text": "Fie f(x)=2x+1, g(x)=ax+b, pe ℝ. Determinați (a;b) astfel încât f(g(x))=x pentru orice x.",
@@ -364,19 +419,23 @@
       "options": [
         {
           "text": "(2;-1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "73c374d7-8314-486b-9065-cfbda6823e0e"
         },
         {
           "text": "(1/2;1/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dd253ab0-6c1e-4354-b66c-057adcc163b4"
         },
         {
           "text": "(-1/2;-1/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b67bfcd0-3392-4e81-97d6-d088f1ef475d"
         },
         {
           "text": "(1/2;-1/2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "42c7b330-fde7-45a0-a0a9-6bbc4fb3975e"
         }
       ],
       "catalog": {
@@ -385,7 +444,8 @@
         "type_name": "Inversare compozițională afină",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2187c06e-c681-418d-9bae-5f7867b7e0c0"
     },
     {
       "text": "Fie f(x)=2x+1, pe ℝ. Dacă f(g(x))=4x+3 pentru orice x, calculați g(3).",
@@ -396,19 +456,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9e58aa0e-91e6-428e-8de8-f7c279936878"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "55851659-fdff-4d46-adee-476e1f707b4e"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a4e51a04-65fd-4c37-8632-d0f47305ce27"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "15f46a7e-4027-4ec3-ba01-f29db59cd337"
         }
       ],
       "catalog": {
@@ -417,7 +481,8 @@
         "type_name": "Recuperarea unei funcții interioare",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f2fc7755-fc9c-42d8-a4e8-40ff66fef45b"
     },
     {
       "text": "Fie f(x)=x²+1, x∈ℝ. Rezolvați ecuația f(f(x))=5.",
@@ -428,19 +493,23 @@
       "options": [
         {
           "text": "{1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "45ea3df1-8979-4657-bc4e-3c89725b1ce2"
         },
         {
           "text": "{−1; 1}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "56b52c9b-d86f-4975-9a01-c9410ab45ab2"
         },
         {
           "text": "{−2; 2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5f16e342-6cd3-4a79-900e-6dff5f695889"
         },
         {
           "text": "∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a67b40e7-3df8-4d90-8d27-90d1848efc0e"
         }
       ],
       "catalog": {
@@ -449,7 +518,8 @@
         "type_name": "Ecuații cu iterații",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "508c22eb-e7d2-4d95-b4b5-87bcdb698181"
     },
     {
       "text": "Fie f:ℝ→ℝ strict crescătoare și f(f(x))=x pentru orice x. Calculați f(3).",
@@ -460,19 +530,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a39b3716-eae0-4260-9ab3-9efcce3c1b79"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d3f6aa09-86cd-4b1b-a249-e9e33c4f99d2"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1645090d-ae08-4827-a05c-b15140fedf14"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "84f2b1ec-2d7f-4f13-982f-4aa4a16ccc77"
         }
       ],
       "catalog": {
@@ -481,7 +555,8 @@
         "type_name": "Iterată identică și monotonie",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5a5a2316-18f0-4dc4-9d69-11bb151a3d2b"
     },
     {
       "text": "Pe ℕ={0,1,…}, fie f(n)=2n și g(n)=⌊n/2⌋. Care relație este adevărată?",
@@ -492,19 +567,23 @@
       "options": [
         {
           "text": "f∘g=Id, dar g∘f≠Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d6abad25-8e28-4f0b-afc3-f173deb512a3"
         },
         {
           "text": "Ambele compuneri sunt Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "27cb9747-bb22-4fe0-9888-f4d6580415f1"
         },
         {
           "text": "Niciuna dintre compuneri nu este Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d5ac8162-0570-4db5-b2c3-a4d4b287e2e9"
         },
         {
           "text": "g∘f=Id, dar f∘g≠Id",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f70694a3-6579-41d7-8215-f175713c8cc4"
         }
       ],
       "catalog": {
@@ -513,7 +592,8 @@
         "type_name": "Inverse într-un singur sens pe ℕ",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b92b20a2-454d-45c8-b681-a3580a12c2e0"
     },
     {
       "text": "Poate exista f:ℝ→ℝ cu f²(x)=2x și f³(x)=3x pentru orice x? Aici f² și f³ sunt iterate prin compunere.",
@@ -524,19 +604,23 @@
       "options": [
         {
           "text": "Nu, cele două moduri de a calcula f⁶ sunt incompatibile",
-          "is_correct": true
+          "is_correct": true,
+          "id": "10fdebf2-b628-44e5-95c9-bc1f5180b9d6"
         },
         {
           "text": "Da, f(x)=2x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "86e6733f-8e18-4ce7-9458-16083f81741d"
         },
         {
           "text": "Da, f(x)=3x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9140930d-9e01-48f1-907d-9cf3b6e4cdeb"
         },
         {
           "text": "Da, f(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "42864336-3ac9-4fd8-b5f6-def09444cccf"
         }
       ],
       "catalog": {
@@ -545,7 +629,8 @@
         "type_name": "Compatibilitatea a două iterate",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fd6f4956-b733-4316-97be-71da700fb987"
     },
     {
       "text": "Pentru ce a∈ℝ există f:ℝ→ℝ cu f²(x)=x și f³(x)=ax+1 pentru orice x? Puterile desemnează iterate.",
@@ -556,19 +641,23 @@
       "options": [
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7cdcc0a8-6cd1-48d6-9b82-ebb246ec4cde"
         },
         {
           "text": "-1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "76f61430-4e36-428e-8c1c-843f4a72cfc5"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "429da19f-b022-4fc7-b7fe-580081d35312"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eda7bc13-a902-4ad5-bfd6-d23dc3b4a131"
         }
       ],
       "catalog": {
@@ -577,7 +666,8 @@
         "type_name": "Parametru în ecuații de iterare",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a3d3675d-98d5-4d93-9fe6-6a4e2bcb0fe3"
     },
     {
       "text": "O mulțime A are 3 elemente. O funcție f:A→A satisface f(f(x))=x pentru orice x∈A. Care este numărul MINIM posibil de puncte fixe?",
@@ -588,19 +678,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "11787e66-e933-428c-b95b-fd8219a2f2df"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1ddb738b-6c37-45ea-8d33-886e4a682899"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "05101166-4559-4349-86c0-6daba159f2fc"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "47dcbf5f-b822-4f8d-b96e-e47a7fae194d"
         }
       ],
       "catalog": {
@@ -609,7 +703,8 @@
         "type_name": "Punct fix pentru involuții finite impare",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0bc65049-2f6a-4c51-90ac-5a2c6add0d37"
     },
     {
       "text": "Fie f(x)=x+1⌊x⌋, x∈ℝ. Calculați iterata de ordin 3 în x=−4/3.",
@@ -620,19 +715,23 @@
       "options": [
         {
           "text": "-49/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7b3d4966-a305-4ea0-9cad-a85134774b2e"
         },
         {
           "text": "-43/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0b8bb9b3-be5c-4bbf-a783-9faceb90e327"
         },
         {
           "text": "-40/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "89e685ca-537e-486e-8d08-98879dd1f68f"
         },
         {
           "text": "-46/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "588857d7-7f10-40c2-b984-804fd3b7439a"
         }
       ],
       "catalog": {
@@ -641,7 +740,8 @@
         "type_name": "Iterarea unei funcții cu parte întreagă",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3e648f50-611d-486f-ba41-159ebcb0189d"
     },
     {
       "text": "Fie f:{−1,…,1}→ℝ, f(x)=x. Câte restricții la subdomenii NEVIDE A au numai valori strict pozitive?",
@@ -652,19 +752,23 @@
       "options": [
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5c5ce9b8-1d07-4ce3-8769-3b9c1cd94b3b"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "47e3da43-ca59-46fb-ae96-6a5bdbc575a5"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a76068d7-9cde-44ec-90f4-c14935637b66"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3c8001c6-0fe0-49f5-a65f-dcf167e2900f"
         }
       ],
       "catalog": {
@@ -673,7 +777,8 @@
         "type_name": "Numărarea restricțiilor cu imagini impuse",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2a0148cf-abb4-424f-aa4a-9ffc4666e7a9"
     },
     {
       "text": "Câte funcții f:{1;2;3}→{1;2;4} satisfac f(1)+f(2)+f(3)=6?",
@@ -684,19 +789,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "867cc393-e16e-43ab-88cc-b431b98d0039"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ceb89056-2b52-409d-b387-249139224bca"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0d0be560-09b3-4c09-ab17-b5b98ab38a06"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "95b394c9-0649-4bb9-8d63-5d4d9add1fc3"
         }
       ],
       "catalog": {
@@ -705,7 +814,8 @@
         "type_name": "Funcții finite cu suma imaginilor prescrisă",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0c76ad33-5b97-4b58-ba83-f4c41589e69a"
     },
     {
       "text": "Fie f:ℝ→ℝ cu f(x)+2f(2−x)=x pentru orice x. Calculați f(2).",
@@ -716,19 +826,23 @@
       "options": [
         {
           "text": "-5/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "814f3410-db80-4681-bc48-823aa7581fa8"
         },
         {
           "text": "1/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4a140381-6432-4f50-9156-83868a89bd62"
         },
         {
           "text": "-2/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0e87cb7a-308f-4e24-856c-208de8740673"
         },
         {
           "text": "4/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "556cfc04-b1b0-4a86-bb4e-b8811eb44ebe"
         }
       ],
       "catalog": {
@@ -737,7 +851,8 @@
         "type_name": "Recuperarea funcțiilor cu argument reflectat",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fe070b4e-d79e-4b2c-bc1e-35d79697376b"
     },
     {
       "text": "Fie \\(f:(1,3)\\to(-1,1),\\ f(x)=\\frac{2(x-2)}{1+(x-2)^2}\\) și \\(g:(-1,1)\\to(1,3),\\ g(y)=2+\\frac{\\sqrt{1+y}-\\sqrt{1-y}}{\\sqrt{1+y}+\\sqrt{1-y}}\\). Calculați \\((g\\circ f)(2+1/4)\\).",
@@ -748,19 +863,23 @@
       "options": [
         {
           "text": "5/4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1de0deeb-b796-43ef-b260-503286c2d139"
         },
         {
           "text": "13/4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3dacb660-c03b-4d0a-af09-3a93c3446b0b"
         },
         {
           "text": "17/4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "787f772f-02d7-40f3-a128-4b82d0dfe957"
         },
         {
           "text": "9/4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "df557ea5-e725-4da7-b1dd-fac0a9f67429"
         }
       ],
       "catalog": {
@@ -769,7 +888,8 @@
         "type_name": "Compunere de funcții inverse cu radicali",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d36db7e4-b525-4721-a46e-4623016aee55"
     },
     {
       "text": "Fie f(x)=3x+2, g(x)=x−2, ambele pe ℝ. Care este formula lui f∘g?",
@@ -780,19 +900,23 @@
       "options": [
         {
           "text": "(f∘g)(x)=3x−4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "de4968aa-44e2-46d5-9cd5-d6d978ef68c5"
         },
         {
           "text": "(f∘g)(x)=3x+2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "466ad4a9-ec02-4772-b2e5-33bce380fc53"
         },
         {
           "text": "(f∘g)(x)=3x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fc64a01a-00bc-43dc-8a1c-229e21d5bd77"
         },
         {
           "text": "(f∘g)(x)=3x−5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c150242f-dd28-4079-8199-8a5939d676fc"
         }
       ],
       "catalog": {
@@ -801,7 +925,8 @@
         "type_name": "Compunerea funcțiilor explicite",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "abc601cf-1902-4797-9f3d-6cede2c792f7"
     },
     {
       "text": "Fie f(x)=|x| și g(x)=x−2, pe ℝ. Calculați (f∘g)(−2)−(g∘f)(−2).",
@@ -812,19 +937,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3c27289f-e067-4ee0-9bd6-e68665e25b61"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "34bd8350-2add-470d-a025-c5474d8a7917"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a3e883ef-fcfa-42ca-9214-27f62cb63260"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "076c7c02-3c4e-416e-b4d3-f489489a61bb"
         }
       ],
       "catalog": {
@@ -833,7 +962,8 @@
         "type_name": "Compunerea cu module",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "13d919dd-3b2d-4db4-89be-7659077519ec"
     },
     {
       "text": "Pe ℕ={0,1,…}, f(n) este ultima cifră a lui 3ⁿ, iar g(n) ultima cifră a lui 2ⁿ. Calculați (f∘g)(5).",
@@ -844,19 +974,23 @@
       "options": [
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9e10011-93a8-4e5f-87e6-ba1cba5df286"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a21c8897-8783-4174-ac82-a1f5aac8234e"
         },
         {
           "text": "9",
-          "is_correct": true
+          "is_correct": true,
+          "id": "aebed6e6-88ab-4ce8-aa5d-a38e9da0c288"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5aa325ff-b77e-4b5b-a33c-eb09b7f1d9c0"
         }
       ],
       "catalog": {
@@ -865,7 +999,8 @@
         "type_name": "Compunerea funcțiilor aritmetice",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e1e9e48c-308a-4299-8006-01169857f4d4"
     },
     {
       "text": "Fie \\(f(t)=\\begin{cases}t^2,&t<0\\\\t+1,&t\\ge0\\end{cases}\\), t∈ℝ, și g(x)=x−2. Care este f∘g?",
@@ -876,19 +1011,23 @@
       "options": [
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-2)^2,&x<0\\\\x-2+1,&x\\ge0\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8ae0b30a-60d1-4dc3-b453-742662e6ad66"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-2)^2,&x\\le 2\\\\x-2+1,&x>2\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b9750463-b5fd-41d3-8f12-42325d1523c5"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}x^2-2,&x<2\\\\x-2+1,&x\\ge 2\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "98952c58-4d05-4d4f-93ee-ba8f75f4e905"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-2)^2,&x<2\\\\x-2+1,&x\\ge 2\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "006c4157-9fdd-40b8-bb5d-d7ae7a12839e"
         }
       ],
       "catalog": {
@@ -897,7 +1036,8 @@
         "type_name": "Compunerea funcțiilor pe ramuri",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8dfdb105-2e84-45ab-9bf1-f974591508da"
     },
     {
       "text": "Fie f(x)=3x+2 și g(x)=2x+a, x∈ℝ. Pentru ce a avem f∘g=g∘f?",
@@ -908,19 +1048,23 @@
       "options": [
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9c9e0609-a9de-41ee-a238-f3b2c3c6fe53"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "47a40663-2ed5-49b7-bd14-06b6bed22eab"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2a29f5c7-b5dc-4dbb-bb86-ffd52b85b0cf"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "adb0878c-37e0-4896-8ad9-daf2c94453c5"
         }
       ],
       "catalog": {
@@ -929,7 +1073,8 @@
         "type_name": "Comutarea compunerilor",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b8c6d038-e499-4518-b1eb-19f55268e1df"
     },
     {
       "text": "Fie f(x)=3x+2, x∈ℝ. Calculați f aplicată succesiv de 4 ori argumentului 1. Iterarea înseamnă compunere, nu ridicare la putere.",
@@ -940,19 +1085,23 @@
       "options": [
         {
           "text": "160",
-          "is_correct": false
+          "is_correct": false,
+          "id": "776c2950-5f75-47f8-993e-5a79e695d57e"
         },
         {
           "text": "161",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b814b0aa-e2e5-4d4d-a37d-4a2e28d3263c"
         },
         {
           "text": "162",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b2fcd1dc-fd77-40a1-aa58-ad15671ac177"
         },
         {
           "text": "163",
-          "is_correct": false
+          "is_correct": false,
+          "id": "216fc2f7-f2e7-491c-a907-895f5786b1ba"
         }
       ],
       "catalog": {
@@ -961,7 +1110,8 @@
         "type_name": "Iterarea unei funcții afine",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "253d391e-8b49-449d-9244-58a9c1052d5a"
     },
     {
       "text": "Există o funcție monotonă f:ℝ→ℝ care satisface f(f(x))=−x+2 pentru orice x?",
@@ -972,19 +1122,23 @@
       "options": [
         {
           "text": "Da, f(x)=−x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "faccf7fc-1e96-453e-9acf-00aaf0ce3a88"
         },
         {
           "text": "Da, f(x)=x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5f87eeb7-bd25-4fdb-8e11-bc7926725405"
         },
         {
           "text": "Nu, compunerea f∘f ar fi ne-descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "595543b5-8468-4b29-b260-183171d5fbc3"
         },
         {
           "text": "Da, orice funcție constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "de70f7dc-b4f3-4759-a48d-338e424f7a32"
         }
       ],
       "catalog": {
@@ -993,7 +1147,8 @@
         "type_name": "Imposibilitate prin monotonie a compunerii",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "322b58a1-0006-4e3e-bc8b-cfb82d822b3d"
     },
     {
       "text": "Dacă f,g:ℝ→ℝ sunt strict descrescătoare, ce monotonie are h(x)=f(g(x))+2?",
@@ -1004,19 +1159,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cc21ff4b-c687-43b3-bb27-99d44c6fb328"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "124c81eb-10fc-4a48-b87c-18134c092f79"
         },
         {
           "text": "Obligatoriu nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "caf2c18a-034c-4ef7-8ead-301435421002"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "650269d2-0191-45e4-a925-ccf68fc7d4ed"
         }
       ],
       "catalog": {
@@ -1025,7 +1184,8 @@
         "type_name": "Monotonia compunerii",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "011e3f5b-d99b-4d56-a726-f2350074e940"
     },
     {
       "text": "Funcțiile f,g:ℝ→ℝ sunt impare și satisfac f(3)=3, g(3)=3. Ce paritate are h=f∘g?",
@@ -1036,19 +1196,23 @@
       "options": [
         {
           "text": "Impară, dar nu pară",
-          "is_correct": true
+          "is_correct": true,
+          "id": "734bf436-e316-4dd2-86a9-b2dcb4e66677"
         },
         {
           "text": "Pară, dar nu impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eb597465-b042-444d-9f49-163b3a8855ad"
         },
         {
           "text": "Atât pară, cât și impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0a9b7f78-e230-4285-83e9-acaf241686f5"
         },
         {
           "text": "Nici pară, nici impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5b8b41db-040f-430b-a2b6-5267e89d7894"
         }
       ],
       "catalog": {
@@ -1057,7 +1221,8 @@
         "type_name": "Paritatea compunerii",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "48d59470-586f-419c-ac85-3d0d091f7e19"
     },
     {
       "text": "Definim f:ℝ→ℝ prin f(x)=x dacă x∈ℚ și f(x)=4−x dacă x∉ℚ. Ce proprietăți au f și f∘f?",
@@ -1068,19 +1233,23 @@
       "options": [
         {
           "text": "f este strict crescătoare, iar f∘f este constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a8639ed-b8f4-4a82-9c6f-4c8ae5bf6d9c"
         },
         {
           "text": "f este nemonotonă, iar f∘f este identitatea",
-          "is_correct": true
+          "is_correct": true,
+          "id": "daad6a38-0817-40a6-830e-b8edf96294fb"
         },
         {
           "text": "f este strict descrescătoare, iar f∘f este identitatea",
-          "is_correct": false
+          "is_correct": false,
+          "id": "28cb3f07-95fd-4ffa-a845-b1c9584e0dc6"
         },
         {
           "text": "f∘f este strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aacfa2b6-1dc5-4ccb-8e03-0d26fa2167c5"
         }
       ],
       "catalog": {
@@ -1089,7 +1258,8 @@
         "type_name": "Funcție nemonotonă cu pătrat compozițional monoton",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b29ce975-4161-4790-809c-87b7e7da6273"
     },
     {
       "text": "Fie f(x)=3x+2, g(x)=ax+b, pe ℝ. Determinați (a;b) astfel încât f(g(x))=x pentru orice x.",
@@ -1100,19 +1270,23 @@
       "options": [
         {
           "text": "(3;-2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cd194f31-cd06-4e54-a6a1-67ba1bf65fe6"
         },
         {
           "text": "(1/3;2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b9e9b049-acca-4b10-bf24-11bcb9403e46"
         },
         {
           "text": "(1/3;-2/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ec2cb68e-6802-452b-a3ac-283789ed116e"
         },
         {
           "text": "(-1/3;-2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8fd3180f-3588-46ae-a026-d3d3fda8e35e"
         }
       ],
       "catalog": {
@@ -1121,7 +1295,8 @@
         "type_name": "Inversare compozițională afină",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f44a706f-07a3-4dd5-88ae-551c23c33dd3"
     },
     {
       "text": "Fie f(x)=3x+2, pe ℝ. Dacă f(g(x))=6x+5 pentru orice x, calculați g(4).",
@@ -1132,19 +1307,23 @@
       "options": [
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a4e472be-db1f-4602-9649-d007df11a20a"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "199e6054-88d5-4d83-966b-e0ce9bdbb46e"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1ff02c97-f2ab-4552-a56c-9229574183f4"
         },
         {
           "text": "9",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6b625bb8-e3f3-4450-9738-4c0c520259c3"
         }
       ],
       "catalog": {
@@ -1153,7 +1332,8 @@
         "type_name": "Recuperarea unei funcții interioare",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "71d44367-8dc1-4de9-a716-aa557c8418b1"
     },
     {
       "text": "Fie f(x)=x²+2, x∈ℝ. Rezolvați ecuația f(f(x))=11.",
@@ -1164,19 +1344,23 @@
       "options": [
         {
           "text": "{−1; 1}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0c4f7e73-20de-4497-929a-169f1255c225"
         },
         {
           "text": "{1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c60b5f32-64e1-4283-afa6-9dfdc707cb34"
         },
         {
           "text": "{−3; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "62c54b85-41dc-45a3-911f-e7072434a9ef"
         },
         {
           "text": "∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "887f36dd-fd26-4588-afad-f70b9241c1e5"
         }
       ],
       "catalog": {
@@ -1185,7 +1369,8 @@
         "type_name": "Ecuații cu iterații",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "212054ef-1ae6-4b96-8dcf-c9041e355d0e"
     },
     {
       "text": "Fie f:ℝ→ℝ strict crescătoare și f(f(x))=x pentru orice x. Calculați f(4).",
@@ -1196,19 +1381,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e55db80d-ae66-4e02-ab19-ae332dcd8a40"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "04e47687-210d-4f46-9f5b-4097eca06387"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d2a36fdb-8b7b-466c-bc64-f05d9fa96189"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "011fe07e-db4a-4cfd-adde-96c7f61ed3b6"
         }
       ],
       "catalog": {
@@ -1217,7 +1406,8 @@
         "type_name": "Iterată identică și monotonie",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8d7a33c1-72b0-4a2d-8964-2102acc3ab7b"
     },
     {
       "text": "Pe ℕ={0,1,…}, fie f(n)=3n și g(n)=⌊n/3⌋. Care relație este adevărată?",
@@ -1228,19 +1418,23 @@
       "options": [
         {
           "text": "f∘g=Id, dar g∘f≠Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "836b8a9c-4070-4773-9209-c5c8153638d0"
         },
         {
           "text": "Ambele compuneri sunt Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "442c38a1-80fa-4866-b963-1ee9cdfe01a2"
         },
         {
           "text": "g∘f=Id, dar f∘g≠Id",
-          "is_correct": true
+          "is_correct": true,
+          "id": "70217be8-83e6-4b64-89d7-4352892a55f5"
         },
         {
           "text": "Niciuna dintre compuneri nu este Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f7c5b6fa-3411-449a-bf54-b3f25eb43a35"
         }
       ],
       "catalog": {
@@ -1249,7 +1443,8 @@
         "type_name": "Inverse într-un singur sens pe ℕ",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6391669e-c880-4626-a2f8-9cdd3f53b1f8"
     },
     {
       "text": "Poate exista f:ℝ→ℝ cu f²(x)=3x și f³(x)=4x pentru orice x? Aici f² și f³ sunt iterate prin compunere.",
@@ -1260,19 +1455,23 @@
       "options": [
         {
           "text": "Da, f(x)=3x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "672230fa-8d1d-4856-933d-e228f88acd92"
         },
         {
           "text": "Da, f(x)=4x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a0351ccb-125e-4273-a826-68ee14aa7918"
         },
         {
           "text": "Da, f(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5cef8566-e5bd-487f-89dc-0463641ecc44"
         },
         {
           "text": "Nu, cele două moduri de a calcula f⁶ sunt incompatibile",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bf581b45-f130-4ba3-9081-79da7057c50d"
         }
       ],
       "catalog": {
@@ -1281,7 +1480,8 @@
         "type_name": "Compatibilitatea a două iterate",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "140297cc-21f0-44c5-be97-1a763d39166b"
     },
     {
       "text": "Pentru ce a∈ℝ există f:ℝ→ℝ cu f²(x)=x și f³(x)=ax+2 pentru orice x? Puterile desemnează iterate.",
@@ -1292,19 +1492,23 @@
       "options": [
         {
           "text": "-1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c8a498d6-67dd-4c8c-9068-fba1ffe88369"
         },
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb5f24d5-d07c-4df0-a574-2236e72cb5b2"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "66db7fb7-584b-4641-a7bc-e6585567164f"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5c164fb7-72d4-473c-a9b3-769dc5f588de"
         }
       ],
       "catalog": {
@@ -1313,7 +1517,8 @@
         "type_name": "Parametru în ecuații de iterare",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "67d4866f-f803-4092-b863-5a72ea624aaf"
     },
     {
       "text": "O mulțime A are 5 elemente. O funcție f:A→A satisface f(f(x))=x pentru orice x∈A. Care este numărul MINIM posibil de puncte fixe?",
@@ -1324,19 +1529,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "92678c2b-c939-4a4d-b2fe-05892366c156"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1653e2fb-51f5-421b-a41e-7123a43277c3"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b6773c7f-c363-46c0-b875-86c0be2f6f7e"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bdaa5c66-afdd-41a0-ad44-1e602c2d401a"
         }
       ],
       "catalog": {
@@ -1345,7 +1554,8 @@
         "type_name": "Punct fix pentru involuții finite impare",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2ffa23de-186a-4523-a2e1-9f1890a11a2b"
     },
     {
       "text": "Fie f(x)=x+2⌊x⌋, x∈ℝ. Calculați iterata de ordin 4 în x=−7/3.",
@@ -1356,19 +1566,23 @@
       "options": [
         {
           "text": "-730/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0aded76d-56f2-401f-b37b-eb0703419e5a"
         },
         {
           "text": "-724/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9339b9e1-7162-4ed1-a5b1-f7186b23595a"
         },
         {
           "text": "-727/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "db8cf242-96ba-4db2-90e0-c44076d20f9c"
         },
         {
           "text": "-721/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "18d9d1fd-ab27-4978-b3e1-83728a96d409"
         }
       ],
       "catalog": {
@@ -1377,7 +1591,8 @@
         "type_name": "Iterarea unei funcții cu parte întreagă",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "df5c4f40-bb0a-41d3-91bd-6094a97582d7"
     },
     {
       "text": "Fie f:{−2,…,2}→ℝ, f(x)=x. Câte restricții la subdomenii NEVIDE A au numai valori strict pozitive?",
@@ -1388,19 +1603,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4d421b46-4efb-43ea-8340-99694eaae798"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1490a7ed-3d1d-46bc-9ab5-6eec8f207623"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a66b9444-f932-43eb-b477-2e516a4b6234"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cd7d4a21-e644-4a49-af25-f7cee2cc7950"
         }
       ],
       "catalog": {
@@ -1409,7 +1628,8 @@
         "type_name": "Numărarea restricțiilor cu imagini impuse",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "12fcc1a1-dd7b-4066-aece-0b2a88e24c31"
     },
     {
       "text": "Câte funcții f:{1;2;3}→{2;3;5} satisfac f(1)+f(2)+f(3)=9?",
@@ -1420,19 +1640,23 @@
       "options": [
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2a8f162c-2e9e-4794-8947-e391f8f4e231"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "84d075df-5ede-4dfe-9182-c68ae2190f68"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7c3f96ff-6973-44e2-8b05-ec1500140628"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a78b0fce-ac6b-4c5a-9ffc-00b60a605063"
         }
       ],
       "catalog": {
@@ -1441,7 +1665,8 @@
         "type_name": "Funcții finite cu suma imaginilor prescrisă",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f0c6ea2b-8af9-4d03-b838-b30604ea0bd6"
     },
     {
       "text": "Fie f:ℝ→ℝ cu f(x)+2f(4−x)=x pentru orice x. Calculați f(3).",
@@ -1452,19 +1677,23 @@
       "options": [
         {
           "text": "-4/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a6b24ad6-a0f0-4219-981e-017028a06899"
         },
         {
           "text": "-1/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d5330bf7-30d6-4532-8496-9f04eb4ba73d"
         },
         {
           "text": "2/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "22e7ccf2-9091-4fc2-bd8c-fe8aececeaae"
         },
         {
           "text": "5/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "91d92766-20a4-477e-8b2f-c5970cc5ea6b"
         }
       ],
       "catalog": {
@@ -1473,7 +1702,8 @@
         "type_name": "Recuperarea funcțiilor cu argument reflectat",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f49935ea-b3fd-424a-85b5-651f1e7bda1b"
     },
     {
       "text": "Fie \\(f:(2,4)\\to(-1,1),\\ f(x)=\\frac{2(x-3)}{1+(x-3)^2}\\) și \\(g:(-1,1)\\to(2,4),\\ g(y)=3+\\frac{\\sqrt{1+y}-\\sqrt{1-y}}{\\sqrt{1+y}+\\sqrt{1-y}}\\). Calculați \\((g\\circ f)(3+1/5)\\).",
@@ -1484,19 +1714,23 @@
       "options": [
         {
           "text": "11/5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bfc561f-c8b4-4007-865c-2b63c3c77aea"
         },
         {
           "text": "21/5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6707128f-83e0-47e8-a4b8-36c05b01fffa"
         },
         {
           "text": "16/5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "24a15f41-1770-491c-8aea-b6d5c9ae261c"
         },
         {
           "text": "26/5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "13105a9d-e651-4157-85c8-0f1bc9b6d789"
         }
       ],
       "catalog": {
@@ -1505,7 +1739,8 @@
         "type_name": "Compunere de funcții inverse cu radicali",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "edee7c5c-338a-4624-bce6-8d9336c4e763"
     },
     {
       "text": "Fie f(x)=4x+3, g(x)=x−3, ambele pe ℝ. Care este formula lui f∘g?",
@@ -1516,19 +1751,23 @@
       "options": [
         {
           "text": "(f∘g)(x)=4x+3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "88e88a44-ab7c-4bba-93fa-6b2436b7ff3a"
         },
         {
           "text": "(f∘g)(x)=4x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "90432f95-85b5-48ae-8d2f-28b14aaafa70"
         },
         {
           "text": "(f∘g)(x)=4x−10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7780d984-021f-4983-86b4-353ab9de01fc"
         },
         {
           "text": "(f∘g)(x)=4x−9",
-          "is_correct": true
+          "is_correct": true,
+          "id": "20417463-caf8-415d-8e53-27fa70bd16ec"
         }
       ],
       "catalog": {
@@ -1537,7 +1776,8 @@
         "type_name": "Compunerea funcțiilor explicite",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c4a333c8-2f4f-44a8-87c0-4a0147a68c70"
     },
     {
       "text": "Fie f(x)=|x| și g(x)=x−3, pe ℝ. Calculați (f∘g)(−2)−(g∘f)(−2).",
@@ -1548,19 +1788,23 @@
       "options": [
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a94b43f9-9957-4b2d-9edd-2e61ccdc8a64"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a0bf463d-fb5b-4199-9dbd-eb69f32eb9e3"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "401571f1-27de-4c80-b63e-796bfb13364d"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a8dbf97c-d191-48ad-b8bb-b25194cfd872"
         }
       ],
       "catalog": {
@@ -1569,7 +1813,8 @@
         "type_name": "Compunerea cu module",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6c5471c9-148e-4224-9977-df8cfaa14b52"
     },
     {
       "text": "Pe ℕ={0,1,…}, f(n) este ultima cifră a lui 3ⁿ, iar g(n) ultima cifră a lui 2ⁿ. Calculați (f∘g)(6).",
@@ -1580,19 +1825,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "266beb40-9d65-4181-8c9f-4513d3a3a337"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "593b8a3a-d480-4f2f-af43-9babe85a728c"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "802cb8f5-b80f-4a03-8c84-72b48d880953"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "de0ac5cf-c809-4edf-b086-e3c024294bc9"
         }
       ],
       "catalog": {
@@ -1601,7 +1850,8 @@
         "type_name": "Compunerea funcțiilor aritmetice",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "650ca2f0-61ce-45da-80df-159edcb39030"
     },
     {
       "text": "Fie \\(f(t)=\\begin{cases}t^2,&t<0\\\\t+1,&t\\ge0\\end{cases}\\), t∈ℝ, și g(x)=x−3. Care este f∘g?",
@@ -1612,19 +1862,23 @@
       "options": [
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-3)^2,&x<0\\\\x-3+1,&x\\ge0\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "642ba359-92b7-48e4-8900-d27c1409555a"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-3)^2,&x\\le 3\\\\x-3+1,&x>3\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "41db4578-2780-46d5-b9d0-b0bba7f8f5af"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-3)^2,&x<3\\\\x-3+1,&x\\ge 3\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6d4c4180-a63d-425c-8e13-99c47e65419d"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}x^2-3,&x<3\\\\x-3+1,&x\\ge 3\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "32777420-c42b-4515-b85a-6ca7dcd17900"
         }
       ],
       "catalog": {
@@ -1633,7 +1887,8 @@
         "type_name": "Compunerea funcțiilor pe ramuri",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c6acfa5b-9317-4fb4-b133-1e0606275cba"
     },
     {
       "text": "Fie f(x)=4x+3 și g(x)=2x+a, x∈ℝ. Pentru ce a avem f∘g=g∘f?",
@@ -1644,19 +1899,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dae94bfc-1554-4f3d-b4e4-4ee2f0aeec05"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6235d464-3008-4a8b-b389-4ca027c45290"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6784d3f9-5882-450a-b8bf-b315337c5403"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "24439351-2550-4468-9caf-e9a27932cdf4"
         }
       ],
       "catalog": {
@@ -1665,7 +1924,8 @@
         "type_name": "Comutarea compunerilor",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d6ae2b11-45f1-4f85-82b0-9fe888ea3f31"
     },
     {
       "text": "Fie f(x)=4x+3, x∈ℝ. Calculați f aplicată succesiv de 5 ori argumentului 1. Iterarea înseamnă compunere, nu ridicare la putere.",
@@ -1676,19 +1936,23 @@
       "options": [
         {
           "text": "2047",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6be708b9-89da-423a-a7e9-d4d98382f241"
         },
         {
           "text": "2046",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1a59b45-f636-41c6-814c-31acc2f8eea7"
         },
         {
           "text": "2048",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d3cd05e0-c080-4d52-9bf5-f4ea9101ee00"
         },
         {
           "text": "2049",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f0872d66-a18f-4aab-b01d-479537987d9e"
         }
       ],
       "catalog": {
@@ -1697,7 +1961,8 @@
         "type_name": "Iterarea unei funcții afine",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3f4cda04-8a48-4bc5-b699-533f45dada1a"
     },
     {
       "text": "Există o funcție monotonă f:ℝ→ℝ care satisface f(f(x))=−x+3 pentru orice x?",
@@ -1708,19 +1973,23 @@
       "options": [
         {
           "text": "Da, f(x)=−x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "38edadae-509f-4321-8af4-e2de608dc80c"
         },
         {
           "text": "Nu, compunerea f∘f ar fi ne-descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "61c959cb-e893-4473-aea8-264505831079"
         },
         {
           "text": "Da, f(x)=x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d4b8540b-3a81-4f38-9fc9-78f66bc734bf"
         },
         {
           "text": "Da, orice funcție constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "48f06902-b17d-4361-8e2f-19183ab1db94"
         }
       ],
       "catalog": {
@@ -1729,7 +1998,8 @@
         "type_name": "Imposibilitate prin monotonie a compunerii",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b2849ce4-933d-48dd-9592-b5f74a008bfa"
     },
     {
       "text": "Dacă f,g:ℝ→ℝ sunt strict descrescătoare, ce monotonie are h(x)=f(g(x))+3?",
@@ -1740,19 +2010,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b7af995a-8e70-4c94-9aae-2ed3b3600217"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bcc10d93-0286-43a4-8b29-20000f27aaee"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6d747eed-db49-4911-a7b2-900cd289b842"
         },
         {
           "text": "Obligatoriu nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9a316502-17f1-4d22-b1bb-e7c0fd4836dc"
         }
       ],
       "catalog": {
@@ -1761,7 +2035,8 @@
         "type_name": "Monotonia compunerii",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e9675eec-16f0-4e09-93bf-3d890b804779"
     },
     {
       "text": "Funcțiile f,g:ℝ→ℝ sunt impare și satisfac f(4)=4, g(4)=4. Ce paritate are h=f∘g?",
@@ -1772,19 +2047,23 @@
       "options": [
         {
           "text": "Pară, dar nu impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "540393ed-d1c4-4329-953f-0ee722c1d82f"
         },
         {
           "text": "Atât pară, cât și impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d7b3d4d1-d1ca-4d90-a1f5-331d4856d11b"
         },
         {
           "text": "Nici pară, nici impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6b7d3fc1-049d-45dd-8431-f06f816748dc"
         },
         {
           "text": "Impară, dar nu pară",
-          "is_correct": true
+          "is_correct": true,
+          "id": "948ee28b-17a6-49c6-b697-56e647cbbe8a"
         }
       ],
       "catalog": {
@@ -1793,7 +2072,8 @@
         "type_name": "Paritatea compunerii",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6af2f4a6-faf9-459d-991b-0ff20ddd5fbc"
     },
     {
       "text": "Definim f:ℝ→ℝ prin f(x)=x dacă x∈ℚ și f(x)=6−x dacă x∉ℚ. Ce proprietăți au f și f∘f?",
@@ -1804,19 +2084,23 @@
       "options": [
         {
           "text": "f este nemonotonă, iar f∘f este identitatea",
-          "is_correct": true
+          "is_correct": true,
+          "id": "18dc5dca-30a8-4b74-8de8-e67bc323c899"
         },
         {
           "text": "f este strict crescătoare, iar f∘f este constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "53dee8a2-b5f3-43f6-8a6f-4c0ec19fd53c"
         },
         {
           "text": "f este strict descrescătoare, iar f∘f este identitatea",
-          "is_correct": false
+          "is_correct": false,
+          "id": "05ebe6b9-e010-4be8-80d4-2c57a8da0b6a"
         },
         {
           "text": "f∘f este strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b6d5214-a8f8-4baa-8e0c-a550a0ac0591"
         }
       ],
       "catalog": {
@@ -1825,7 +2109,8 @@
         "type_name": "Funcție nemonotonă cu pătrat compozițional monoton",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fcf0f088-be61-41a8-b6db-351e7c1823db"
     },
     {
       "text": "Fie f(x)=4x+3, g(x)=ax+b, pe ℝ. Determinați (a;b) astfel încât f(g(x))=x pentru orice x.",
@@ -1836,19 +2121,23 @@
       "options": [
         {
           "text": "(4;-3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4ab41e33-6d81-463d-a97b-7fdec8037a11"
         },
         {
           "text": "(1/4;-3/4)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "391fec2c-0599-495f-bad7-7610cae623cc"
         },
         {
           "text": "(1/4;3/4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b5308366-7d3a-414e-9db7-689b001e4e99"
         },
         {
           "text": "(-1/4;-3/4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "55480fdd-4b02-4448-9637-ffa100c839d5"
         }
       ],
       "catalog": {
@@ -1857,7 +2146,8 @@
         "type_name": "Inversare compozițională afină",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "faf8b0de-e5aa-416d-be38-cc3430e5ed55"
     },
     {
       "text": "Fie f(x)=4x+3, pe ℝ. Dacă f(g(x))=8x+7 pentru orice x, calculați g(5).",
@@ -1868,19 +2158,23 @@
       "options": [
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "613f2506-e7a3-4fe3-8410-3ede907eb518"
         },
         {
           "text": "12",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fd1954ce-6ec2-4544-b96b-b9784e0fd9b2"
         },
         {
           "text": "11",
-          "is_correct": true
+          "is_correct": true,
+          "id": "58a29e3f-ae25-41f2-9263-d9b48f27ba48"
         },
         {
           "text": "13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f140a19-0644-4e28-9a54-7aaf5ba8403d"
         }
       ],
       "catalog": {
@@ -1889,7 +2183,8 @@
         "type_name": "Recuperarea unei funcții interioare",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "27d24999-33e9-43d2-a62e-7c06e107ba8d"
     },
     {
       "text": "Fie f(x)=x²+3, x∈ℝ. Rezolvați ecuația f(f(x))=19.",
@@ -1900,19 +2195,23 @@
       "options": [
         {
           "text": "{1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ed1387f8-1175-415d-9858-93c900fda810"
         },
         {
           "text": "{−4; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "df0e45da-d15a-4a1a-9fb6-241b3a552c22"
         },
         {
           "text": "∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fd7bc40f-176c-45f2-83bd-7803a42b30d5"
         },
         {
           "text": "{−1; 1}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a19e5149-55f7-4459-95f4-7379ca46bcde"
         }
       ],
       "catalog": {
@@ -1921,7 +2220,8 @@
         "type_name": "Ecuații cu iterații",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2be8ee0b-9440-442c-97e9-bb266c03af00"
     },
     {
       "text": "Fie f:ℝ→ℝ strict crescătoare și f(f(x))=x pentru orice x. Calculați f(5).",
@@ -1932,19 +2232,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c229efe0-9ab6-4e0f-a68b-25bfd4a6a91e"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "77391aa8-ce82-4e2c-82f4-a3b3f95415b7"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8f88b5bf-08ad-480f-b9f9-30a66c638a86"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "90db2269-7cf4-430a-bbc9-51ce3f3ad19c"
         }
       ],
       "catalog": {
@@ -1953,7 +2257,8 @@
         "type_name": "Iterată identică și monotonie",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b457a3bd-bf46-491e-9bfd-54e0b78b42c8"
     },
     {
       "text": "Pe ℕ={0,1,…}, fie f(n)=4n și g(n)=⌊n/4⌋. Care relație este adevărată?",
@@ -1964,19 +2269,23 @@
       "options": [
         {
           "text": "f∘g=Id, dar g∘f≠Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2610c9af-faa7-4a3a-ba18-6becebb4c39c"
         },
         {
           "text": "g∘f=Id, dar f∘g≠Id",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d28298d7-c444-4cce-ae02-61729a2b0023"
         },
         {
           "text": "Ambele compuneri sunt Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "24ef8dbd-dc38-4368-aefe-2b9b9b4fffae"
         },
         {
           "text": "Niciuna dintre compuneri nu este Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8bfa7429-5ba1-4e04-ae4d-8fa1708afa3d"
         }
       ],
       "catalog": {
@@ -1985,7 +2294,8 @@
         "type_name": "Inverse într-un singur sens pe ℕ",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "307ba02d-2b50-4e23-9b4d-b9b2b20a5a2a"
     },
     {
       "text": "Poate exista f:ℝ→ℝ cu f²(x)=4x și f³(x)=5x pentru orice x? Aici f² și f³ sunt iterate prin compunere.",
@@ -1996,19 +2306,23 @@
       "options": [
         {
           "text": "Da, f(x)=4x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8d212047-0fe7-485c-9289-aa8d39fca188"
         },
         {
           "text": "Da, f(x)=5x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "262bfdef-cf1b-409c-a4fe-cafc0f0fe806"
         },
         {
           "text": "Nu, cele două moduri de a calcula f⁶ sunt incompatibile",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bdcf4642-3606-4325-9f72-47e6f2b86bc2"
         },
         {
           "text": "Da, f(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b92a345b-356a-4601-982b-7e1ee9b65973"
         }
       ],
       "catalog": {
@@ -2017,7 +2331,8 @@
         "type_name": "Compatibilitatea a două iterate",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "bb2d0b41-6dde-4132-ab4e-41b6a3371be0"
     },
     {
       "text": "Pentru ce a∈ℝ există f:ℝ→ℝ cu f²(x)=x și f³(x)=ax+3 pentru orice x? Puterile desemnează iterate.",
@@ -2028,19 +2343,23 @@
       "options": [
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f97e0b11-8f54-4b2e-8f65-f72f12a3c8fd"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07b208dd-2ac6-4ba8-9d1f-f608ef3cebd9"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4846cfd3-d70a-45af-9da5-c8d9f2f6596c"
         },
         {
           "text": "-1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9bc434ba-9376-456c-bb18-3638275d5fee"
         }
       ],
       "catalog": {
@@ -2049,7 +2368,8 @@
         "type_name": "Parametru în ecuații de iterare",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "10e38a72-733a-48d4-8f92-c8605f17904d"
     },
     {
       "text": "O mulțime A are 7 elemente. O funcție f:A→A satisface f(f(x))=x pentru orice x∈A. Care este numărul MINIM posibil de puncte fixe?",
@@ -2060,19 +2380,23 @@
       "options": [
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "92d5ab9a-34c8-4de5-9050-b9339112d048"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "89b1d198-69ca-47e3-80f0-07f97ba2d443"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d6436b61-c157-4e4c-a725-3941d482cbaa"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e73a1b00-445e-4114-9d98-22ec830e88a4"
         }
       ],
       "catalog": {
@@ -2081,7 +2405,8 @@
         "type_name": "Punct fix pentru involuții finite impare",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "ad65acd7-3756-40d9-a74e-839ec72bcdab"
     },
     {
       "text": "Fie f(x)=x+3⌊x⌋, x∈ℝ. Calculați iterata de ordin 5 în x=−10/3.",
@@ -2092,19 +2417,23 @@
       "options": [
         {
           "text": "-12289/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "413e40f5-d7be-478e-ab3d-e3c87de63d14"
         },
         {
           "text": "-12286/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5b62b9f1-e4da-437d-b904-92e1cce8ddc3"
         },
         {
           "text": "-12283/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "338d5e20-b4af-4cfd-b8f0-76504f425356"
         },
         {
           "text": "-12280/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0af5c408-1ff8-4ea1-aa69-e47eaf6370a6"
         }
       ],
       "catalog": {
@@ -2113,7 +2442,8 @@
         "type_name": "Iterarea unei funcții cu parte întreagă",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6636298b-9fb9-4892-9ca7-e294513dd769"
     },
     {
       "text": "Fie f:{−3,…,3}→ℝ, f(x)=x. Câte restricții la subdomenii NEVIDE A au numai valori strict pozitive?",
@@ -2124,19 +2454,23 @@
       "options": [
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "375f8fe5-fd72-4a51-af15-d0dd4249bb2e"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a580ac3a-0c15-4140-9b5a-fe1d899d3c1e"
         },
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "74cf308d-bbc8-4da4-ae3e-eb076af7ba9e"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "618c2748-a547-4459-a2c8-497b978365d5"
         }
       ],
       "catalog": {
@@ -2145,7 +2479,8 @@
         "type_name": "Numărarea restricțiilor cu imagini impuse",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "68eb877e-870e-4284-b358-555823f26bd7"
     },
     {
       "text": "Câte funcții f:{1;2;3}→{3;4;6} satisfac f(1)+f(2)+f(3)=12?",
@@ -2156,19 +2491,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "17506069-0716-49e3-ae12-b14188a55279"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ee9d87ac-306d-4b4d-9aca-8266976bffd1"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bbb118d4-00f4-43a3-bd1b-8f133de4b0bc"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "da6c2d0a-23f4-4d41-828f-e128e624d2e0"
         }
       ],
       "catalog": {
@@ -2177,7 +2516,8 @@
         "type_name": "Funcții finite cu suma imaginilor prescrisă",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d2cf74f4-3874-4c6d-b2bb-ab90cf0a5038"
     },
     {
       "text": "Fie f:ℝ→ℝ cu f(x)+2f(6−x)=x pentru orice x. Calculați f(4).",
@@ -2188,19 +2528,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": true
+          "is_correct": true,
+          "id": "eceabf0d-1d0e-4009-a02f-9ae8508212b4"
         },
         {
           "text": "-1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7e9e0ccf-fc94-4ded-8487-18122ad13c8e"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8505ad9e-751f-4092-86f9-0477b40a1a53"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "52c14f9e-8b76-4920-899a-a458b50d02f1"
         }
       ],
       "catalog": {
@@ -2209,7 +2553,8 @@
         "type_name": "Recuperarea funcțiilor cu argument reflectat",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f92c4ad5-b8e4-4aa4-9e96-bad0916b2fdb"
     },
     {
       "text": "Fie \\(f:(3,5)\\to(-1,1),\\ f(x)=\\frac{2(x-4)}{1+(x-4)^2}\\) și \\(g:(-1,1)\\to(3,5),\\ g(y)=4+\\frac{\\sqrt{1+y}-\\sqrt{1-y}}{\\sqrt{1+y}+\\sqrt{1-y}}\\). Calculați \\((g\\circ f)(4+1/6)\\).",
@@ -2220,19 +2565,23 @@
       "options": [
         {
           "text": "19/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8464b95e-36cc-49f5-a13f-02d36128cc6b"
         },
         {
           "text": "25/6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8cdaa807-daba-4328-a5ee-b43d42e922a4"
         },
         {
           "text": "31/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2f41b91b-813b-4187-8962-2e1953bd4549"
         },
         {
           "text": "37/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c4d8b26c-ca3a-4720-a614-d4edf8284494"
         }
       ],
       "catalog": {
@@ -2241,7 +2590,8 @@
         "type_name": "Compunere de funcții inverse cu radicali",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "75e7ec34-6a7d-418c-9b95-ae291874bb15"
     },
     {
       "text": "Fie f(x)=5x+4, g(x)=x−4, ambele pe ℝ. Care este formula lui f∘g?",
@@ -2252,19 +2602,23 @@
       "options": [
         {
           "text": "(f∘g)(x)=5x+4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ab7d4107-a1cf-49cd-867d-6f32241b86b7"
         },
         {
           "text": "(f∘g)(x)=5x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7b990816-9b9f-4b8e-a000-7ed2606b424d"
         },
         {
           "text": "(f∘g)(x)=5x−16",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5a48734f-c3e0-4d9e-92db-dd6611d4b2b0"
         },
         {
           "text": "(f∘g)(x)=5x−17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f41e022-47e6-442a-8ab7-76447a7f62c6"
         }
       ],
       "catalog": {
@@ -2273,7 +2627,8 @@
         "type_name": "Compunerea funcțiilor explicite",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "62b8b375-3a08-4b8d-9537-5a264f93457f"
     },
     {
       "text": "Fie f(x)=|x| și g(x)=x−4, pe ℝ. Calculați (f∘g)(−2)−(g∘f)(−2).",
@@ -2284,19 +2639,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "589a0fbb-f376-45be-959d-6890899a202c"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf3d8369-62d2-401b-8051-3be2c54f98c4"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "65306202-b29c-46d3-9234-d6f3df8f09bb"
         },
         {
           "text": "8",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e523a8fe-2573-4bce-ac95-6309510581e0"
         }
       ],
       "catalog": {
@@ -2305,7 +2664,8 @@
         "type_name": "Compunerea cu module",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "192841ff-25d7-452e-acda-b7b5752d230f"
     },
     {
       "text": "Pe ℕ={0,1,…}, f(n) este ultima cifră a lui 3ⁿ, iar g(n) ultima cifră a lui 2ⁿ. Calculați (f∘g)(7).",
@@ -2316,19 +2676,23 @@
       "options": [
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7b62acbb-8042-4884-a839-4a5ce9ed3206"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "65c091c2-f7fd-4240-8fbb-b9ddd2d048b1"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f9e9907a-8d97-4f57-b7bf-0b341f1fd45d"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7a4abf95-9fa3-4e5b-9e66-fce34d28d13e"
         }
       ],
       "catalog": {
@@ -2337,7 +2701,8 @@
         "type_name": "Compunerea funcțiilor aritmetice",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "83c76164-1142-4c3a-8448-7383d6f099dd"
     },
     {
       "text": "Fie \\(f(t)=\\begin{cases}t^2,&t<0\\\\t+1,&t\\ge0\\end{cases}\\), t∈ℝ, și g(x)=x−4. Care este f∘g?",
@@ -2348,19 +2713,23 @@
       "options": [
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-4)^2,&x<0\\\\x-4+1,&x\\ge0\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "77fbafe3-d8d7-40d7-b1c4-6596a7735b42"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-4)^2,&x<4\\\\x-4+1,&x\\ge 4\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0903a901-4865-4d75-94b1-e741ee382e7b"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-4)^2,&x\\le 4\\\\x-4+1,&x>4\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "467a1e78-fb02-4b97-8462-08010289a2f0"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}x^2-4,&x<4\\\\x-4+1,&x\\ge 4\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "74b5f648-0b2b-4a04-b962-957ea2438a99"
         }
       ],
       "catalog": {
@@ -2369,7 +2738,8 @@
         "type_name": "Compunerea funcțiilor pe ramuri",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8d512f0d-0a6c-456b-8abe-51bf485873ce"
     },
     {
       "text": "Fie f(x)=5x+4 și g(x)=2x+a, x∈ℝ. Pentru ce a avem f∘g=g∘f?",
@@ -2380,19 +2750,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e6139402-5f4c-49e6-bd9c-2214815b36cc"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "865169e1-63a8-42d4-9eed-52a08a487350"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f1864e8e-0e3a-4c4b-bbc9-dcf90bbcb6d8"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fa0b6fa6-c3a6-426d-bfa6-4f2a9ad3570a"
         }
       ],
       "catalog": {
@@ -2401,7 +2775,8 @@
         "type_name": "Comutarea compunerilor",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "38660721-c0d8-4cc0-9d95-a2fb0a79756d"
     },
     {
       "text": "Fie f(x)=5x+4, x∈ℝ. Calculați f aplicată succesiv de 6 ori argumentului 1. Iterarea înseamnă compunere, nu ridicare la putere.",
@@ -2412,19 +2787,23 @@
       "options": [
         {
           "text": "31248",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5dd23e0e-6307-411c-9953-d76604cae732"
         },
         {
           "text": "31250",
-          "is_correct": false
+          "is_correct": false,
+          "id": "721e54ed-cc56-437e-a62c-3b7ee39dd73a"
         },
         {
           "text": "31251",
-          "is_correct": false
+          "is_correct": false,
+          "id": "78cf8574-8b10-4f5d-a263-fdeeb3c52271"
         },
         {
           "text": "31249",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b0fcc06c-5c6a-44a7-b26a-47df36580484"
         }
       ],
       "catalog": {
@@ -2433,7 +2812,8 @@
         "type_name": "Iterarea unei funcții afine",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7ee6c41b-ffec-44b5-8a9a-1f9873144e8c"
     },
     {
       "text": "Există o funcție monotonă f:ℝ→ℝ care satisface f(f(x))=−x+4 pentru orice x?",
@@ -2444,19 +2824,23 @@
       "options": [
         {
           "text": "Nu, compunerea f∘f ar fi ne-descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c2243098-0c6c-4a6c-9d55-87a189305010"
         },
         {
           "text": "Da, f(x)=−x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "27c500c6-5256-4669-9463-e616517c679b"
         },
         {
           "text": "Da, f(x)=x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7ccdc912-799d-41fb-b07e-dfc82b8ffac9"
         },
         {
           "text": "Da, orice funcție constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf232789-b007-4e64-9721-90c9899cdf05"
         }
       ],
       "catalog": {
@@ -2465,7 +2849,8 @@
         "type_name": "Imposibilitate prin monotonie a compunerii",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "006491f1-c9f3-43e5-8d53-9584831ee697"
     },
     {
       "text": "Dacă f,g:ℝ→ℝ sunt strict descrescătoare, ce monotonie are h(x)=f(g(x))+4?",
@@ -2476,19 +2861,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "69f4cce4-32dd-4151-9be9-86bec838e540"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "789d6658-b122-441d-a9c6-f60acfe10b1c"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a957dd8-e2ef-433e-a40f-2a89154da5ea"
         },
         {
           "text": "Obligatoriu nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2bfecbf6-dc54-4fdb-847f-51705326fd03"
         }
       ],
       "catalog": {
@@ -2497,7 +2886,8 @@
         "type_name": "Monotonia compunerii",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e08eb3b8-6708-452e-b724-6dda663383d3"
     },
     {
       "text": "Funcțiile f,g:ℝ→ℝ sunt impare și satisfac f(5)=5, g(5)=5. Ce paritate are h=f∘g?",
@@ -2508,19 +2898,23 @@
       "options": [
         {
           "text": "Pară, dar nu impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7bad559e-fa3f-48e4-9ed1-e00b7188f389"
         },
         {
           "text": "Atât pară, cât și impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aafd77c7-cf48-42da-8f25-b8f519ab0448"
         },
         {
           "text": "Impară, dar nu pară",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f8c96524-10a1-4d64-a445-b41625780dd0"
         },
         {
           "text": "Nici pară, nici impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a4d9a90a-3cfe-4a79-9bde-562196d9f127"
         }
       ],
       "catalog": {
@@ -2529,7 +2923,8 @@
         "type_name": "Paritatea compunerii",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fe22ce73-e5d7-420c-9072-3cfcf954b05a"
     },
     {
       "text": "Definim f:ℝ→ℝ prin f(x)=x dacă x∈ℚ și f(x)=8−x dacă x∉ℚ. Ce proprietăți au f și f∘f?",
@@ -2540,19 +2935,23 @@
       "options": [
         {
           "text": "f este strict crescătoare, iar f∘f este constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3ffd1f7f-a8a6-4564-a04a-4f1344feaca8"
         },
         {
           "text": "f este strict descrescătoare, iar f∘f este identitatea",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9e2f91f0-b929-4886-a5df-d43c56bf8290"
         },
         {
           "text": "f∘f este strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7a341639-a13a-4b97-90d2-c8b0598b613c"
         },
         {
           "text": "f este nemonotonă, iar f∘f este identitatea",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3dfc546f-550d-440b-bdf6-3de2f49377ad"
         }
       ],
       "catalog": {
@@ -2561,7 +2960,8 @@
         "type_name": "Funcție nemonotonă cu pătrat compozițional monoton",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "bd384eff-c6e4-40a2-ab5a-f4d365004f81"
     },
     {
       "text": "Fie f(x)=5x+4, g(x)=ax+b, pe ℝ. Determinați (a;b) astfel încât f(g(x))=x pentru orice x.",
@@ -2572,19 +2972,23 @@
       "options": [
         {
           "text": "(1/5;-4/5)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "de09787a-587d-4574-80b6-d62c142732a6"
         },
         {
           "text": "(5;-4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "59b1d54f-76d1-48a5-a0c2-12da1eeccc74"
         },
         {
           "text": "(1/5;4/5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8290bdcf-2065-46aa-9e4a-ecf88cf22e80"
         },
         {
           "text": "(-1/5;-4/5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5d50690-5f9d-4db5-a2d0-40dcc801fc15"
         }
       ],
       "catalog": {
@@ -2593,7 +2997,8 @@
         "type_name": "Inversare compozițională afină",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "41d5a42b-f231-4cd2-bc94-9d922ae8188d"
     },
     {
       "text": "Fie f(x)=5x+4, pe ℝ. Dacă f(g(x))=10x+9 pentru orice x, calculați g(6).",
@@ -2604,19 +3009,23 @@
       "options": [
         {
           "text": "12",
-          "is_correct": false
+          "is_correct": false,
+          "id": "da1b1bb6-d703-4645-8c64-157457052ed4"
         },
         {
           "text": "13",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9fd8cadf-7107-498d-b00e-14302b06b2d2"
         },
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "21c3edff-8c36-4ee1-af99-8dc455e5b2ec"
         },
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e834fb12-10b7-4caa-868e-11d0ac32ee46"
         }
       ],
       "catalog": {
@@ -2625,7 +3034,8 @@
         "type_name": "Recuperarea unei funcții interioare",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "23715746-c1f3-481b-87d5-f2ddd2fccc11"
     },
     {
       "text": "Fie f(x)=x²+4, x∈ℝ. Rezolvați ecuația f(f(x))=29.",
@@ -2636,19 +3046,23 @@
       "options": [
         {
           "text": "{1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "776485d7-d285-476e-8f58-ee5d764dbbaa"
         },
         {
           "text": "{−5; 5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3ce95c9f-9379-4b77-bf55-b84d7412c338"
         },
         {
           "text": "{−1; 1}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c27ac80e-b7f4-4120-8f5b-5d8db1e49174"
         },
         {
           "text": "∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8f7c85aa-05d5-488e-9b5d-56625ac7e55d"
         }
       ],
       "catalog": {
@@ -2657,7 +3071,8 @@
         "type_name": "Ecuații cu iterații",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6039b52e-8a30-4b6d-824a-368428bbc929"
     },
     {
       "text": "Fie f:ℝ→ℝ strict crescătoare și f(f(x))=x pentru orice x. Calculați f(6).",
@@ -2668,19 +3083,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "90e68824-a76a-45e9-a724-93b63afb34ab"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e28e4312-01c1-45e5-a927-409557818a1b"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c81cb385-6c29-4f5d-818f-adf653334fa4"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d518d431-bf29-4734-a6a6-2e1f01f81275"
         }
       ],
       "catalog": {
@@ -2689,7 +3108,8 @@
         "type_name": "Iterată identică și monotonie",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "88e60b74-7898-4dc3-989f-aba1eaf0fa0f"
     },
     {
       "text": "Pe ℕ={0,1,…}, fie f(n)=5n și g(n)=⌊n/5⌋. Care relație este adevărată?",
@@ -2700,19 +3120,23 @@
       "options": [
         {
           "text": "g∘f=Id, dar f∘g≠Id",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8cb26de9-e6ef-4fee-b07e-fec00168b143"
         },
         {
           "text": "f∘g=Id, dar g∘f≠Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fabb845e-6002-4e41-82a8-247991a04fd8"
         },
         {
           "text": "Ambele compuneri sunt Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0fddf09e-2959-46b7-b9b8-948d2a803b25"
         },
         {
           "text": "Niciuna dintre compuneri nu este Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a2554482-b6da-436a-b19d-b21e0e49d134"
         }
       ],
       "catalog": {
@@ -2721,7 +3145,8 @@
         "type_name": "Inverse într-un singur sens pe ℕ",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4eaefef3-81cb-4f29-98b5-88949986eda3"
     },
     {
       "text": "Poate exista f:ℝ→ℝ cu f²(x)=5x și f³(x)=6x pentru orice x? Aici f² și f³ sunt iterate prin compunere.",
@@ -2732,19 +3157,23 @@
       "options": [
         {
           "text": "Da, f(x)=5x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6edecc71-a89d-45f3-bfa9-35dfeb07e288"
         },
         {
           "text": "Nu, cele două moduri de a calcula f⁶ sunt incompatibile",
-          "is_correct": true
+          "is_correct": true,
+          "id": "536d3820-6a1e-4e3a-a8a3-296366bd233e"
         },
         {
           "text": "Da, f(x)=6x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e7ca8c1d-da07-411d-9686-8882675c483a"
         },
         {
           "text": "Da, f(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7daad3c9-ace1-4b5e-af73-15216eea39f7"
         }
       ],
       "catalog": {
@@ -2753,7 +3182,8 @@
         "type_name": "Compatibilitatea a două iterate",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "cd292956-3630-4fe1-9635-c58cd2a9984f"
     },
     {
       "text": "Pentru ce a∈ℝ există f:ℝ→ℝ cu f²(x)=x și f³(x)=ax+4 pentru orice x? Puterile desemnează iterate.",
@@ -2764,19 +3194,23 @@
       "options": [
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4b97ac7d-7ecc-4208-b56d-ac5925d10368"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d006c25f-cd7c-40a4-929e-3d14b9296506"
         },
         {
           "text": "-1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "854ff948-7e00-49b1-acf2-22abad09e7de"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2f76e940-2963-4382-b9a1-85bbb27f9b76"
         }
       ],
       "catalog": {
@@ -2785,7 +3219,8 @@
         "type_name": "Parametru în ecuații de iterare",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b2705294-a448-45e5-aea2-9bf5198466fe"
     },
     {
       "text": "O mulțime A are 9 elemente. O funcție f:A→A satisface f(f(x))=x pentru orice x∈A. Care este numărul MINIM posibil de puncte fixe?",
@@ -2796,19 +3231,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "da9f1e81-c488-4036-b84d-cc05266e6d28"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "579a4af2-1261-403b-a84c-0166de8c14df"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f933d0df-fd70-4780-b9a0-4e5842ae149d"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3e0e7d5c-6d53-4190-b6a3-7e195cab3972"
         }
       ],
       "catalog": {
@@ -2817,7 +3256,8 @@
         "type_name": "Punct fix pentru involuții finite impare",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "58fdacb6-f238-4574-b5c1-d111e455bde3"
     },
     {
       "text": "Fie f(x)=x+4⌊x⌋, x∈ℝ. Calculați iterata de ordin 6 în x=−13/3.",
@@ -2828,19 +3268,23 @@
       "options": [
         {
           "text": "-234373/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1f41c49b-c8e5-4fde-9e3c-26ef32eb626b"
         },
         {
           "text": "-234376/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7850093c-ba9a-4aa0-aadd-487cc8be539b"
         },
         {
           "text": "-234370/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "129cb28c-2646-4ecd-ac43-c96fd76c2ddb"
         },
         {
           "text": "-234367/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3df3aead-9453-4168-b8be-650241afe2ac"
         }
       ],
       "catalog": {
@@ -2849,7 +3293,8 @@
         "type_name": "Iterarea unei funcții cu parte întreagă",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "96c5ac67-1e5a-45a0-b1ec-316b7f41082f"
     },
     {
       "text": "Fie f:{−4,…,4}→ℝ, f(x)=x. Câte restricții la subdomenii NEVIDE A au numai valori strict pozitive?",
@@ -2860,19 +3305,23 @@
       "options": [
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fc3ab519-a7ec-4730-913a-6156a667d46f"
         },
         {
           "text": "15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a65cbce6-b621-402e-90f4-1fe9eead5c87"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "334af30c-8b97-432d-a748-346d75c21585"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "966ca2bd-6e1f-4e13-824d-6ee95f774c21"
         }
       ],
       "catalog": {
@@ -2881,7 +3330,8 @@
         "type_name": "Numărarea restricțiilor cu imagini impuse",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6ac7a1a5-dcd5-425c-911a-9ba5a40c896c"
     },
     {
       "text": "Câte funcții f:{1;2;3}→{4;5;7} satisfac f(1)+f(2)+f(3)=15?",
@@ -2892,19 +3342,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c8f5be4-40a8-400c-b733-aba8262a6232"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "777fccce-5f96-4516-9b0f-04b21284abd2"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cc2361f9-b00d-4751-8f98-348c053dca24"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d9aa5e52-f75a-4771-94d0-1ae9fa2026e9"
         }
       ],
       "catalog": {
@@ -2913,7 +3367,8 @@
         "type_name": "Funcții finite cu suma imaginilor prescrisă",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4dfabf2f-a4aa-405a-97dc-4b57765fe746"
     },
     {
       "text": "Fie f:ℝ→ℝ cu f(x)+2f(8−x)=x pentru orice x. Calculați f(5).",
@@ -2924,19 +3379,23 @@
       "options": [
         {
           "text": "-2/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "19f04cc1-4b0c-4c0e-bbe0-ccb0e8e8841a"
         },
         {
           "text": "4/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "68223133-a7ea-4e5d-ba7f-6b33107a5e06"
         },
         {
           "text": "7/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "95a52799-cd0d-4105-a475-021a1d14c743"
         },
         {
           "text": "1/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "856b5705-d276-4643-ba09-64d4d5b3008b"
         }
       ],
       "catalog": {
@@ -2945,7 +3404,8 @@
         "type_name": "Recuperarea funcțiilor cu argument reflectat",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "04a05c03-2a54-4206-99fb-88e972066739"
     },
     {
       "text": "Fie \\(f:(4,6)\\to(-1,1),\\ f(x)=\\frac{2(x-5)}{1+(x-5)^2}\\) și \\(g:(-1,1)\\to(4,6),\\ g(y)=5+\\frac{\\sqrt{1+y}-\\sqrt{1-y}}{\\sqrt{1+y}+\\sqrt{1-y}}\\). Calculați \\((g\\circ f)(5+1/7)\\).",
@@ -2956,19 +3416,23 @@
       "options": [
         {
           "text": "36/7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d24dbf10-f913-4b5b-b231-b0e6fa192173"
         },
         {
           "text": "29/7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07b73acf-d96b-4316-9f89-6ffc992d4e50"
         },
         {
           "text": "43/7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3bbd4c81-3c13-4372-ae0c-39c6816bf63b"
         },
         {
           "text": "50/7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d589c9d-79f5-48b5-9578-390ce6add01a"
         }
       ],
       "catalog": {
@@ -2977,7 +3441,8 @@
         "type_name": "Compunere de funcții inverse cu radicali",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "729351c5-2813-4337-8935-3c47257ea310"
     },
     {
       "text": "Fie f(x)=6x+5, g(x)=x−5, ambele pe ℝ. Care este formula lui f∘g?",
@@ -2988,19 +3453,23 @@
       "options": [
         {
           "text": "(f∘g)(x)=6x+5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4559d8b7-c0d8-4701-9fb7-4f82263fbe6d"
         },
         {
           "text": "(f∘g)(x)=6x−25",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c60757e7-1f67-4200-bc73-8ba9026daff2"
         },
         {
           "text": "(f∘g)(x)=6x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "086ccc91-f483-4093-aa7d-d05c43d24b47"
         },
         {
           "text": "(f∘g)(x)=6x−26",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c0bbc167-5a5c-4c3b-92ca-db8bb4103929"
         }
       ],
       "catalog": {
@@ -3009,7 +3478,8 @@
         "type_name": "Compunerea funcțiilor explicite",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "19e3782a-4359-4dbc-bbb6-0eb699736edf"
     },
     {
       "text": "Fie f(x)=|x| și g(x)=x−5, pe ℝ. Calculați (f∘g)(−2)−(g∘f)(−2).",
@@ -3020,19 +3490,23 @@
       "options": [
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "962c2b6f-fd0d-4c5a-aca4-d8771c387cd0"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5bd785d0-7e52-44e5-b5da-16d19d197717"
         },
         {
           "text": "10",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cae0df2b-ef51-4745-8c42-3b1abff3b46a"
         },
         {
           "text": "12",
-          "is_correct": false
+          "is_correct": false,
+          "id": "caf9fad5-a61b-4f1e-ae4e-bfbdcc4b86fe"
         }
       ],
       "catalog": {
@@ -3041,7 +3515,8 @@
         "type_name": "Compunerea cu module",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8f125403-7b4d-4e0d-aa3d-a1e398dc58c1"
     },
     {
       "text": "Pe ℕ={0,1,…}, f(n) este ultima cifră a lui 3ⁿ, iar g(n) ultima cifră a lui 2ⁿ. Calculați (f∘g)(8).",
@@ -3052,19 +3527,23 @@
       "options": [
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "74acf791-283a-4b5b-a417-e9e06d52329a"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b104b0d-00f2-4cc7-8ac2-ab3271b4bf2b"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c59f99c4-eb59-4c00-8c1b-5abe22518560"
         },
         {
           "text": "9",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f6ad8620-eb83-4cfa-9ab7-ffeb6f305678"
         }
       ],
       "catalog": {
@@ -3073,7 +3552,8 @@
         "type_name": "Compunerea funcțiilor aritmetice",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "da31041d-4f62-4696-a63c-c8382c931b8d"
     },
     {
       "text": "Fie \\(f(t)=\\begin{cases}t^2,&t<0\\\\t+1,&t\\ge0\\end{cases}\\), t∈ℝ, și g(x)=x−5. Care este f∘g?",
@@ -3084,19 +3564,23 @@
       "options": [
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-5)^2,&x<5\\\\x-5+1,&x\\ge 5\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0a908df7-2d8f-47d2-bf93-80b3636be5e7"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-5)^2,&x<0\\\\x-5+1,&x\\ge0\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "52b6e647-0594-46a1-9d27-d52d273f044e"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}(x-5)^2,&x\\le 5\\\\x-5+1,&x>5\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b8ac9f51-8bd0-4a2c-9b95-542bd83ba87a"
         },
         {
           "text": "\\((f\\circ g)(x)=\\begin{cases}x^2-5,&x<5\\\\x-5+1,&x\\ge 5\\end{cases}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5039cfe8-1b93-422f-b249-799ab2324fc7"
         }
       ],
       "catalog": {
@@ -3105,7 +3589,8 @@
         "type_name": "Compunerea funcțiilor pe ramuri",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7d3e3672-50e3-4820-8ca3-d1cc2ebbafac"
     },
     {
       "text": "Fie f(x)=6x+5 și g(x)=2x+a, x∈ℝ. Pentru ce a avem f∘g=g∘f?",
@@ -3116,19 +3601,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "42e5c33d-bb34-405e-8ad5-29a140ae0345"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "03abd5b1-7e5b-40a3-9ab5-9013c4e34d72"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d71ec9a0-c672-49d1-97c2-9f2ed1cb35c6"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e295b58e-e7dc-49b0-b48f-24bcece2be5a"
         }
       ],
       "catalog": {
@@ -3137,7 +3626,8 @@
         "type_name": "Comutarea compunerilor",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7ee165eb-a720-4b1f-9997-c5cdbc43142d"
     },
     {
       "text": "Fie f(x)=6x+5, x∈ℝ. Calculați f aplicată succesiv de 7 ori argumentului 1. Iterarea înseamnă compunere, nu ridicare la putere.",
@@ -3148,19 +3638,23 @@
       "options": [
         {
           "text": "559870",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8931ee0f-751a-4ba7-8b27-254d1670efb1"
         },
         {
           "text": "559872",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d0c51ff5-4210-470d-87a4-0368c0670d8b"
         },
         {
           "text": "559871",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c729a2e0-ed8c-419f-a0bd-6a9f302f3d13"
         },
         {
           "text": "559873",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4bd4fc47-71cc-4bba-a666-e4d8dcafc6b5"
         }
       ],
       "catalog": {
@@ -3169,7 +3663,8 @@
         "type_name": "Iterarea unei funcții afine",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e49767e1-c8f7-48b9-92f0-3e02b17ad21c"
     },
     {
       "text": "Există o funcție monotonă f:ℝ→ℝ care satisface f(f(x))=−x+5 pentru orice x?",
@@ -3180,19 +3675,23 @@
       "options": [
         {
           "text": "Da, f(x)=−x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f4711c8e-5153-4e8b-b8b1-d72b809b2ec1"
         },
         {
           "text": "Da, f(x)=x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "70cfd2cf-3a0e-44f7-b3cb-03e800ee40ef"
         },
         {
           "text": "Da, orice funcție constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c1427a82-96d2-4ee2-a722-1b38a363e418"
         },
         {
           "text": "Nu, compunerea f∘f ar fi ne-descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3c528f03-ada5-42db-8008-1473336ed5dd"
         }
       ],
       "catalog": {
@@ -3201,7 +3700,8 @@
         "type_name": "Imposibilitate prin monotonie a compunerii",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "61d39784-afe6-4718-b756-f0f071264139"
     },
     {
       "text": "Dacă f,g:ℝ→ℝ sunt strict descrescătoare, ce monotonie are h(x)=f(g(x))+5?",
@@ -3212,19 +3712,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "31c48708-04ad-4711-943a-950ea3d3eeca"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8c4ed5b4-e01f-4028-9761-9017d00f035d"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e5ec9d1d-381d-4b57-962c-fdc6ee6f83b6"
         },
         {
           "text": "Obligatoriu nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "069c595c-617a-4be5-90a4-a91955bf9eb1"
         }
       ],
       "catalog": {
@@ -3233,7 +3737,8 @@
         "type_name": "Monotonia compunerii",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "093cbac4-0085-4d83-9f87-4ec001352101"
     },
     {
       "text": "Funcțiile f,g:ℝ→ℝ sunt impare și satisfac f(6)=6, g(6)=6. Ce paritate are h=f∘g?",
@@ -3244,19 +3749,23 @@
       "options": [
         {
           "text": "Pară, dar nu impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2a60b07b-c954-4492-a418-7eb8464be671"
         },
         {
           "text": "Impară, dar nu pară",
-          "is_correct": true
+          "is_correct": true,
+          "id": "993d6e8d-ab29-4f2f-a5d8-a4460eaa53a2"
         },
         {
           "text": "Atât pară, cât și impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "902a51c9-0ee8-4f5e-975e-7991be3d9a6e"
         },
         {
           "text": "Nici pară, nici impară",
-          "is_correct": false
+          "is_correct": false,
+          "id": "adcc2ea4-eb37-4ae3-a584-105956b1edd6"
         }
       ],
       "catalog": {
@@ -3265,7 +3774,8 @@
         "type_name": "Paritatea compunerii",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e769b6ad-17ca-42ca-9696-a7dd2148ac2e"
     },
     {
       "text": "Definim f:ℝ→ℝ prin f(x)=x dacă x∈ℚ și f(x)=10−x dacă x∉ℚ. Ce proprietăți au f și f∘f?",
@@ -3276,19 +3786,23 @@
       "options": [
         {
           "text": "f este strict crescătoare, iar f∘f este constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aaf9dcc4-67f3-4521-8fc5-6acab3180c34"
         },
         {
           "text": "f este strict descrescătoare, iar f∘f este identitatea",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d8a96678-8905-420a-a167-bcb0992f6181"
         },
         {
           "text": "f este nemonotonă, iar f∘f este identitatea",
-          "is_correct": true
+          "is_correct": true,
+          "id": "881d3278-9c06-4dc4-9f32-2c956688fcc9"
         },
         {
           "text": "f∘f este strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3d7e0937-3f29-470a-8c41-da73ff845ea3"
         }
       ],
       "catalog": {
@@ -3297,7 +3811,8 @@
         "type_name": "Funcție nemonotonă cu pătrat compozițional monoton",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "588dd78c-30df-40be-95ef-6ad316eddd60"
     },
     {
       "text": "Fie f(x)=6x+5, g(x)=ax+b, pe ℝ. Determinați (a;b) astfel încât f(g(x))=x pentru orice x.",
@@ -3308,19 +3823,23 @@
       "options": [
         {
           "text": "(6;-5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d2996af2-d16d-48e2-8898-ae5ac9afe965"
         },
         {
           "text": "(1/6;5/6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "45fafe88-0472-4559-8116-c98c73e120b6"
         },
         {
           "text": "(-1/6;-5/6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b0925f71-2d6a-4a4c-8c25-a9e0866950ef"
         },
         {
           "text": "(1/6;-5/6)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c6396221-86ea-41e3-8578-b6737bd98d3e"
         }
       ],
       "catalog": {
@@ -3329,7 +3848,8 @@
         "type_name": "Inversare compozițională afină",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b139a3e1-842b-4bf0-83a8-1f0942b81280"
     },
     {
       "text": "Fie f(x)=6x+5, pe ℝ. Dacă f(g(x))=12x+11 pentru orice x, calculați g(7).",
@@ -3340,19 +3860,23 @@
       "options": [
         {
           "text": "15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a6e5d222-568d-4c85-9d65-80ca3105ea7b"
         },
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2b3f3905-1231-4045-a762-3bba9a682baf"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "de896c9f-53db-4116-afd8-93cc6fca3bf8"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1910bc53-6184-4ff2-82a9-af15631d8730"
         }
       ],
       "catalog": {
@@ -3361,7 +3885,8 @@
         "type_name": "Recuperarea unei funcții interioare",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7af78ee0-13a8-4af5-87e6-1a4c64b25865"
     },
     {
       "text": "Fie f(x)=x²+5, x∈ℝ. Rezolvați ecuația f(f(x))=41.",
@@ -3372,19 +3897,23 @@
       "options": [
         {
           "text": "{1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5cb040c-6c12-49c9-8272-3a3cf146b4fb"
         },
         {
           "text": "{−1; 1}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ccad7888-76b3-414d-90f0-8252ebe3dea9"
         },
         {
           "text": "{−6; 6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b3040661-4339-4f26-a740-fa6aa743f2bb"
         },
         {
           "text": "∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fe616ad8-88e5-4770-8c24-e31f70971710"
         }
       ],
       "catalog": {
@@ -3393,7 +3922,8 @@
         "type_name": "Ecuații cu iterații",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3af7eb01-889c-4070-9ef6-3dc92a40000f"
     },
     {
       "text": "Fie f:ℝ→ℝ strict crescătoare și f(f(x))=x pentru orice x. Calculați f(7).",
@@ -3404,19 +3934,23 @@
       "options": [
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bd66bb35-a337-46c3-b645-e3d5de9cf940"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b0f4ed5a-416e-4fdf-9b6b-da1334e40150"
         },
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ae29e10d-0c87-436b-9710-626bc1a2ab1a"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "68bb42f1-9bca-4bea-a545-22c07c76ff5e"
         }
       ],
       "catalog": {
@@ -3425,7 +3959,8 @@
         "type_name": "Iterată identică și monotonie",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d6bab78f-521f-4149-bd01-d3d62e593462"
     },
     {
       "text": "Pe ℕ={0,1,…}, fie f(n)=6n și g(n)=⌊n/6⌋. Care relație este adevărată?",
@@ -3436,19 +3971,23 @@
       "options": [
         {
           "text": "f∘g=Id, dar g∘f≠Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "544b1b71-4d41-4ad3-85e3-6c1cab773e39"
         },
         {
           "text": "Ambele compuneri sunt Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f5f5630e-7a5a-45c0-a9a7-c4a0a0e723e9"
         },
         {
           "text": "Niciuna dintre compuneri nu este Id",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ca1fe548-1420-472e-83b5-1f0077b10983"
         },
         {
           "text": "g∘f=Id, dar f∘g≠Id",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ef0d520c-615b-410c-890f-fe826ac3d3e5"
         }
       ],
       "catalog": {
@@ -3457,7 +3996,8 @@
         "type_name": "Inverse într-un singur sens pe ℕ",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "19c098fa-0b88-43a4-a196-1ca3234ad0a1"
     },
     {
       "text": "Poate exista f:ℝ→ℝ cu f²(x)=6x și f³(x)=7x pentru orice x? Aici f² și f³ sunt iterate prin compunere.",
@@ -3468,19 +4008,23 @@
       "options": [
         {
           "text": "Nu, cele două moduri de a calcula f⁶ sunt incompatibile",
-          "is_correct": true
+          "is_correct": true,
+          "id": "eb3b12d7-9660-4bb9-b74c-3889699783eb"
         },
         {
           "text": "Da, f(x)=6x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "12bbd8ae-a990-4cb1-8a5b-fe47ead44921"
         },
         {
           "text": "Da, f(x)=7x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f35d164-130c-481a-acb3-c4df6d0ea74b"
         },
         {
           "text": "Da, f(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "431b20b0-1c7a-4aab-b5d1-64d020893995"
         }
       ],
       "catalog": {
@@ -3489,7 +4033,8 @@
         "type_name": "Compatibilitatea a două iterate",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b4963acb-1c94-4e10-b19e-86240d688ddc"
     },
     {
       "text": "Pentru ce a∈ℝ există f:ℝ→ℝ cu f²(x)=x și f³(x)=ax+5 pentru orice x? Puterile desemnează iterate.",
@@ -3500,19 +4045,23 @@
       "options": [
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "788cc800-9874-4c9e-bc03-1058189abc70"
         },
         {
           "text": "-1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ad418017-8595-47b2-8df1-054b920db58e"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f9a52af4-d452-4bd1-857a-e007f1ff8a04"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "addfc9a7-af81-4fc9-95ac-0ade0c44aa0d"
         }
       ],
       "catalog": {
@@ -3521,7 +4070,8 @@
         "type_name": "Parametru în ecuații de iterare",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "908ad315-f9ff-4aa1-b365-7a6f8add7110"
     },
     {
       "text": "O mulțime A are 11 elemente. O funcție f:A→A satisface f(f(x))=x pentru orice x∈A. Care este numărul MINIM posibil de puncte fixe?",
@@ -3532,19 +4082,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3c40ea88-7b64-4760-98b7-4bd2242cc6d3"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e2a9765e-2f47-403f-814f-2a3539f2aa73"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "727c52f4-03a6-440d-ab2a-f5edbcac3bef"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7d450921-6fbb-4f9c-95e0-a089588b6be2"
         }
       ],
       "catalog": {
@@ -3553,7 +4107,8 @@
         "type_name": "Punct fix pentru involuții finite impare",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "61724ee5-a39e-4513-8248-8c90a063ccb3"
     },
     {
       "text": "Fie f(x)=x+5⌊x⌋, x∈ℝ. Calculați iterata de ordin 7 în x=−16/3.",
@@ -3564,19 +4119,23 @@
       "options": [
         {
           "text": "-5038849/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b7b859b5-2dba-4275-98de-0856a2aedd11"
         },
         {
           "text": "-5038843/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8861b4c1-80d2-4244-a321-5107778e9973"
         },
         {
           "text": "-5038840/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c4f6d2b0-a221-4126-87f0-d085abd1020f"
         },
         {
           "text": "-5038846/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "73e94601-f89b-45b9-ad7f-c79ceac84040"
         }
       ],
       "catalog": {
@@ -3585,7 +4144,8 @@
         "type_name": "Iterarea unei funcții cu parte întreagă",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "13399262-2815-4d86-84a9-859988b03583"
     },
     {
       "text": "Fie f:{−5,…,5}→ℝ, f(x)=x. Câte restricții la subdomenii NEVIDE A au numai valori strict pozitive?",
@@ -3596,19 +4156,23 @@
       "options": [
         {
           "text": "31",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b5f2d018-6912-4217-a4e5-060a4e03fdca"
         },
         {
           "text": "30",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f992b3e0-7f23-4ef3-8bb9-d3a3a97e3af4"
         },
         {
           "text": "32",
-          "is_correct": false
+          "is_correct": false,
+          "id": "38a43bf7-3e3c-402a-834b-146528cfb807"
         },
         {
           "text": "33",
-          "is_correct": false
+          "is_correct": false,
+          "id": "df3d5062-26c7-4881-8107-7bc816b6d819"
         }
       ],
       "catalog": {
@@ -3617,7 +4181,8 @@
         "type_name": "Numărarea restricțiilor cu imagini impuse",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0f15ab26-527e-4002-bae3-964eeaaaa2ec"
     },
     {
       "text": "Câte funcții f:{1;2;3}→{5;6;8} satisfac f(1)+f(2)+f(3)=18?",
@@ -3628,19 +4193,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bd1213b-6c0c-4258-b8f4-88d443fe3ec6"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "74819b18-90df-4afd-b1a6-a7b22e52711d"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0c2147d2-30b5-44cb-ad60-222e85dc7df5"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2959ac3b-5465-4ac0-94c8-7101807df536"
         }
       ],
       "catalog": {
@@ -3649,7 +4218,8 @@
         "type_name": "Funcții finite cu suma imaginilor prescrisă",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "94456a3e-0b41-4ccb-b63b-a7f2fb4dcdf7"
     },
     {
       "text": "Fie f:ℝ→ℝ cu f(x)+2f(10−x)=x pentru orice x. Calculați f(6).",
@@ -3660,19 +4230,23 @@
       "options": [
         {
           "text": "-1/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bc0e5869-c389-4c8c-9c11-6fd1a9e4bb99"
         },
         {
           "text": "5/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "405ae6d0-8295-438c-a722-a9d0cb937de9"
         },
         {
           "text": "2/3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b6b811a8-6e81-4cb8-8f08-4763cff43404"
         },
         {
           "text": "8/3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "baac6a3d-5e3a-4b0a-a4ec-7167f38df244"
         }
       ],
       "catalog": {
@@ -3681,7 +4255,9 @@
         "type_name": "Recuperarea funcțiilor cu argument reflectat",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5d25b7af-0282-4075-978f-193fc0775328"
     }
-  ]
+  ],
+  "id": "8404571c-0b4b-413f-930c-07838a38a9b7"
 }

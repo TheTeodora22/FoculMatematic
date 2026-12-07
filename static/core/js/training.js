@@ -34,6 +34,15 @@
         return document.querySelector("[name=csrfmiddlewaretoken]")?.value || "";
     }
 
+    function reportSaveFailure(question, code, requestId = "") {
+        if (window.navigator?.onLine === false) return;
+        fetch('/feedback/client-error/', {
+            method: 'POST', credentials: 'same-origin', keepalive: true,
+            headers: {'Content-Type': 'application/json', 'X-CSRFToken': getCsrfToken()},
+            body: JSON.stringify({code, question_id: question.id, request_id: requestId}),
+        }).catch(() => {});
+    }
+
     function isSolved(question) {
         return question.status === "correct";
     }
@@ -318,7 +327,7 @@
         const first = isMultiplication ? item.multiplicand : isAddition ? item.addend1 : item.minuend;
         const second = isMultiplication ? item.multiplier : isAddition ? item.addend2 : item.subtrahend;
         const markers = isAddition || isMultiplication ? item.carry_columns : item.borrow_columns;
-        const width = item.correct_result.length;
+        const width = item.result_width ?? item.correct_result.length;
         const decimalPlaces = Number(item.decimal_places || 0);
         const firstDecimalPlaces = Number(item.multiplicand_decimal_places ?? decimalPlaces);
         const secondDecimalPlaces = Number(item.multiplier_decimal_places ?? decimalPlaces);
@@ -427,7 +436,7 @@
             `<span class="vertical-sign"></span><div class="vertical-digits">${rowHtml(rowNames[0])}</div>` +
             `<span class="vertical-sign">${isDivision ? ":" : isMultiplication ? "×" : isAddition ? "+" : "−"}</span><div class="vertical-digits">${rowHtml(rowNames[1])}</div>` +
             `<span class="vertical-sign"></span><div class="vertical-rule"></div>` +
-            `<span class="vertical-sign"></span><div class="vertical-digits">${rowHtml("result")}</div>` +
+            `<span class="vertical-sign"></span><div class="vertical-digits">${rowHtml(rowNames[2])}</div>` +
             `</div>` +
             (solved ? "" : `<button type="submit" class="btn btn-press">Verifică răspunsul</button>`) +
             `</form>`
@@ -621,7 +630,7 @@
         const right = item.right_order
             .map((pairIndex) => {
                 const owner = Object.keys(question.matchValues).find((key) => Number(question.matchValues[key]) === pairIndex);
-                return `<button type="button" class="factor-match-card factor-match-card--right${owner === undefined ? "" : " factor-match-card--paired"}" data-match-right="${pairIndex}"${solved ? " disabled" : ""}><span>${escapeHtml(item.pairs[pairIndex].right)}</span>${owner === undefined ? "" : `<b>${Number(owner) + 1}</b>`}</button>`;
+                return `<button type="button" class="factor-match-card factor-match-card--right${owner === undefined ? "" : " factor-match-card--paired"}" data-match-right="${pairIndex}"${solved ? " disabled" : ""}><span>${escapeHtml((item.match_choices?.[pairIndex] ?? item.pairs[pairIndex].right))}</span>${owner === undefined ? "" : `<b>${Number(owner) + 1}</b>`}</button>`;
             })
             .join("");
         return (
@@ -777,7 +786,7 @@
         if (!question.matchValues) question.matchValues = {};
         if (solved) item.pairs.forEach((_, index) => { question.matchValues[index] = index; });
         const left = item.pairs.map((pair, index) => `<button type="button" draggable="${solved ? "false" : "true"}" class="factor-match-card base-match-card${question.activeMatchLeft === index ? " factor-match-card--active" : ""}" data-match-left="${index}"${solved ? " disabled" : ""}><span>${escapeHtml(pair.left)}</span><span class="base-drag-handle">⋮⋮</span></button>`).join("");
-        const right = item.right_order.map(pairIndex => { const owner = Object.keys(question.matchValues).find(key => Number(question.matchValues[key]) === pairIndex); return `<button type="button" class="factor-match-card base-match-card base-match-drop${owner === undefined ? "" : " factor-match-card--paired"}" data-match-right="${pairIndex}"${solved ? " disabled" : ""}><span>${escapeHtml(item.pairs[pairIndex].right)}</span>${owner === undefined ? "" : `<b>${Number(owner) + 1}</b>`}</button>`; }).join("");
+        const right = item.right_order.map(pairIndex => { const owner = Object.keys(question.matchValues).find(key => Number(question.matchValues[key]) === pairIndex); return `<button type="button" class="factor-match-card base-match-card base-match-drop${owner === undefined ? "" : " factor-match-card--paired"}" data-match-right="${pairIndex}"${solved ? " disabled" : ""}><span>${escapeHtml((item.match_choices?.[pairIndex] ?? item.pairs[pairIndex].right))}</span>${owner === undefined ? "" : `<b>${Number(owner) + 1}</b>`}</button>`; }).join("");
         return `<form class="training-factor-match-form interactive-form"><p class="interactive-instruction">Trage fiecare cartonaș din stânga peste perechea sa. Poți și să le apeși pe rând.</p><div class="factor-match-board"><div>${left}</div><div>${right}</div></div>${solved ? "" : '<button type="submit" class="btn btn-press">Verifică perechile</button>'}</form>`;
     }
 
@@ -831,7 +840,7 @@
             const quantity = question.answerValues.quantity ?? item.initial_quantity;
             const value = question.answerValues.value ?? item.initial_value;
             const maxQuantity = Math.max(item.initial_quantity, item.target_quantity) * 2;
-            const maxValue = Math.max(item.initial_value, item.target_value) * 2;
+            const maxValue = item.value_limit ?? Math.max(item.initial_value, item.target_value) * 2;
             body = `<div class="unit-visual-compare"><section><h3>De la</h3>${unitIcons(item.icon, item.initial_quantity)}<strong>${escapeHtml(item.initial_quantity)} ${escapeHtml(item.unit)} → ${escapeHtml(item.initial_value)}</strong></section><span class="unit-big-arrow">→</span><section><h3>La</h3>${unitIcons(item.icon, quantity, "unit-icon-cloud unit-icon-cloud--target")}${unitRange(question, "quantity", "Cantitate", 1, maxQuantity, 1, quantity, solved)}${unitRange(question, "value", "Valoare", 1, maxValue, 1, value, solved)}</section></div>`;
         } else if (item.mode === "unit_path" || item.mode === "operation_drop") {
             const nodes = item.mode === "unit_path" ? item.values.map((value, index) => `${value}${index === 1 ? " unitate" : " unități"}`) : item.nodes;
@@ -1011,7 +1020,7 @@
         } else if (item.mode === "reverse_arrows") {
             body=`${reverseChainHtml(item,question.answerValues.direction==="reverse")}<p class="interactive-instruction">Întoarce sensul, apoi completează operațiile inverse.</p>${reverseChoices(question,"direction",[{value:"reverse",label:"Întoarce săgețile"},{value:"forward",label:"Păstrează sensul"}],solved)}${reverseFields(question,solved,Object.keys(item.answers).filter(k=>k.startsWith("op:")))}`;
         } else if (item.mode === "pair_inverse") {
-            const rights=item.pairs.map(pair=>pair.right);
+            const rights=item.match_choices || item.pairs.map(pair=>pair.right);
             body=`<div class="reverse-pairs">${item.pairs.map((pair,index)=>`<label><strong>${escapeHtml(pair.left)}</strong><span>↔</span><select data-reverse-select="pair:${index}"${solved?" disabled":""}><option value="">Alege inversa</option>${rights.map(value=>`<option value="${escapeHtml(value)}"${question.answerValues[`pair:${index}`]===value?" selected":""}>${escapeHtml(value)}</option>`).join("")}</select></label>`).join("")}</div>`;
         } else if (item.mode === "order_reverse") {
             body=`${reverseChainHtml(item,false)}<div class="reverse-order">${item.steps.map((_,position)=>`<label><b>${position+1}</b><select data-reverse-select="position:${position}"${solved?" disabled":""}><option value="">Alege pasul</option>${item.steps.map((step,index)=>`<option value="${index}"${String(question.answerValues[`position:${position}`])===String(index)?" selected":""}>${escapeHtml(step)}</option>`).join("")}</select></label>`).join("")}</div>`;
@@ -1555,7 +1564,7 @@
             return form(`${item.expression ? `<div class="algebra-expression">${escapeHtml(item.expression)}</div>` : ""}<div class="algebra-choice-row">${item.choices.map((choice, index) => `<button type="button" data-algebra-choice="${index}" class="${selected === String(index) ? "is-selected" : ""}"${solved ? " disabled" : ""}>${escapeHtml(choice)}</button>`).join("")}</div>`);
         }
         if (["match", "classify"].includes(item.mode)) {
-            const options = item.options || item.pairs.map(pair => pair.right);
+            const options = item.options || item.match_choices || item.pairs.map(pair => pair.right);
             return form(`<div class="algebra-match-board">${item.pairs.map((pair, index) => `<label><strong>${escapeHtml(pair.left)}</strong><span>→</span><select data-algebra-key="match:${index}"${solved ? " disabled" : ""}><option value="">Alege</option>${options.map((option, optionIndex) => `<option value="${optionIndex}"${String(question.answerValues[`match:${index}`] ?? "") === String(optionIndex) ? " selected" : ""}>${escapeHtml(option)}</option>`).join("")}</select></label>`).join("")}</div>`);
         }
         if (item.mode === "error") {
@@ -1769,8 +1778,7 @@
             return `<form class="training-common-denominator-form interactive-form"><p class="interactive-instruction">Apasă pașii în ordinea în care trebuie efectuat calculul. Un pas așezat poate fi retras.</p><div class="fraction-step-pool">${pool || "Toți pașii au fost așezați."}</div><div class="fraction-step-result">${result || "Ordinea construită va apărea aici."}</div>${solved ? "" : '<button type="submit" class="btn btn-press">Verifică ordinea</button>'}</form>`;
         }
         if (item.mode === "match") {
-            const options = item.result_order.map(index => `<option value="${index}">${escapeHtml(item.pairs[index].result)}</option>`).join("");
-            const rows = item.pairs.map((pair,index) => `<label class="fraction-match-row"><strong>${escapeHtml(pair.operation)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Rezultatul calculului ${index + 1}"${solved ? " disabled" : ""}><option value="">Alege rezultatul</option>${item.result_order.map(resultIndex => `<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml(item.pairs[resultIndex].result)}</option>`).join("")}</select></label>`).join("");
+            const rows = item.pairs.map((pair,index) => `<label class="fraction-match-row"><strong>${escapeHtml(pair.operation)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Rezultatul calculului ${index + 1}"${solved ? " disabled" : ""}><option value="">Alege rezultatul</option>${item.result_order.map(resultIndex => `<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml((item.match_choices?.[resultIndex] ?? item.pairs[resultIndex].result))}</option>`).join("")}</select></label>`).join("");
             return `<form class="training-common-denominator-form interactive-form"><p class="interactive-instruction">Potrivește fiecare calcul cu rezultatul lui ireductibil.</p><div class="fraction-match-board">${rows}</div>${solved ? "" : '<button type="submit" class="btn btn-press">Verifică potrivirile</button>'}</form>`;
         }
         if (item.mode === "missing") {
@@ -1835,7 +1843,7 @@
             return `<form class="training-fraction-product-form interactive-form"><p class="interactive-instruction">Apasă pașii în ordinea corectă.</p><div class="fraction-step-pool">${pool || "Toți pașii au fost așezați."}</div><div class="fraction-step-result">${chosen.map(index => card(index,true)).join("") || "Ordinea construită va apărea aici."}</div>${solved ? "" : '<button type="submit" class="btn btn-press">Verifică ordinea</button>'}</form>`;
         }
         if (item.mode === "match") {
-            const rows = item.pairs.map((pair,index) => `<label class="fraction-match-row"><strong>${escapeHtml(pair.operation)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Rezultatul produsului ${index + 1}"${solved ? " disabled" : ""}><option value="">Alege rezultatul</option>${item.result_order.map(resultIndex => `<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml(item.pairs[resultIndex].result)}</option>`).join("")}</select></label>`).join("");
+            const rows = item.pairs.map((pair,index) => `<label class="fraction-match-row"><strong>${escapeHtml(pair.operation)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Rezultatul produsului ${index + 1}"${solved ? " disabled" : ""}><option value="">Alege rezultatul</option>${item.result_order.map(resultIndex => `<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml((item.match_choices?.[resultIndex] ?? item.pairs[resultIndex].result))}</option>`).join("")}</select></label>`).join("");
             return `<form class="training-fraction-product-form interactive-form"><p class="interactive-instruction">Potrivește fiecare înmulțire cu rezultatul ei ireductibil.</p><div class="fraction-match-board">${rows}</div>${solved ? "" : '<button type="submit" class="btn btn-press">Verifică potrivirile</button>'}</form>`;
         }
         if (item.mode === "mixed") {
@@ -1890,7 +1898,7 @@
             return `<form class="training-fraction-division-form interactive-form"><p class="interactive-instruction">Apasă pașii în ordinea corectă.</p><div class="fraction-step-pool">${pool || "Toți pașii au fost așezați."}</div><div class="fraction-step-result">${chosen.map(index => card(index,true)).join("") || "Ordinea construită va apărea aici."}</div>${solved ? "" : '<button type="submit" class="btn btn-press">Verifică ordinea</button>'}</form>`;
         }
         if (item.mode === "match") {
-            const rows = item.pairs.map((pair,index) => `<label class="fraction-match-row"><strong>${escapeHtml(pair.operation)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Rezultatul împărțirii ${index + 1}"${solved ? " disabled" : ""}><option value="">Alege rezultatul</option>${item.result_order.map(resultIndex => `<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml(item.pairs[resultIndex].result)}</option>`).join("")}</select></label>`).join("");
+            const rows = item.pairs.map((pair,index) => `<label class="fraction-match-row"><strong>${escapeHtml(pair.operation)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Rezultatul împărțirii ${index + 1}"${solved ? " disabled" : ""}><option value="">Alege rezultatul</option>${item.result_order.map(resultIndex => `<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml((item.match_choices?.[resultIndex] ?? item.pairs[resultIndex].result))}</option>`).join("")}</select></label>`).join("");
             return `<form class="training-fraction-division-form interactive-form"><p class="interactive-instruction">Potrivește fiecare împărțire cu rezultatul ei ireductibil.</p><div class="fraction-match-board">${rows}</div>${solved ? "" : '<button type="submit" class="btn btn-press">Verifică potrivirile</button>'}</form>`;
         }
         if (item.mode === "mixed") {
@@ -1935,7 +1943,7 @@
             return form(`<p class="interactive-instruction">Apasă pașii în ordinea corectă.</p><div class="fraction-step-pool">${item.display_order.filter(index=>!chosen.includes(index)).map(index=>card(index,false)).join("") || "Toți pașii au fost așezați."}</div><div class="fraction-step-result">${chosen.map(index=>card(index,true)).join("") || "Ordinea construită va apărea aici."}</div>`);
         }
         if (item.mode === "match") {
-            return form(`<p class="interactive-instruction">Potrivește fiecare expresie cu forma ei echivalentă.</p><div class="fraction-match-board">${item.pairs.map((pair,index)=>`<label class="fraction-match-row"><strong>${escapeHtml(pair.left)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Potrivirea ${index+1}"${solved ? " disabled" : ""}><option value="">Alege</option>${item.result_order.map(resultIndex=>`<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml(item.pairs[resultIndex].right)}</option>`).join("")}</select></label>`).join("")}</div>`);
+            return form(`<p class="interactive-instruction">Potrivește fiecare expresie cu forma ei echivalentă.</p><div class="fraction-match-board">${item.pairs.map((pair,index)=>`<label class="fraction-match-row"><strong>${escapeHtml(pair.left)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Potrivirea ${index+1}"${solved ? " disabled" : ""}><option value="">Alege</option>${item.result_order.map(resultIndex=>`<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml((item.match_choices?.[resultIndex] ?? item.pairs[resultIndex].right))}</option>`).join("")}</select></label>`).join("")}</div>`);
         }
         if (item.mode === "visual") {
             const selected = String(question.answerValues.selected || "");
@@ -1977,7 +1985,7 @@
             return form(`<p class="interactive-instruction">Apasă pașii în ordinea corectă.</p><div class="fraction-step-pool">${item.display_order.filter(index=>!chosen.includes(index)).map(index=>card(index,false)).join("") || "Toți pașii au fost așezați."}</div><div class="fraction-step-result">${chosen.map(index=>card(index,true)).join("") || "Ordinea construită va apărea aici."}</div>`);
         }
         if (item.mode === "match") {
-            return form(`<p class="interactive-instruction">Potrivește fiecare situație cu schema sau răspunsul corect.</p><div class="fraction-match-board">${item.pairs.map((pair,index)=>`<label class="fraction-match-row"><strong>${escapeHtml(pair.left)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Potrivirea ${index+1}"${solved ? " disabled" : ""}><option value="">Alege</option>${item.result_order.map(resultIndex=>`<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml(item.pairs[resultIndex].right)}</option>`).join("")}</select></label>`).join("")}</div>`);
+            return form(`<p class="interactive-instruction">Potrivește fiecare situație cu schema sau răspunsul corect.</p><div class="fraction-match-board">${item.pairs.map((pair,index)=>`<label class="fraction-match-row"><strong>${escapeHtml(pair.left)}</strong><span>→</span><select data-lesson-key="match_${index}" aria-label="Potrivirea ${index+1}"${solved ? " disabled" : ""}><option value="">Alege</option>${item.result_order.map(resultIndex=>`<option value="${resultIndex}"${String(question.answerValues[`match_${index}`] ?? "") === String(resultIndex) ? " selected" : ""}>${escapeHtml((item.match_choices?.[resultIndex] ?? item.pairs[resultIndex].right))}</option>`).join("")}</select></label>`).join("")}</div>`);
         }
         return form("");
     }
@@ -2317,6 +2325,7 @@
             });
 
             if (!response.ok) {
+                if (response.status >= 500) reportSaveFailure(question, 'server', response.headers.get('X-Request-ID') || '');
                 let message = "Nu am putut salva progresul.";
                 try {
                     const payload = await response.json();
@@ -2332,12 +2341,15 @@
             return await response.json();
         } catch (error) {
             if (controller.signal.aborted) {
+                reportSaveFailure(question, 'timeout');
                 throw new Error("Salvarea durează prea mult. Verifică conexiunea și încearcă din nou.");
             }
             if (error.name === "TypeError") {
+                reportSaveFailure(question, 'network');
                 throw new Error("Nu am putut confirma salvarea. Verifică accesul la internet și încearcă din nou.");
             }
             if (error.name === "SyntaxError") {
+                reportSaveFailure(question, 'invalid_response');
                 throw new Error("Serverul nu a confirmat salvarea. Verifică dacă mai ești conectat și încearcă din nou.");
             }
             throw error;
@@ -2515,6 +2527,9 @@
                 throw new Error("Serverul nu a confirmat salvarea. Încearcă din nou.");
             }
             question.status = result.status;
+            if (result.is_correct && result.solvedInteractive) {
+                question.interactive = result.solvedInteractive;
+            }
             if (result.is_correct && selectedOptionId !== null) {
                 question.correctOptionId = selectedOptionId;
             }

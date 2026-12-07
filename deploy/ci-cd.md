@@ -10,10 +10,12 @@ Workflow: `.github/workflows/backend-checks.yml`. Rulează la push, pull request
 - Toate testele pe SQLite și PostgreSQL 16, inclusiv testele P0 de lansare.
 - Compilare șabloane, sintaxă JavaScript, teste Node și regresii frontend.
 - Build Docker cu DEBUG=False; import WSGI și rezolvarea unui asset din manifest.
+- Teste HTTP ale containerului, audit de dependențe și fluxuri reale în browser.
+- Identități permanente și randarea întregului catalog cu configurațiile publice.
 
 Joburile rulează în paralel, au timeout și cache pentru dependențe. Un push nou
 anulează verificările vechi de pe aceeași ramură. `Quality gate` trece numai
-dacă toate cele trei joburi trec. Testele P0 care reproduc probleme existente
+dacă toate joburile obligatorii trec. Testele P0 care reproduc probleme existente
 rămân blocante; nu sunt ignorate pentru a obține un rezultat verde.
 
 ## Livrare
@@ -62,16 +64,20 @@ https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-ima
 ## Rezultat local, 7 decembrie 2026
 
 `check` și detectarea migrărilor lipsă trec. Cele 30 de șabloane se compilează,
-sintaxa celor 12 fișiere JavaScript este validă și cele 97 de teste Node trec.
-După remedieri, toate cele 168 de teste Django trec. Cele 84 de regresii
+sintaxa celor 12 fișiere JavaScript este validă și cele 99 de teste Node trec.
+Suita backend rulează 198 de teste pe SQLite, cu cele 3 teste de concurență
+omise explicit până la rularea PostgreSQL. Cele 2 teste reale de browser trec.
+Cele 84 de regresii
 frontend trec și ele. Problemele detectate inițial au fost corectate: reluarea
 trimiterilor, linkul de recuperare a parolei, parolele publice de dezvoltare
 la migrare în producție, răspunsul grilei divulgat înainte de rezolvare și
 conținutul lecției de scriere/citire a numerelor naturale. Testul pentru vechiul
 videoclip a fost adaptat la ilustrația SVG statică din pagina actuală.
 
-Docker, PostgreSQL și workflow-ul în GitHub nu au fost executate local.
-Fișierele trebuie publicate în repository pentru prima validare pe runner.
+Docker și PostgreSQL nu sunt disponibile local. Rularea GitHub inițială a
+confirmat build-ul și frontendul; inițializarea serviciului PostgreSQL a eșuat
+din cauza ghilimelelor simple din health command. Corecția și testele noi se
+validează pe runner. Dovezile finale sunt în [checklist](readiness.md).
 
 ## Reluarea trimiterilor
 
@@ -90,5 +96,6 @@ Migrarea `0039` adaugă cheia fără a modifica încercările existente. La `mig
 cu DEBUG=False, conturile demo/admin care păstrează parolele publice cunoscute
 sunt dezactivate și primesc parole inutilizabile. Conturile cu parole private
 sunt păstrate. Corecțiile de conținut sunt în JSON-ul versionat; importul într-o
-bază existentă trebuie făcut separat, după backup și verificarea progresului,
-deoarece loader-ul existent identifică întrebările și opțiunile după text.
+bază existentă se face după backup și verificarea progresului. După migrarea
+`0040`, loader-ul asociază identități permanente și arhivează elementele
+retrase, fără să șteargă istoricul. Asocierea inițială folosește textul și aliasuri explicite.

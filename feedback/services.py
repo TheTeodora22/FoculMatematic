@@ -1,4 +1,5 @@
 import logging
+import hashlib
 
 from django.conf import settings
 from django.core.cache import cache
@@ -71,6 +72,10 @@ def notify_admin(report: ErrorReport) -> None:
     notify_email = getattr(settings, "FEEDBACK_NOTIFY_EMAIL", "")
     if not notify_email:
         return
+    if report.kind == ErrorReport.KIND_SERVER:
+        fingerprint = hashlib.sha256(f'{report.page_url}:{report.exception_type}'.encode()).hexdigest()
+        if not cache.add(f'feedback:alert:{fingerprint}', True, 300):
+            return
 
     subject = f"[Focul Matematic] Raport #{report.pk} — {report.get_kind_display()}"
     body = (

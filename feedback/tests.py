@@ -103,7 +103,8 @@ class ErrorCaptureMiddlewareTests(TestCase):
         report = ErrorReport.objects.get()
         self.assertEqual(report.kind, ErrorReport.KIND_SERVER)
         self.assertEqual(report.exception_type, "ValueError")
-        self.assertIn("test failure", report.traceback)
+        self.assertIn("test_middleware_creates_server_report", report.traceback)
+        self.assertNotIn("test failure", report.traceback)
         self.assertEqual(request._error_report_id, report.pk)
 
 

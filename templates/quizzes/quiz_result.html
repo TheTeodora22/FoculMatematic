@@ -57,11 +57,11 @@
     <p class="muted">Nu există răspunsuri salvate pentru această încercare.</p>
 {% endfor %}
 
-<p style="margin-top:1.5rem;">
+<div class="result-actions" style="margin-top:1.5rem;">
     <a class="btn" href="{% url 'quiz_list' %}">Alte chestionare</a>
     {% if user.is_authenticated %}
-        <a href="{% url 'quiz_take' quiz.pk %}" style="margin-left:1rem;">Reîncearcă același chestionar</a>
+        <a class="btn btn--secondary" href="{% url 'quiz_take' quiz.pk %}">Reîncearcă același chestionar</a>
     {% endif %}
-</p>
+</div>
 </div>
 {% endblock %}

@@ -1471,20 +1471,17 @@ def _validate_chapters_manifest(data: list, source: str) -> None:
 
 
 def _sync_options(question: Question, options_data: list) -> None:
-    seen_texts = set()
+    from .catalog_identity import bind
+    seen_ids = set()
     for opt in options_data:
         text = opt["text"].strip()
-        seen_texts.add(text)
-        option, created = AnswerOption.objects.get_or_create(
-            question=question,
-            text=text,
-            defaults={"is_correct": bool(opt.get("is_correct"))},
-        )
-        if not created and option.is_correct != bool(opt.get("is_correct")):
-            option.is_correct = bool(opt.get("is_correct"))
-            option.save(update_fields=["is_correct"])
-
-    question.options.exclude(text__in=seen_texts).delete()
+        option, _ = bind(AnswerOption, {'question_id': question.pk}, opt)
+        option.text = text
+        option.is_correct = bool(opt.get('is_correct'))
+        option.is_archived = False
+        option.save()
+        seen_ids.add(option.pk)
+    AnswerOption.all_objects.filter(question=question).exclude(pk__in=seen_ids).update(is_archived=True)
 
 
 def _sync_question(quiz: Quiz, question_data: dict, order: int = 0) -> Question:
@@ -1499,43 +1496,18 @@ def _sync_question(quiz: Quiz, question_data: dict, order: int = 0) -> Question:
         if question_type == Question.TYPE_MULTIPLE_CHOICE
         else Question.FORMAT_INTERACTIVE,
     )
-    question, created = Question.objects.get_or_create(
-        quiz=quiz,
-        text=text,
-        defaults={
-            "order": order,
-            "points": points,
-            "explanation": explanation,
-            "question_type": question_type,
-            "interactive_data": interactive_data,
-            "format_tag": format_tag,
-        },
-    )
-    updated_fields = []
-    if not created and question.order != order:
-        question.order = order
-        updated_fields.append("order")
-    if not created and question.points != points:
-        question.points = points
-        updated_fields.append("points")
-    if not created and question.explanation != explanation:
-        question.explanation = explanation
-        updated_fields.append("explanation")
-    if not created and question.question_type != question_type:
-        question.question_type = question_type
-        updated_fields.append("question_type")
-    if not created and question.interactive_data != interactive_data:
-        question.interactive_data = interactive_data
-        updated_fields.append("interactive_data")
-    if not created and question.format_tag != format_tag:
-        question.format_tag = format_tag
-        updated_fields.append("format_tag")
-    if updated_fields:
-        question.save(update_fields=updated_fields)
+    from .catalog_identity import bind
+    question, _ = bind(Question, {'quiz_id': quiz.pk}, question_data)
+    for field, value in dict(text=text, order=order, points=points, explanation=explanation,
+                             question_type=question_type, interactive_data=interactive_data,
+                             format_tag=format_tag, is_archived=False).items():
+        setattr(question, field, value)
+    question.save()
     _sync_options(question, question_data.get("options", []))
     return question
 
 
+@transaction.atomic
 def sync_quiz_from_dict(
     data: dict,
     *,
@@ -1543,6 +1515,8 @@ def sync_quiz_from_dict(
     source_file: str = "",
     order: int = 0,
 ) -> tuple[Quiz, bool]:
+    from .catalog_identity import identifier, validate_identity
+    validate_identity(data, source_file or data['title'])
     title = data["title"].strip()
     class_levels = normalize_class_levels(data, chapter)
     exam_slugs = normalize_exam_slugs(data, chapter)
@@ -1554,21 +1528,34 @@ def sync_quiz_from_dict(
         "class_levels": class_levels,
         "exam_slugs": exam_slugs,
         "order": order,
+        "is_archived": False,
     }
-    if source_file:
-        quiz, created = Quiz.objects.update_or_create(
+    key = identifier(data)
+    bound = Quiz.all_objects.filter(catalog_id=key).first() if key else None
+    if bound:
+        quiz, created = bound, False
+        for field, value in {**defaults, 'source_file': source_file}.items():
+            setattr(quiz, field, value)
+        quiz.save()
+    elif source_file:
+        quiz, created = Quiz.all_objects.update_or_create(
             source_file=source_file,
             defaults=defaults,
         )
     else:
-        quiz, created = Quiz.objects.get_or_create(title=title, defaults=defaults)
+        quiz, created = Quiz.all_objects.get_or_create(title=title, defaults=defaults)
+    if key and quiz.catalog_id not in (None, key):
+        raise SeedValidationError('Identificator diferit pentru o lecție existentă.')
+    if key:
+        quiz.catalog_id = key
+        quiz.save(update_fields=['catalog_id'])
 
-    seen_question_texts = set()
+    seen_question_ids = set()
     for question_order, question_data in enumerate(data["questions"], start=1):
         question = _sync_question(quiz, question_data, question_order)
-        seen_question_texts.add(question.text)
+        seen_question_ids.add(question.pk)
 
-    quiz.questions.exclude(text__in=seen_question_texts).delete()
+    Question.all_objects.filter(quiz=quiz).exclude(pk__in=seen_question_ids).update(is_archived=True)
     return quiz, created
 
 
@@ -1667,6 +1654,15 @@ def load_all_quizzes(
             )
 
     results = []
+    from .catalog_identity import validate_identity
+    all_ids = set()
+    for path in paths:
+        if path.exists() and not path.name.startswith('_'):
+            payload = json.loads(path.read_text(encoding='utf-8-sig'))
+            ids = validate_identity(payload, path.name)
+            if all_ids & ids:
+                raise SeedValidationError(f'{path.name}: identificator duplicat între lecții.')
+            all_ids |= ids
     for path in paths:
         if not path.exists():
             continue
@@ -1681,4 +1677,6 @@ def load_all_quizzes(
         results.append(
             (quiz, created, relative_name)
         )
+    if not only_file:
+        Quiz.all_objects.exclude(pk__in=[quiz.pk for quiz, _, _ in results]).exclude(source_file='').update(is_archived=True)
     return results

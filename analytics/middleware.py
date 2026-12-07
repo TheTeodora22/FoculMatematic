@@ -33,6 +33,8 @@ class PageViewMiddleware:
             return False
 
         path = request.path
+        if path.startswith('/health/'):
+            return False
         if path in ("/favicon.ico", "/robots.txt"):
             return False
         if any(path.startswith(prefix) for prefix in EXCLUDED_PREFIXES):

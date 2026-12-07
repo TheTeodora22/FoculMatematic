@@ -12,19 +12,23 @@
       "options": [
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2c44cc73-4d92-44e3-beb7-a108ef7be3e9"
         },
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6cd361b1-5f62-464a-b334-ddabcf402354"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "474e768a-2b51-42f3-b342-44cbd15a6817"
         },
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "57dd6354-14ba-422e-96e7-e287b39f33ce"
         }
       ],
       "practice_scope": {
@@ -53,7 +57,8 @@
           "-sqrt(2)/4 + sqrt(6)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "cbcf5de7-2e3c-4dcf-bf64-d81baa5d7ac0"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\sin{\\left(- x + \\frac{\\pi}{4} \\right)} + \\cos{\\left(- x + \\frac{\\pi}{4} \\right)}\\).",
@@ -64,19 +69,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + \\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "068ceb4f-6330-4510-abb2-7ffab86224d9"
         },
         {
           "text": "\\(\\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dc1eea68-d57d-42d7-a424-88e26bcc355d"
         },
         {
           "text": "\\(- \\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "27e380c2-68dd-4fad-a319-e48e609b0ac5"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + \\frac{5}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ff1277e4-3b0b-4272-935b-d24a7a1aefc2"
         }
       ],
       "practice_scope": {
@@ -104,7 +113,8 @@
           "sqrt(3)/2 + 5/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "7efb1f1f-0a17-4534-94ab-90279378d0a8"
     },
     {
       "text": "Se cunosc sin x=\\(\\frac{3}{5}\\) și cos y=\\(- \\frac{4}{5}\\), cu x în cadranul I și y în cadranul II. Calculați sin(x+y). Argumentele sunt în radiani.",
@@ -115,19 +125,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "741e58d8-4dfa-499b-8755-ff000039504a"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f7474772-6d28-4541-a529-66fcfcd3ba7d"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ae68dfc4-7b86-42f3-8c6d-a25c48dad217"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ebbf2ed7-b03c-48c7-9aed-915c09e03a2f"
         }
       ],
       "practice_scope": {
@@ -155,7 +169,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "a0fae59a-6c4a-4f82-825c-657221cf2dbc"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{4}\\). Calculați \\(\\cos{\\left(\\frac{x}{2} \\right)}\\).",
@@ -166,19 +181,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{\\sqrt{2} + 2}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b142acd2-9cf8-4464-bde2-8400b5246860"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{\\sqrt{2} + 2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1b5d4a1b-77ca-4a9b-b7e9-6dced023d9ee"
         },
         {
           "text": "\\(\\frac{\\sqrt{\\sqrt{2} + 2}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "40ac710f-cfe2-41a2-a647-2ca16574c1f4"
         },
         {
           "text": "\\(\\frac{\\sqrt{\\sqrt{2} + 2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "43c15378-3fe4-4c0c-8556-2ac2e109f685"
         }
       ],
       "practice_scope": {
@@ -206,7 +225,8 @@
           "sqrt(sqrt(2) + 2)/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "cdc8cdef-3623-459b-abac-d35adb44abd7"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{1}{7}\\). Calculați \\(\\sin{\\left(x \\right)} + \\sin{\\left(x + \\frac{2 \\pi}{3} \\right)} + \\sin{\\left(x + \\frac{4 \\pi}{3} \\right)}\\).",
@@ -217,19 +237,23 @@
       "options": [
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1e4a8704-9242-4f98-b884-26fd18983fee"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "03e6572e-5dfa-4136-b893-26cbec3dd179"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "56269418-03d9-4484-bd48-09c57b05f7fb"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "588237b8-4c81-46ea-9021-a7036f976e60"
         }
       ],
       "practice_scope": {
@@ -257,7 +281,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e953737f-3ea3-4d30-9d15-383c440a295e"
     },
     {
       "text": "Două unghiuri reale satisfac sin x+sin y=\\(- \\frac{\\sqrt{2}}{4} + \\frac{1}{2} + \\frac{\\sqrt{6}}{4}\\) și cos x+cos y=\\(\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{3}}{2}\\). Calculați cos(x−y).",
@@ -268,19 +293,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4daa0546-3612-4e82-913f-9eff114accd8"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "43b6169f-effa-437d-95d6-f8a3e8ac6b73"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "567ba633-7d24-41ec-a757-f0d985c89db8"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e2c5536f-26cb-4a34-843e-6aac03f0036d"
         }
       ],
       "practice_scope": {
@@ -305,7 +334,8 @@
           "sqrt(2)/4 + sqrt(6)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "c2dba232-ba99-4d7d-bcc4-857a0d6e8714"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\), a=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(- a + x \\right)} + \\sin{\\left(a + x \\right)}\\).",
@@ -316,19 +346,23 @@
       "options": [
         {
           "text": "\\(2 - \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "35985254-22fe-4d2a-ace7-ceeeb76e9134"
         },
         {
           "text": "\\(- \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "913dfe31-0ab1-415c-9744-f42c40a65284"
         },
         {
           "text": "\\(1 - \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3741b3f0-128c-47bf-a764-b7da3aacbaa5"
         },
         {
           "text": "\\(3 - \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a6744a48-11dd-4982-8b11-45bd6d2da312"
         }
       ],
       "practice_scope": {
@@ -357,7 +391,8 @@
           "3 - sqrt(3)/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "ac5a92fc-c6ba-4c7b-82ad-d6791871479f"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\), y=\\(\\frac{\\pi}{6}\\). Calculați \\(\\cos{\\left(x - y \\right)} \\cos{\\left(x + y \\right)}\\).",
@@ -368,19 +403,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{4} + \\frac{5}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "15c21eab-9466-4094-a16e-44411a7dd5ec"
         },
         {
           "text": "\\(- \\frac{3}{4} + \\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6aab1454-73b2-4558-b4ab-8260b6d9064e"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{4} + \\frac{9}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "55109b50-3200-402e-b6fa-3f128b6c5f3a"
         },
         {
           "text": "\\(\\frac{1}{4} + \\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3e0ce11f-9e50-4ddb-bb30-f711cfa22caa"
         }
       ],
       "practice_scope": {
@@ -409,7 +448,8 @@
           "1/4 + sqrt(3)/4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "fb2ad71c-10dc-4ebd-9714-8686a8236c1e"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\sin{\\left(2 x \\right)}\\).",
@@ -420,19 +460,23 @@
       "options": [
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d3e44de4-5847-4462-abc3-c867de3ba4eb"
         },
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d48fe01-aae3-4296-bd2c-94f4b481a729"
         },
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "76d50e77-c4fa-4c40-b3f3-75e3931151ec"
         },
         {
           "text": "\\(\\frac{5}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8ea0d389-8fcf-4473-a8c7-89c926eff929"
         }
       ],
       "practice_scope": {
@@ -460,7 +504,8 @@
           "5/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "ff09a4c2-3c9e-4ccd-b4c4-0ad52201482d"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\frac{2 \\tan{\\left(x \\right)}}{1 - \\tan^{2}{\\left(x \\right)}}\\).",
@@ -471,19 +516,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9692fb92-5858-4a4d-a7a8-fe4712e28366"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d8f94b93-5799-4da9-934f-8412763e8906"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a69efab9-ab2a-429e-9b9e-151fbf5e85e5"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "52d0e285-51e8-452f-b70d-62262338b8a4"
         }
       ],
       "practice_scope": {
@@ -511,7 +560,8 @@
           "sqrt(3)/3 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "02b13306-5bb1-4d48-9da5-5bcc1e2c6539"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\frac{\\sin{\\left(2 x \\right)}}{\\cos{\\left(2 x \\right)} + 1}\\).",
@@ -522,19 +572,23 @@
       "options": [
         {
           "text": "\\(3 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "208bf217-8a4c-465c-8591-030a25db7e50"
         },
         {
           "text": "\\(1 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "35b0368b-c758-4262-a70c-829801f78555"
         },
         {
           "text": "\\(2 - \\sqrt{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b48f7c0e-7abe-4b79-bc8a-2951e4349f19"
         },
         {
           "text": "\\(4 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "49544233-9711-4d2d-94c0-f155241a0980"
         }
       ],
       "practice_scope": {
@@ -562,7 +616,8 @@
           "4 - sqrt(3)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "c0dabbf2-0bdb-4e9f-860d-aa8dc007b8ad"
     },
     {
       "text": "Se cunoaște cos x=\\(\\frac{4}{5}\\), cu x în cadranul 1 și 0<x<2π. Determinați (sin(x/2);cos(x/2)).",
@@ -573,19 +628,23 @@
       "options": [
         {
           "text": "\\(\\left( \\frac{\\sqrt{10}}{10} + 1, \\  \\frac{3 \\sqrt{10}}{10}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c106988b-125d-4839-afcf-c09aa9315d00"
         },
         {
           "text": "\\(\\left( -1 + \\frac{\\sqrt{10}}{10}, \\  \\frac{3 \\sqrt{10}}{10}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f1ead4fb-5546-46e9-91d0-e8d2ac338b7d"
         },
         {
           "text": "\\(\\left( \\frac{\\sqrt{10}}{10} + 2, \\  \\frac{3 \\sqrt{10}}{10}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3cde1774-b0d2-4078-9305-bc14f43dfd77"
         },
         {
           "text": "\\(\\left( \\frac{\\sqrt{10}}{10}, \\  \\frac{3 \\sqrt{10}}{10}\\right)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4555e89a-4259-4f3f-9643-07490d2af9e1"
         }
       ],
       "practice_scope": {
@@ -610,7 +669,8 @@
           "(sqrt(10)/10, 3*sqrt(10)/10)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "ba3da149-7d0d-4bea-bd1f-f8811cebeb45"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\sin{\\left(3 x \\right)}\\).",
@@ -621,19 +681,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5a8769a4-3182-460f-85b4-84d63c5de65c"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dd175d5c-0de0-44f0-bf6a-046ee0676760"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e567bfa9-2b8f-4287-8b5e-30492fe3188f"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "76e028b1-638a-44dc-8317-2a1398749cf5"
         }
       ],
       "practice_scope": {
@@ -661,7 +725,8 @@
           "sqrt(2)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "7b73e8a4-153f-480c-b02b-74da23f0567e"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\cos{\\left(4 x \\right)}\\).",
@@ -672,19 +737,23 @@
       "options": [
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "98d47415-3a7d-42ea-adb2-7dcb89908d95"
         },
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ca8555b4-c220-436c-af4b-67ce95c800c3"
         },
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "24f00128-511b-4500-877f-1539d2ae6c44"
         },
         {
           "text": "\\(\\frac{5}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "751cb64a-d57a-43a6-b605-c0cf5170b9e7"
         }
       ],
       "practice_scope": {
@@ -712,7 +781,8 @@
           "5/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "972f0237-afbd-4235-9721-d3ebf34221ef"
     },
     {
       "text": "Unghiurile x,y sunt ascuțite, cu tan x=\\(\\frac{1}{2}\\) și tan y=\\(\\frac{1}{3}\\). Calculați tan(2x+y).",
@@ -723,19 +793,23 @@
       "options": [
         {
           "text": "\\(4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "557cb333-b934-4665-83a7-c9f4f4d443c0"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fe747f34-7669-41e0-b9f3-bac224768d17"
         },
         {
           "text": "\\(3\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "461247f5-247f-4eaf-9823-b23e795f4957"
         },
         {
           "text": "\\(5\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "270cb111-4820-4277-8d4e-3f5942aac100"
         }
       ],
       "practice_scope": {
@@ -760,7 +834,8 @@
           "5"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "39f08549-430d-48c4-b5c7-b55bfd611231"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\tan{\\left(x \\right)} + 2 \\tan{\\left(2 x \\right)}\\).",
@@ -771,19 +846,23 @@
       "options": [
         {
           "text": "\\(3 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "509c8829-a525-4c7d-8043-ef99484fc0d5"
         },
         {
           "text": "\\(1 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e70f7c1c-4f4b-40ee-a2ab-eaa7b71c41c9"
         },
         {
           "text": "\\(4 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bc5dcc5f-7ecc-484d-b2ec-e48d37af3e22"
         },
         {
           "text": "\\(2 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "656b74b7-3b99-4b3c-9cfa-920ba9b0bf5c"
         }
       ],
       "practice_scope": {
@@ -811,7 +890,8 @@
           "2 - sqrt(3)/3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "9ed3c717-f0d7-44ea-bb9f-8da2e3a03525"
     },
     {
       "text": "Se cunosc (sin x;sin y;sin z)=\\(\\left( \\frac{3}{5}, \\  \\frac{3}{5}, \\  - \\frac{3}{5}\\right)\\), iar x,y,z sunt în cadranele I,II,IV, în această ordine. Calculați sin(x+y+z).",
@@ -822,19 +902,23 @@
       "options": [
         {
           "text": "\\(\\frac{3}{5}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0d9b0c93-ca1c-48d6-a4aa-335e879b6074"
         },
         {
           "text": "\\(\\frac{8}{5}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "19deccad-ae29-4912-8682-ec2c8bd4cda1"
         },
         {
           "text": "\\(- \\frac{2}{5}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ff757213-2a27-47bb-a645-1041b069b14a"
         },
         {
           "text": "\\(\\frac{13}{5}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "799da246-85d2-4fc9-8e2a-dbe20ecc79a2"
         }
       ],
       "practice_scope": {
@@ -868,7 +952,8 @@
           "13/5"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "fd7d2660-c8bb-4e09-be22-608b67491b87"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{12}\\). Calculați \\(\\frac{\\sin{\\left(x \\right)} \\cos{\\left(x \\right)} + \\sin{\\left(x \\right)} \\cos{\\left(x \\right)}}{- \\sin^{2}{\\left(x \\right)} + \\cos^{2}{\\left(x \\right)}}\\).",
@@ -879,19 +964,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5797f5e-8f19-4297-b661-daa62365f014"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "36e4fb85-104b-4446-beed-2be3504bc06c"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4e363af5-a011-40da-86e2-4b489d263c25"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0aede578-1242-40a7-9615-d41c031aee15"
         }
       ],
       "practice_scope": {
@@ -919,7 +1008,8 @@
           "sqrt(3)/3 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "693f687d-3430-4b90-ae00-f96bf2a40e83"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{1}{4}\\). Calculați \\(- \\sin{\\left(x^{2} \\right)} \\sin{\\left(- x^{2} + x \\right)} - \\cos{\\left(x \\right)} + \\cos{\\left(x^{2} \\right)} \\cos{\\left(- x^{2} + x \\right)}\\).",
@@ -930,19 +1020,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d0de852d-1474-469c-89f1-6e3805fdecdd"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "61204579-b977-42d4-ae48-925a2943c01d"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "52d8d796-1210-42df-9da3-17289c61c2b1"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "23f757de-62a8-4bd5-8690-2e545b64f2b9"
         }
       ],
       "practice_scope": {
@@ -970,7 +1064,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "c94946d1-0e5d-4157-9f44-1b6ee76d46d7"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\prod_{k=0}^{1}\\left(\\cos{\\left(2^{k} x \\right)}\\right)\\).",
@@ -981,19 +1076,23 @@
       "options": [
         {
           "text": "\\(\\frac{3}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "14a2fa1e-223c-484f-b6d3-43a2301f662e"
         },
         {
           "text": "\\(- \\frac{5}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "36291a43-b938-4a44-b0f3-0172861d386b"
         },
         {
           "text": "\\(\\frac{7}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cbfae354-5eec-477f-a95e-2c9864555f37"
         },
         {
           "text": "\\(- \\frac{1}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e57958db-fae3-4e61-a7ef-844ba5fd50cc"
         }
       ],
       "practice_scope": {
@@ -1024,7 +1123,8 @@
           "-1/4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "47fb67e9-bea7-41fc-8f60-ddcd19af6eea"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\prod_{k=0}^{1}\\left(\\frac{\\left(\\cos{\\left(\\frac{x}{2^{k}} \\right)} + 1\\right) \\sin{\\left(\\frac{x}{2^{k + 1}} \\right)}}{\\sin{\\left(\\frac{x}{2^{k}} \\right)}}\\right)\\).",
@@ -1035,19 +1135,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{6}}{8} + \\frac{3 \\sqrt{2}}{8}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ab9dabad-9ad8-4158-8991-7da628bfcc8e"
         },
         {
           "text": "\\(\\frac{\\sqrt{6}}{8} + \\frac{3 \\sqrt{2}}{8} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7d307c25-1394-444e-8f48-4c494e3bbae2"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{6}}{8} + \\frac{3 \\sqrt{2}}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0a13b448-329d-4bcf-bd44-736e0be57042"
         },
         {
           "text": "\\(\\frac{\\sqrt{6}}{8} + \\frac{3 \\sqrt{2}}{8} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1371654-b7a8-4ab8-81da-fc2f5895554e"
         }
       ],
       "practice_scope": {
@@ -1078,7 +1182,8 @@
           "sqrt(6)/8 + 3*sqrt(2)/8 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "6c0f1791-fd9a-4344-b077-09f66f84652c"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\), y=\\(\\frac{\\pi}{4}\\). Calculați \\(\\sin{\\left(x - y \\right)}\\).",
@@ -1089,19 +1194,23 @@
       "options": [
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e57f4e05-5c50-45ce-b979-17a6a0f8fd4b"
         },
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "aa232ae3-4a59-4042-9fe7-8b07951b4dc9"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a6ab5aa7-552a-4b79-ad02-56d8f2d2b4b4"
         },
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "954153eb-6503-46b0-aacc-696fb80c898c"
         }
       ],
       "practice_scope": {
@@ -1130,7 +1239,8 @@
           "-sqrt(2)/4 + sqrt(6)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "fc0db0b2-900d-4695-9c92-209282d744f3"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{8}\\). Calculați \\(\\sin{\\left(- x + \\frac{\\pi}{4} \\right)} + \\cos{\\left(- x + \\frac{\\pi}{4} \\right)}\\).",
@@ -1141,19 +1251,23 @@
       "options": [
         {
           "text": "\\(1 + \\frac{\\sqrt{2 \\sqrt{2} + 4}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cdaa1442-0001-4769-baf1-93339add32bd"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2 \\sqrt{2} + 4}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "281ab30c-1648-4c93-89c0-2e336e36e1d7"
         },
         {
           "text": "\\(\\frac{\\sqrt{2 \\sqrt{2} + 4}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5ded66d9-ba29-4fdb-85fe-90338ab715ce"
         },
         {
           "text": "\\(\\frac{\\sqrt{2 \\sqrt{2} + 4}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "10363b50-5f92-437d-9769-d3a5b6805729"
         }
       ],
       "practice_scope": {
@@ -1181,7 +1295,8 @@
           "sqrt(2*sqrt(2) + 4)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "dc5bd98b-a6eb-42ee-a065-7858ebcfb08d"
     },
     {
       "text": "Se cunosc sin x=\\(\\frac{5}{13}\\) și cos y=\\(- \\frac{12}{13}\\), cu x în cadranul I și y în cadranul II. Calculați sin(x+y). Argumentele sunt în radiani.",
@@ -1192,19 +1307,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "605c2a1e-da9a-4dc9-be2a-5dbee504e8ec"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e0c4f154-b6e7-43b7-9e93-d37d2cc72fa7"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "70b29171-c57e-4a27-a111-f5f10db4b53b"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ab4ba1ff-09ea-490d-b586-2132b00fd7c5"
         }
       ],
       "practice_scope": {
@@ -1232,7 +1351,8 @@
           "0"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "844c64ba-53ad-4d8d-842e-1344529bd1aa"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{2}\\). Calculați \\(\\cos{\\left(\\frac{x}{2} \\right)}\\).",
@@ -1243,19 +1363,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "72368bfb-340f-4601-aabd-becb0403a140"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b29d0bbc-fbc7-4514-8515-7f1b01c25e66"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0404aa9a-275a-42e9-bfa5-5f067154a643"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a64324cf-1b92-4a74-a0bc-9887c6063396"
         }
       ],
       "practice_scope": {
@@ -1283,7 +1407,8 @@
           "sqrt(2)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "8b905269-352d-42db-84b8-cd24f3165f38"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{2}{7}\\). Calculați \\(\\sin{\\left(x \\right)} + \\sin{\\left(x + \\frac{2 \\pi}{3} \\right)} + \\sin{\\left(x + \\frac{4 \\pi}{3} \\right)}\\).",
@@ -1294,19 +1419,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b0aaad22-593c-45cf-b3fb-9060e8b296ef"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "59c2b3ff-c780-4631-8f4d-b159332c2696"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bcff445b-dada-411a-bc12-aaacb1291513"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2565666b-4e0a-48db-a7a5-e208c6296d7f"
         }
       ],
       "practice_scope": {
@@ -1334,7 +1463,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "1ed860b8-5f75-4e53-b653-df7ff4cd24c8"
     },
     {
       "text": "Două unghiuri reale satisfac sin x+sin y=\\(1\\) și cos x+cos y=\\(\\sqrt{3}\\). Calculați cos(x−y).",
@@ -1345,19 +1475,23 @@
       "options": [
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2e450430-86fc-47c0-9321-ce976543b772"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0cc5e866-7b64-4d76-aa70-285d2d2f411e"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "53c4f746-d4a6-41db-8de0-a679709d22e4"
         },
         {
           "text": "\\(3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f28ce33c-7b7d-45da-8e3e-1f5d3c7a2ae8"
         }
       ],
       "practice_scope": {
@@ -1382,7 +1516,8 @@
           "3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "ddaa8693-d7ed-4ecd-bc3a-2828d15a3b8a"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\), a=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(- a + x \\right)} + \\sin{\\left(a + x \\right)}\\).",
@@ -1393,19 +1528,23 @@
       "options": [
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5f8be347-9e8d-4dce-b665-065e4919791a"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a3eff3e0-6007-43b4-91ef-ed4e175d4fd1"
         },
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "016574f3-514d-401d-863e-e4899d0d6546"
         },
         {
           "text": "\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3fc5326e-27cb-4ad1-bd11-a69a6bda7395"
         }
       ],
       "practice_scope": {
@@ -1434,7 +1573,8 @@
           "-sqrt(2)/4 + sqrt(6)/4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e1f656cc-1938-4944-85f6-12eddb73ffd3"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\), y=\\(\\frac{\\pi}{6}\\). Calculați \\(\\cos{\\left(x - y \\right)} \\cos{\\left(x + y \\right)}\\).",
@@ -1445,19 +1585,23 @@
       "options": [
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ead90e4d-e702-43c9-a919-f65c9e88d016"
         },
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "84e553a9-f6d3-41ce-a130-4c7e7c953d0b"
         },
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3b7f128d-a292-4cb0-b708-a61ddf032e1f"
         },
         {
           "text": "\\(\\frac{5}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e0284c01-5594-4336-b0b2-0cc92ba52e4f"
         }
       ],
       "practice_scope": {
@@ -1486,7 +1630,8 @@
           "5/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "62f611a7-5ca3-47eb-8747-28148ce5b321"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\sin{\\left(2 x \\right)}\\).",
@@ -1497,19 +1642,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "096c5de4-3fd3-47b4-8f81-2a9483a579f8"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4aa3a2ce-33f1-4c98-9f1c-7deb1b09ffb9"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ba7f03a-33c0-4451-85e1-63fdfbdb83a5"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6bf89208-fb30-4755-8787-5ec6cbf57b21"
         }
       ],
       "practice_scope": {
@@ -1537,7 +1686,8 @@
           "sqrt(3)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "9b33db6d-1797-4786-8e09-bbb31c35e357"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{8}\\). Calculați \\(\\frac{2 \\tan{\\left(x \\right)}}{1 - \\tan^{2}{\\left(x \\right)}}\\).",
@@ -1548,19 +1698,23 @@
       "options": [
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dc220a8d-ebba-4fca-b0fb-64629497ebb8"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "531b5261-ec7d-4612-a242-d1cce88c11ba"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "89ea7f20-e801-4eb2-ad9d-edfb76e14956"
         },
         {
           "text": "\\(3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ee5d5863-8477-4ffc-ad5f-9bf0614cb19c"
         }
       ],
       "practice_scope": {
@@ -1588,7 +1742,8 @@
           "3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "350b52fd-e6ec-4015-900c-8d4b41e60c52"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{8}\\). Calculați \\(\\frac{\\sin{\\left(2 x \\right)}}{\\cos{\\left(2 x \\right)} + 1}\\).",
@@ -1599,19 +1754,23 @@
       "options": [
         {
           "text": "\\(\\sqrt{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c9f5516-7900-4826-a525-4cd973ac16ee"
         },
         {
           "text": "\\(-2 + \\sqrt{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6f8bf7f8-c94d-424d-b128-e1700aa0184c"
         },
         {
           "text": "\\(1 + \\sqrt{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ce7e6b58-62a1-4e7a-a0d1-5fbbcb2fca14"
         },
         {
           "text": "\\(-1 + \\sqrt{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c4033bc0-a7b4-4ccd-af4a-ce2ce10876e6"
         }
       ],
       "practice_scope": {
@@ -1639,7 +1798,8 @@
           "-1 + sqrt(2)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "78757b48-329c-4db4-94bc-944e8ae424ed"
     },
     {
       "text": "Se cunoaște cos x=\\(- \\frac{12}{13}\\), cu x în cadranul 2 și 0<x<2π. Determinați (sin(x/2);cos(x/2)).",
@@ -1650,19 +1810,23 @@
       "options": [
         {
           "text": "\\(\\left( \\frac{5 \\sqrt{26}}{26}, \\  \\frac{\\sqrt{26}}{26}\\right)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a2e116d3-de9c-4b84-bdc4-09a7defb6f2c"
         },
         {
           "text": "\\(\\left( \\frac{5 \\sqrt{26}}{26} + 1, \\  \\frac{\\sqrt{26}}{26}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8f99401f-6ddf-41db-87d1-696dabdf7f2b"
         },
         {
           "text": "\\(\\left( -1 + \\frac{5 \\sqrt{26}}{26}, \\  \\frac{\\sqrt{26}}{26}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c679aaeb-2132-4d70-9a74-09e6e824869f"
         },
         {
           "text": "\\(\\left( \\frac{5 \\sqrt{26}}{26} + 2, \\  \\frac{\\sqrt{26}}{26}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6e26a217-6c50-43ff-8e15-66d751535d7f"
         }
       ],
       "practice_scope": {
@@ -1687,7 +1851,8 @@
           "(5*sqrt(26)/26 + 2, sqrt(26)/26)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e2328b4e-473f-4db3-8dee-445bff318398"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{8}\\). Calculați \\(\\sin{\\left(3 x \\right)}\\).",
@@ -1698,19 +1863,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{\\sqrt{2} + 2}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0d233871-25a5-4832-ad1d-a947368f21a0"
         },
         {
           "text": "\\(\\frac{\\sqrt{\\sqrt{2} + 2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "63478238-3d12-4953-88e1-a20db3a303ba"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{\\sqrt{2} + 2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "19250659-47f7-465e-90a7-72d57d12d459"
         },
         {
           "text": "\\(\\frac{\\sqrt{\\sqrt{2} + 2}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d1cd4ae-ac62-4350-8407-b0eb39a73604"
         }
       ],
       "practice_scope": {
@@ -1738,7 +1907,8 @@
           "sqrt(sqrt(2) + 2)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "50cc921e-d018-4cd3-ad1a-85c39a5dabbe"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{8}\\). Calculați \\(\\cos{\\left(4 x \\right)}\\).",
@@ -1749,19 +1919,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a977873b-2b4a-43c7-9541-e35bb19aa5f0"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be327cfa-93b2-4b19-ab06-ce589d0cb71b"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1ca6d71f-40ec-4d3a-954e-3ef9c4551589"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5dfd0bb4-706b-4ce3-b3b9-6309a9c37780"
         }
       ],
       "practice_scope": {
@@ -1789,7 +1963,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "4de7f6c4-8a45-4045-aa0b-a3510e159f9f"
     },
     {
       "text": "Unghiurile x,y sunt ascuțite, cu tan x=\\(\\frac{2}{3}\\) și tan y=\\(\\frac{1}{4}\\). Calculați tan(2x+y).",
@@ -1800,19 +1975,23 @@
       "options": [
         {
           "text": "\\(\\frac{61}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "64fb9a71-5727-49d6-bd25-33a5f438c203"
         },
         {
           "text": "\\(\\frac{45}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9d77020-5868-4933-9415-5c7e5c629a05"
         },
         {
           "text": "\\(\\frac{69}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4ad252aa-3f4d-41ae-ada2-53a50a1bc728"
         },
         {
           "text": "\\(\\frac{53}{8}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "faa74507-8f62-4a75-bd94-05c87808b3c8"
         }
       ],
       "practice_scope": {
@@ -1837,7 +2016,8 @@
           "53/8"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "246a0ed2-934d-461b-a585-59b496efdfa1"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{8}\\). Calculați \\(\\tan{\\left(x \\right)} + 2 \\tan{\\left(2 x \\right)}\\).",
@@ -1848,19 +2028,23 @@
       "options": [
         {
           "text": "\\(1 + \\sqrt{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "edca13ad-4ebb-4fda-9b35-62faa21f865d"
         },
         {
           "text": "\\(\\sqrt{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6eb3b5c1-68c7-44e9-90e3-0da69c6aa994"
         },
         {
           "text": "\\(\\sqrt{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ee3658cc-2171-43b9-afa2-0c76f4f4f8a1"
         },
         {
           "text": "\\(\\sqrt{2} + 3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "92ad6897-34ab-4821-8c21-9b852688d714"
         }
       ],
       "practice_scope": {
@@ -1888,7 +2072,8 @@
           "sqrt(2) + 3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e238d639-56df-4251-88fb-a0fd0fd592ab"
     },
     {
       "text": "Se cunosc (sin x;sin y;sin z)=\\(\\left( \\frac{5}{13}, \\  \\frac{5}{13}, \\  - \\frac{5}{13}\\right)\\), iar x,y,z sunt în cadranele I,II,IV, în această ordine. Calculați sin(x+y+z).",
@@ -1899,19 +2084,23 @@
       "options": [
         {
           "text": "\\(\\frac{18}{13}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07adf65c-3774-41fc-b293-ec23a46e538b"
         },
         {
           "text": "\\(\\frac{5}{13}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2b9b6357-3ddc-4808-8c82-5c8e8b4df7da"
         },
         {
           "text": "\\(- \\frac{8}{13}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7ee35242-135e-43ae-bc36-6667ccd808af"
         },
         {
           "text": "\\(\\frac{31}{13}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c9899b4b-b9fe-426b-88e0-dfaed7e9f6d1"
         }
       ],
       "practice_scope": {
@@ -1945,7 +2134,8 @@
           "31/13"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "b00d6681-fc0c-4bdc-b0d2-7da461543a6d"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{8}\\). Calculați \\(\\frac{\\sin{\\left(x \\right)} \\cos{\\left(x \\right)} + \\sin{\\left(x \\right)} \\cos{\\left(x \\right)}}{- \\sin^{2}{\\left(x \\right)} + \\cos^{2}{\\left(x \\right)}}\\).",
@@ -1956,19 +2146,23 @@
       "options": [
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07388a80-ca8a-4d30-bc88-3d693f92fae2"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8d344fa5-d763-4862-8579-3b5bec73a04a"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ef064154-d52d-469b-9e4c-422c2408bd8f"
         },
         {
           "text": "\\(3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cbd94798-3487-4211-80fd-6997b864611b"
         }
       ],
       "practice_scope": {
@@ -1996,7 +2190,8 @@
           "3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "c924c27a-3241-4152-bc70-0ac0c7b8a288"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{1}{2}\\). Calculați \\(- \\sin{\\left(x^{2} \\right)} \\sin{\\left(- x^{2} + x \\right)} - \\cos{\\left(x \\right)} + \\cos{\\left(x^{2} \\right)} \\cos{\\left(- x^{2} + x \\right)}\\).",
@@ -2007,19 +2202,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1bf510d9-a7fa-40b9-a562-e6fd8c00eb3d"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "56a1f821-5398-43b3-a4d9-8709c2a84685"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b834acf8-6654-428a-9af4-a40bae6dff30"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "081f23ef-650b-4100-88db-da739ff0926e"
         }
       ],
       "practice_scope": {
@@ -2047,7 +2246,8 @@
           "0"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "4e91dc0d-a01b-4313-955a-a7f59578c71e"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\prod_{k=0}^{2}\\left(\\cos{\\left(2^{k} x \\right)}\\right)\\).",
@@ -2058,19 +2258,23 @@
       "options": [
         {
           "text": "\\(\\frac{1}{8}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "809edb29-7a69-4eaa-8746-84a4a1b7dedc"
         },
         {
           "text": "\\(\\frac{9}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eead0039-f4a3-4677-be55-164e8eb58098"
         },
         {
           "text": "\\(- \\frac{7}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4d8c5487-9fa8-443f-ad8e-0060ad153521"
         },
         {
           "text": "\\(\\frac{17}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c4fe6a4a-3fce-4f52-b0f4-50fac0b64293"
         }
       ],
       "practice_scope": {
@@ -2101,7 +2305,8 @@
           "17/8"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "c61961bf-72e4-4dd5-a4bf-d63c7e1bf694"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{2}\\). Calculați \\(\\prod_{k=0}^{1}\\left(\\frac{\\left(\\cos{\\left(\\frac{x}{2^{k}} \\right)} + 1\\right) \\sin{\\left(\\frac{x}{2^{k + 1}} \\right)}}{\\sin{\\left(\\frac{x}{2^{k}} \\right)}}\\right)\\).",
@@ -2112,19 +2317,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2 - \\sqrt{2}} \\left(\\sqrt{2} + 2\\right)}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "677ae430-7cae-45c3-bd13-7bdba9ac6c51"
         },
         {
           "text": "\\(\\frac{\\sqrt{2 - \\sqrt{2}} \\left(\\sqrt{2} + 2\\right)}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3acf91b0-2de5-4339-bd1d-1de023e4cabe"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2 - \\sqrt{2}} \\left(\\sqrt{2} + 2\\right)}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5e4b8df5-2e8e-433d-be2e-b4d10728b77a"
         },
         {
           "text": "\\(\\frac{\\sqrt{2 - \\sqrt{2}} \\left(\\sqrt{2} + 2\\right)}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0fefb6bd-da02-4deb-aabf-e4bbd72fdf55"
         }
       ],
       "practice_scope": {
@@ -2155,7 +2364,8 @@
           "sqrt(2 - sqrt(2))*(sqrt(2) + 2)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "51ed50e3-2e15-442e-a870-c2a1de248536"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{4}\\), y=\\(\\frac{\\pi}{3}\\). Calculați \\(\\sin{\\left(x - y \\right)}\\).",
@@ -2166,19 +2376,23 @@
       "options": [
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9efdbd4a-1db4-4f24-be05-13b200b24ad1"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ecc92578-52ce-4b48-8bcb-416a3d8816e3"
         },
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b64e130b-d04a-4240-a2dc-08e10cd4a188"
         },
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6befe740-e276-40d7-9d44-9dc050c9f173"
         }
       ],
       "practice_scope": {
@@ -2207,7 +2421,8 @@
           "-sqrt(6)/4 + sqrt(2)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "f9c2876c-9b3b-4dc2-b378-7e7ff76dfde2"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\sin{\\left(- x + \\frac{\\pi}{4} \\right)} + \\cos{\\left(- x + \\frac{\\pi}{4} \\right)}\\).",
@@ -2218,19 +2433,23 @@
       "options": [
         {
           "text": "\\(1 + \\frac{\\sqrt{6}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "58951c99-6ec2-4848-8575-5eac4d3fae89"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{6}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "13b3f84a-d5cd-4781-bd59-6598e7647496"
         },
         {
           "text": "\\(\\frac{\\sqrt{6}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "31545ea9-3bce-4ff9-86e8-f20bcded4315"
         },
         {
           "text": "\\(\\frac{\\sqrt{6}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "570dc2b3-6eab-4ce5-899e-7a4fe0525b0b"
         }
       ],
       "practice_scope": {
@@ -2258,7 +2477,8 @@
           "sqrt(6)/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "b71eaeec-b6ce-44b6-832f-a9b1eb78e5f7"
     },
     {
       "text": "Se cunosc sin x=\\(\\frac{8}{17}\\) și cos y=\\(- \\frac{15}{17}\\), cu x în cadranul I și y în cadranul II. Calculați sin(x+y). Argumentele sunt în radiani.",
@@ -2269,19 +2489,23 @@
       "options": [
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "efe081b8-cba8-4c25-9007-6e3ce42d79dc"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2e7ee8cc-32c6-469a-907c-d701bf403e8b"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "764024bd-9d08-448e-be0e-e9f7a1abdefc"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8fb86294-903e-4fd1-807d-009db83b1a71"
         }
       ],
       "practice_scope": {
@@ -2309,7 +2533,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "779d1645-7258-4a95-9f97-83b3af902bef"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{3 \\pi}{4}\\). Calculați \\(\\cos{\\left(\\frac{x}{2} \\right)}\\).",
@@ -2320,19 +2545,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2 - \\sqrt{2}}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a444694e-d39b-4959-8e29-b31f9b974e03"
         },
         {
           "text": "\\(\\frac{\\sqrt{2 - \\sqrt{2}}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "896bd138-177c-4b1d-8eb4-9b274ee67145"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2 - \\sqrt{2}}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6dffd760-65b1-4d03-a838-8d9060d79f06"
         },
         {
           "text": "\\(\\frac{\\sqrt{2 - \\sqrt{2}}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4f610bd0-0997-4ec6-89e8-1a47e99adedd"
         }
       ],
       "practice_scope": {
@@ -2360,7 +2589,8 @@
           "sqrt(2 - sqrt(2))/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "25b51df2-b637-4f0a-9eb9-0c70411595a5"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{3}{7}\\). Calculați \\(\\sin{\\left(x \\right)} + \\sin{\\left(x + \\frac{2 \\pi}{3} \\right)} + \\sin{\\left(x + \\frac{4 \\pi}{3} \\right)}\\).",
@@ -2371,19 +2601,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d38ba451-e0c9-4b47-a55e-38342221e191"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f5df7b69-1bda-40c5-9194-60ee101e322e"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b9389143-6fd1-41cd-8ba0-ce317c363530"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "88c2a6f8-73a7-4efd-bc5f-b6028713ecbc"
         }
       ],
       "practice_scope": {
@@ -2411,7 +2645,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "f9ba21f7-2aa7-493a-ad95-cf2e0b8c2c77"
     },
     {
       "text": "Două unghiuri reale satisfac sin x+sin y=\\(\\frac{1}{2} + \\frac{\\sqrt{2}}{2}\\) și cos x+cos y=\\(\\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{3}}{2}\\). Calculați cos(x−y).",
@@ -2422,19 +2657,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1e06594f-5ade-4dbd-81d5-25de96bc0920"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "317ce58d-a93c-4b4f-9853-9c284c6a5312"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "09904b3d-c027-48e5-ab47-8bf843db1b0c"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f9f3c175-1910-4193-8e24-94b0a6af65ac"
         }
       ],
       "practice_scope": {
@@ -2459,7 +2698,8 @@
           "sqrt(2)/4 + sqrt(6)/4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "9af5e7fe-db03-4fc9-ac3f-c283b1de3d21"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{4}\\), a=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(- a + x \\right)} + \\sin{\\left(a + x \\right)}\\).",
@@ -2470,19 +2710,23 @@
       "options": [
         {
           "text": "\\(- \\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6234a8cb-d6a6-4274-a46b-c6adb30d5112"
         },
         {
           "text": "\\(\\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ff0b2fdc-b3b2-40b2-a88d-ca8783cc2598"
         },
         {
           "text": "\\(- \\frac{3}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5b392864-9dc1-4cd7-964f-b63a781fdf12"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + \\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "46533d51-7b61-42ec-be4d-10e8a60008b0"
         }
       ],
       "practice_scope": {
@@ -2511,7 +2755,8 @@
           "sqrt(3)/2 + 3/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "0f27b2c1-3f12-43ff-85c7-627864fa7fa4"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{4}\\), y=\\(\\frac{\\pi}{6}\\). Calculați \\(\\cos{\\left(x - y \\right)} \\cos{\\left(x + y \\right)}\\).",
@@ -2522,19 +2767,23 @@
       "options": [
         {
           "text": "\\(\\frac{5}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c4e05f26-486b-43cc-8aa5-869f9d58e620"
         },
         {
           "text": "\\(\\frac{1}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1d66438c-9d83-4490-a699-bf1b243603a5"
         },
         {
           "text": "\\(- \\frac{3}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "857fd4e7-3e76-4a46-a797-bf48c0ce83a3"
         },
         {
           "text": "\\(\\frac{9}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8feec1fb-e90e-4c1d-95ec-738458efb94a"
         }
       ],
       "practice_scope": {
@@ -2563,7 +2812,8 @@
           "9/4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "8464968f-2f97-46f3-9f9b-cd78a2b23233"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{4}\\). Calculați \\(\\sin{\\left(2 x \\right)}\\).",
@@ -2574,19 +2824,23 @@
       "options": [
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "448fcf76-0c83-44e0-a100-50b82db7b1ca"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5b9d44c4-0496-48f5-8384-b8773678109b"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1e25e046-251c-411f-94c0-a864e787e138"
         },
         {
           "text": "\\(3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5ff3e01c-7447-413b-a1ce-f4fe3308d2b7"
         }
       ],
       "practice_scope": {
@@ -2614,7 +2868,8 @@
           "3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e373c041-ef1c-4a5f-b78d-98613cbf50f6"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\frac{2 \\tan{\\left(x \\right)}}{1 - \\tan^{2}{\\left(x \\right)}}\\).",
@@ -2625,19 +2880,23 @@
       "options": [
         {
           "text": "\\(1 + \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c959fc4c-c29a-4112-9299-3ea538ac8e2c"
         },
         {
           "text": "\\(-1 + \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7f9178dd-db00-46d9-b32b-6e9ed8c65ee8"
         },
         {
           "text": "\\(\\sqrt{3} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cda95e84-de20-41f5-af95-f2eaeebd33f0"
         },
         {
           "text": "\\(\\sqrt{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4ef7edd1-e8d7-47d8-a788-f60626a7c8ef"
         }
       ],
       "practice_scope": {
@@ -2665,7 +2924,8 @@
           "sqrt(3)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "98068ed8-8303-4d5b-b8a9-a3107ae1138c"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\frac{\\sin{\\left(2 x \\right)}}{\\cos{\\left(2 x \\right)} + 1}\\).",
@@ -2676,19 +2936,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "be3a30a5-aae6-492b-95a9-b4820ad0d67e"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8ab616d3-1a47-4320-b400-09ea82786d51"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2d0f0384-f4c6-4306-91f2-f3d587208884"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "59faa2da-e655-45e8-92cc-01653f636639"
         }
       ],
       "practice_scope": {
@@ -2716,7 +2980,8 @@
           "sqrt(3)/3 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "8d8266f0-96f5-4128-978e-e617b21f6856"
     },
     {
       "text": "Se cunoaște cos x=\\(- \\frac{15}{17}\\), cu x în cadranul 3 și 0<x<2π. Determinați (sin(x/2);cos(x/2)).",
@@ -2727,19 +2992,23 @@
       "options": [
         {
           "text": "\\(\\left( \\frac{4 \\sqrt{17}}{17} + 1, \\  - \\frac{\\sqrt{17}}{17}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dcdcb62e-9ad1-47de-931d-b1e39c1b446e"
         },
         {
           "text": "\\(\\left( \\frac{4 \\sqrt{17}}{17}, \\  - \\frac{\\sqrt{17}}{17}\\right)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7813af5b-f14d-4c15-bdaa-f5f63020afd5"
         },
         {
           "text": "\\(\\left( -1 + \\frac{4 \\sqrt{17}}{17}, \\  - \\frac{\\sqrt{17}}{17}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "63a992f8-f833-4e1b-9903-1bb154b19578"
         },
         {
           "text": "\\(\\left( \\frac{4 \\sqrt{17}}{17} + 2, \\  - \\frac{\\sqrt{17}}{17}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "36358ee0-3867-4609-a878-b165e047eb17"
         }
       ],
       "practice_scope": {
@@ -2764,7 +3033,8 @@
           "(4*sqrt(17)/17 + 2, -sqrt(17)/17)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e0550f57-df87-4aec-89b3-a7a37d0e86fe"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\sin{\\left(3 x \\right)}\\).",
@@ -2775,19 +3045,23 @@
       "options": [
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a9bcc7b3-37ac-4e85-b6b8-df668a42f1ba"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a4af4fb9-f27c-4e6b-a5ff-994c42f8b11e"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f2dd517f-c6da-4222-8da3-05a55c0fff60"
         },
         {
           "text": "\\(3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8062f6e0-2f4c-4e68-9049-ff0371b82926"
         }
       ],
       "practice_scope": {
@@ -2815,7 +3089,8 @@
           "3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "059bf51a-65a2-453d-82c9-cf8fc705b2c2"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\cos{\\left(4 x \\right)}\\).",
@@ -2826,19 +3101,23 @@
       "options": [
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5bb1facb-426a-4b85-9c45-8467041ad21b"
         },
         {
           "text": "\\(- \\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "520d7578-66a1-4c37-9cc6-858d249c6f77"
         },
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "99a372e1-e1e7-40a9-be12-039e1c0cd382"
         },
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "78adc36f-ef22-4cb4-b982-6817709d2f44"
         }
       ],
       "practice_scope": {
@@ -2866,7 +3145,8 @@
           "-1/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "2c48b16c-3e7d-4e80-b527-3d701455b6b4"
     },
     {
       "text": "Unghiurile x,y sunt ascuțite, cu tan x=\\(\\frac{3}{4}\\) și tan y=\\(\\frac{1}{5}\\). Calculați tan(2x+y).",
@@ -2877,19 +3157,23 @@
       "options": [
         {
           "text": "\\(\\frac{127}{11}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2cb52187-0029-4f9e-846a-bda1273d8048"
         },
         {
           "text": "\\(\\frac{138}{11}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0571566d-77ef-4df2-a5b5-c6f1244ebe53"
         },
         {
           "text": "\\(\\frac{116}{11}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e2407bbd-7fd2-43bd-9f06-d3c61643c1f1"
         },
         {
           "text": "\\(\\frac{149}{11}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "83188db2-480b-42f3-98f2-4bcfffcb2a76"
         }
       ],
       "practice_scope": {
@@ -2914,7 +3198,8 @@
           "149/11"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "9e09fa9c-4cae-412f-b809-e2a6d9a5b883"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\tan{\\left(x \\right)} + 2 \\tan{\\left(2 x \\right)}\\).",
@@ -2925,19 +3210,23 @@
       "options": [
         {
           "text": "\\(1 + \\frac{7 \\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "46f7ad84-ad63-450f-b7c9-826bcc39fee9"
         },
         {
           "text": "\\(\\frac{7 \\sqrt{3}}{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "570a5455-3ebe-485d-a16d-ad50808dc913"
         },
         {
           "text": "\\(-1 + \\frac{7 \\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9952281c-852e-46e3-92ba-a79e29d8e864"
         },
         {
           "text": "\\(2 + \\frac{7 \\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "48ce5947-2d51-4c5b-bfe6-5a68c8e220b1"
         }
       ],
       "practice_scope": {
@@ -2965,7 +3254,8 @@
           "2 + 7*sqrt(3)/3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "dcc03c75-bb80-47aa-9b67-cbc7804a93dc"
     },
     {
       "text": "Se cunosc (sin x;sin y;sin z)=\\(\\left( \\frac{8}{17}, \\  \\frac{8}{17}, \\  - \\frac{8}{17}\\right)\\), iar x,y,z sunt în cadranele I,II,IV, în această ordine. Calculați sin(x+y+z).",
@@ -2976,19 +3266,23 @@
       "options": [
         {
           "text": "\\(\\frac{25}{17}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "db21d999-39a7-46cc-ba34-4cbc6a8dcb13"
         },
         {
           "text": "\\(- \\frac{9}{17}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "04ede73e-5134-43da-a18f-5e61996b45a3"
         },
         {
           "text": "\\(\\frac{8}{17}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3622ae52-1377-4426-8293-45076c909d03"
         },
         {
           "text": "\\(\\frac{42}{17}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "93355aeb-5785-4bd9-a5d6-ea8f4c0b91f4"
         }
       ],
       "practice_scope": {
@@ -3022,7 +3316,8 @@
           "42/17"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "7a0aa7d9-db27-49c9-a41d-ad7b271cdf64"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\). Calculați \\(\\frac{\\sin{\\left(x \\right)} \\cos{\\left(x \\right)} + \\sin{\\left(x \\right)} \\cos{\\left(x \\right)}}{- \\sin^{2}{\\left(x \\right)} + \\cos^{2}{\\left(x \\right)}}\\).",
@@ -3033,19 +3328,23 @@
       "options": [
         {
           "text": "\\(1 + \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0aee378e-4704-44ef-a958-dd85beaae4d0"
         },
         {
           "text": "\\(-1 + \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2f0d6d8a-cd09-4ec0-b76c-98d1ef3539f8"
         },
         {
           "text": "\\(\\sqrt{3} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d86a94e0-0642-4ee9-9c27-83fbc6741d2c"
         },
         {
           "text": "\\(\\sqrt{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c8023a67-0d63-4ac2-85aa-5ce4ecd9514d"
         }
       ],
       "practice_scope": {
@@ -3073,7 +3372,8 @@
           "sqrt(3)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "a99f7587-6afd-4d7b-bac7-214ee98f7b2b"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{3}{4}\\). Calculați \\(- \\sin{\\left(x^{2} \\right)} \\sin{\\left(- x^{2} + x \\right)} - \\cos{\\left(x \\right)} + \\cos{\\left(x^{2} \\right)} \\cos{\\left(- x^{2} + x \\right)}\\).",
@@ -3084,19 +3384,23 @@
       "options": [
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ed206330-3f7a-45d1-909f-96af7eea9a4b"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3cd5bf3e-a887-4396-8c85-7098e660b0e1"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "18ffa351-e6e6-42a5-a8f2-cab246cb71a6"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "280e8292-0573-4141-8d0b-01512b6ed5c4"
         }
       ],
       "practice_scope": {
@@ -3124,7 +3428,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "468fb285-c4b1-4d5b-a39f-e66d49a97e9c"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\prod_{k=0}^{3}\\left(\\cos{\\left(2^{k} x \\right)}\\right)\\).",
@@ -3135,19 +3440,23 @@
       "options": [
         {
           "text": "\\(\\frac{15}{16}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9974b415-d0e5-4111-b255-5ff7b3c2c0a7"
         },
         {
           "text": "\\(- \\frac{1}{16}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1ad4d61f-3adc-4e95-bea2-9fb38f49a7cd"
         },
         {
           "text": "\\(- \\frac{17}{16}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "81eb69bb-bbd4-4ef1-9117-3ea870d28bbd"
         },
         {
           "text": "\\(\\frac{31}{16}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e17307ad-deb3-4d54-9363-4bf4f00bb3fe"
         }
       ],
       "practice_scope": {
@@ -3178,7 +3487,8 @@
           "31/16"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "b43b3ec9-fa23-44a3-8580-7ff3a2e2b82b"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{2 \\pi}{3}\\). Calculați \\(\\prod_{k=0}^{1}\\left(\\frac{\\left(\\cos{\\left(\\frac{x}{2^{k}} \\right)} + 1\\right) \\sin{\\left(\\frac{x}{2^{k + 1}} \\right)}}{\\sin{\\left(\\frac{x}{2^{k}} \\right)}}\\right)\\).",
@@ -3189,19 +3499,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d1d15e8c-4fae-481f-8787-3dc66cdf867e"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2d1f97a0-984c-4f70-83f6-ce518f962f0f"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "03701af8-a59c-4642-891b-c2717ddf48ce"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "78a09ed1-4186-46b7-84e9-614b76909f02"
         }
       ],
       "practice_scope": {
@@ -3232,7 +3546,8 @@
           "sqrt(3)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "cd905b16-7754-4f43-836d-3d14cac90e67"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\), y=\\(\\frac{\\pi}{6}\\). Calculați \\(\\sin{\\left(x - y \\right)}\\).",
@@ -3243,19 +3558,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "56160a29-bf00-433e-9f9e-003a0ca08970"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "47ec256e-fae2-4214-a086-4b388bd3a236"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c5d3e5ed-d1ab-461f-890f-00774f3fa957"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "91327cff-b5f4-4904-b6d8-f07d431087e9"
         }
       ],
       "practice_scope": {
@@ -3284,7 +3603,8 @@
           "sqrt(2)/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "aa19c679-bd36-44d3-96e0-981efbe6f14e"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\sin{\\left(- x + \\frac{\\pi}{4} \\right)} + \\cos{\\left(- x + \\frac{\\pi}{4} \\right)}\\).",
@@ -3295,19 +3615,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "10d1fe6d-fb6f-4015-9437-6baa1c87aca5"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9a487b94-0c41-4b48-95ca-3ec1c3aacd60"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a3f3d16d-f45c-401e-b877-69b4bfdeaaf3"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e8c871b5-b860-4a47-9c5e-ff5900af078f"
         }
       ],
       "practice_scope": {
@@ -3335,7 +3659,8 @@
           "sqrt(2)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "9ef7b04b-6586-4b78-9d1b-c42557f1f68b"
     },
     {
       "text": "Se cunosc sin x=\\(\\frac{7}{25}\\) și cos y=\\(- \\frac{24}{25}\\), cu x în cadranul I și y în cadranul II. Calculați sin(x+y). Argumentele sunt în radiani.",
@@ -3346,19 +3671,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "636eb075-6d7d-4a0a-b5eb-39650a53745f"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f8125899-fcd9-4387-b484-8a6948df0f29"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1d9d96a-709a-4cf4-924c-e61216bbfd27"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e25e7e87-4358-49be-b2de-8142dd7c703c"
         }
       ],
       "practice_scope": {
@@ -3386,7 +3715,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "4647dedf-83ad-431c-9375-78894062366e"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\pi\\). Calculați \\(\\cos{\\left(\\frac{x}{2} \\right)}\\).",
@@ -3397,19 +3727,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ffd2ac40-189d-4631-acf4-2dbd1e101e1a"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2664a6b4-ee58-4f44-99c7-66a88679f3a2"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "eaaa4909-2fe6-4f6c-a804-428916e4b6af"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "425ad7f3-4cdd-47e0-b18e-3cb3a000724f"
         }
       ],
       "practice_scope": {
@@ -3437,7 +3771,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "0116e82f-e369-43a3-b33c-b1424a0f2e01"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{4}{7}\\). Calculați \\(\\sin{\\left(x \\right)} + \\sin{\\left(x + \\frac{2 \\pi}{3} \\right)} + \\sin{\\left(x + \\frac{4 \\pi}{3} \\right)}\\).",
@@ -3448,19 +3783,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "81cdcb04-e4b7-4dba-9753-a04ee0a65129"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ee237868-0070-4f24-a977-fa34f9d6353d"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "996e5e6f-3e7a-4928-85dc-a1c0fd939cc2"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d89c2638-1818-4a8a-b636-8a65a40fbdca"
         }
       ],
       "practice_scope": {
@@ -3488,7 +3827,8 @@
           "0"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "1c5aa3ff-f939-4451-a204-5bbd598951cf"
     },
     {
       "text": "Două unghiuri reale satisfac sin x+sin y=\\(\\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\) și cos x+cos y=\\(\\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\). Calculați cos(x−y).",
@@ -3499,19 +3839,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "50b4d6e8-c880-4767-a76e-0cfed9ef11f6"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "771a20a5-03f3-4bb4-abd4-9e61ca439056"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4ea2d07b-b88b-41f0-9dae-3473b8a2149b"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fe874bcb-6edd-4313-a0a5-6b65907ef4a0"
         }
       ],
       "practice_scope": {
@@ -3536,7 +3880,8 @@
           "sqrt(3)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "ceffa66a-d8d7-48a0-a105-e08e12538207"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\), a=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(- a + x \\right)} + \\sin{\\left(a + x \\right)}\\).",
@@ -3547,19 +3892,23 @@
       "options": [
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + 1 + \\frac{3 \\sqrt{2}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0734427a-8dcd-40b6-9300-74cc4e3fc506"
         },
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{3 \\sqrt{2}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d88e1dff-6d3c-4ba0-ba64-eb28e86873a6"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{6}}{4} + \\frac{3 \\sqrt{2}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4d12677a-ca2f-4d94-b80d-65422ab7b4a3"
         },
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{3 \\sqrt{2}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "518542c2-97c3-46b6-bc48-f47a597b279b"
         }
       ],
       "practice_scope": {
@@ -3588,7 +3937,8 @@
           "-sqrt(6)/4 + 3*sqrt(2)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "641a69ba-4bd0-47d9-9cbc-794f5526f44c"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\), y=\\(\\frac{\\pi}{6}\\). Calculați \\(\\cos{\\left(x - y \\right)} \\cos{\\left(x + y \\right)}\\).",
@@ -3599,19 +3949,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "778d4064-cafc-4a66-a8b9-4dbaee5a23de"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a3ea3895-a619-42db-8521-ad5ba88adab8"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ca1094ac-579a-44d4-ae60-dc3de9905b9e"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ffa6244d-d400-499c-9192-aeb72b108948"
         }
       ],
       "practice_scope": {
@@ -3640,7 +3994,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "88f70fce-7c60-4071-ab68-76737cfcf278"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\sin{\\left(2 x \\right)}\\).",
@@ -3651,19 +4006,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0fb0459a-fec5-4cbc-8c6a-3635eabf5d4d"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cfe59a44-84f1-4e9c-8361-3d5339dbab9d"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "453e2612-4d12-4790-b80b-8ae923c3d337"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "417e1b0b-12c3-4fff-b9c8-ddf2823f869f"
         }
       ],
       "practice_scope": {
@@ -3691,7 +4050,8 @@
           "sqrt(3)/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "7afa3f17-ead6-4cde-8634-858215f44210"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\frac{2 \\tan{\\left(x \\right)}}{1 - \\tan^{2}{\\left(x \\right)}}\\).",
@@ -3702,19 +4062,23 @@
       "options": [
         {
           "text": "\\(- \\sqrt{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2e009596-6245-44b0-9a8f-d68691a42840"
         },
         {
           "text": "\\(1 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bcd34b4d-dc83-4933-a5de-6c4d3b67a1cc"
         },
         {
           "text": "\\(- \\sqrt{3} - 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "82ce458b-90dc-4596-a6b5-fbd8f27513a5"
         },
         {
           "text": "\\(2 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2696352c-e593-4c5b-93fc-81fb4c18a003"
         }
       ],
       "practice_scope": {
@@ -3742,7 +4106,8 @@
           "2 - sqrt(3)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "ddae6e67-bdd9-4200-9827-c57206461c9f"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\frac{\\sin{\\left(2 x \\right)}}{\\cos{\\left(2 x \\right)} + 1}\\).",
@@ -3753,19 +4118,23 @@
       "options": [
         {
           "text": "\\(1 + \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b970e59a-e889-4c2d-9c21-0acf23d08dc4"
         },
         {
           "text": "\\(\\sqrt{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "37efd937-b7fe-47f7-9abc-1b59d78eb3ff"
         },
         {
           "text": "\\(-1 + \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f97103f7-5697-4f47-80fc-53dde86ac46c"
         },
         {
           "text": "\\(\\sqrt{3} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b2bc5f2-dc94-4025-b128-355247f9fbf0"
         }
       ],
       "practice_scope": {
@@ -3793,7 +4162,8 @@
           "sqrt(3) + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "571d791c-278e-42b0-b33e-7128a6f0415d"
     },
     {
       "text": "Se cunoaște cos x=\\(\\frac{24}{25}\\), cu x în cadranul 4 și 0<x<2π. Determinați (sin(x/2);cos(x/2)).",
@@ -3804,19 +4174,23 @@
       "options": [
         {
           "text": "\\(\\left( \\frac{\\sqrt{2}}{10} + 1, \\  - \\frac{7 \\sqrt{2}}{10}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9d4a3aa7-24ee-4d25-8cfa-d2ed5fce994d"
         },
         {
           "text": "\\(\\left( -1 + \\frac{\\sqrt{2}}{10}, \\  - \\frac{7 \\sqrt{2}}{10}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "41e5094e-3785-4f30-81ad-4e7eb6f3d220"
         },
         {
           "text": "\\(\\left( \\frac{\\sqrt{2}}{10}, \\  - \\frac{7 \\sqrt{2}}{10}\\right)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bc2a5f2c-683a-40f1-8d30-e295e0a5508b"
         },
         {
           "text": "\\(\\left( \\frac{\\sqrt{2}}{10} + 2, \\  - \\frac{7 \\sqrt{2}}{10}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5dd97336-edf2-477b-80c8-3cc32e8d3cfb"
         }
       ],
       "practice_scope": {
@@ -3841,7 +4215,8 @@
           "(sqrt(2)/10 + 2, -7*sqrt(2)/10)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "a1886adb-de99-415f-8949-5af908915fc2"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\sin{\\left(3 x \\right)}\\).",
@@ -3852,19 +4227,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "24af02a5-3d52-4b5a-ac93-3e30946c9769"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9949957-bc60-4c16-b935-083a1413cd5d"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f05c710e-2f2d-4790-8379-0c2096a6d077"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4e455971-a882-495a-80be-3a1b92a9fd0c"
         }
       ],
       "practice_scope": {
@@ -3892,7 +4271,8 @@
           "0"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "bbd80559-ef3e-4e26-a43e-6d0636147743"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\cos{\\left(4 x \\right)}\\).",
@@ -3903,19 +4283,23 @@
       "options": [
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "64277d41-6e9d-4416-8dae-5633dc5bfe76"
         },
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3a2925cf-53cc-480f-a803-69aba0cd1687"
         },
         {
           "text": "\\(- \\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "601b0481-2305-4348-a053-c6f4712406f4"
         },
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3d3a5a6e-48df-4486-ad47-8dc697cb7b2e"
         }
       ],
       "practice_scope": {
@@ -3943,7 +4327,8 @@
           "3/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "41b36701-d223-45b1-adc3-9b1df33c47c3"
     },
     {
       "text": "Unghiurile x,y sunt ascuțite, cu tan x=\\(\\frac{4}{5}\\) și tan y=\\(\\frac{1}{6}\\). Calculați tan(2x+y).",
@@ -3954,19 +4339,23 @@
       "options": [
         {
           "text": "\\(\\frac{263}{14}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c9deac21-fd98-4a49-bc1b-675e790c889d"
         },
         {
           "text": "\\(\\frac{249}{14}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3efb3f05-4e2a-4567-9379-58820cd8a892"
         },
         {
           "text": "\\(\\frac{235}{14}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d59b06c0-4e2c-4405-b553-290d6165bd90"
         },
         {
           "text": "\\(\\frac{277}{14}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aa1ece93-d44e-43e1-9d67-bddb41627cef"
         }
       ],
       "practice_scope": {
@@ -3991,7 +4380,8 @@
           "277/14"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "7fb986de-dd9e-4484-a088-487d3e04d826"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\tan{\\left(x \\right)} + 2 \\tan{\\left(2 x \\right)}\\).",
@@ -4002,19 +4392,23 @@
       "options": [
         {
           "text": "\\(1 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "80621ba0-fa3f-45f7-995e-26015e195405"
         },
         {
           "text": "\\(- \\sqrt{3} - 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "38f92e35-a69e-43b6-b139-daec9ed8ef33"
         },
         {
           "text": "\\(- \\sqrt{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "169a881d-a579-450f-84c1-4d9e4b3b7455"
         },
         {
           "text": "\\(2 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b9174699-a892-49a7-a0de-9a7171f67ad6"
         }
       ],
       "practice_scope": {
@@ -4042,7 +4436,8 @@
           "2 - sqrt(3)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "36e23ec8-ad01-4e03-9ec8-328df7884c8e"
     },
     {
       "text": "Se cunosc (sin x;sin y;sin z)=\\(\\left( \\frac{7}{25}, \\  \\frac{7}{25}, \\  - \\frac{7}{25}\\right)\\), iar x,y,z sunt în cadranele I,II,IV, în această ordine. Calculați sin(x+y+z).",
@@ -4053,19 +4448,23 @@
       "options": [
         {
           "text": "\\(\\frac{32}{25}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b2f3d4f5-1cf4-4eff-83e3-7ab08f19488f"
         },
         {
           "text": "\\(- \\frac{18}{25}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "56c616dc-d768-4cfd-b91b-ee5799b6f6de"
         },
         {
           "text": "\\(\\frac{57}{25}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b26fb31c-3f38-4855-84e5-d5e61d071ea2"
         },
         {
           "text": "\\(\\frac{7}{25}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b4a51ae1-0107-48b7-99a7-b991500f907f"
         }
       ],
       "practice_scope": {
@@ -4099,7 +4498,8 @@
           "7/25"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "7e809b5d-0693-4730-a89a-65d2d9a84c52"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\frac{\\sin{\\left(x \\right)} \\cos{\\left(x \\right)} + \\sin{\\left(x \\right)} \\cos{\\left(x \\right)}}{- \\sin^{2}{\\left(x \\right)} + \\cos^{2}{\\left(x \\right)}}\\).",
@@ -4110,19 +4510,23 @@
       "options": [
         {
           "text": "\\(- \\sqrt{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "58b46863-c12a-4f4e-9bbc-27465e76018b"
         },
         {
           "text": "\\(1 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c55c89d7-fa2c-4776-9339-57b0cb9138f8"
         },
         {
           "text": "\\(- \\sqrt{3} - 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0b364d73-5452-4e7a-8dd3-065c2d4e0801"
         },
         {
           "text": "\\(2 - \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "398f2d50-caef-4245-aac5-8116ebfaa080"
         }
       ],
       "practice_scope": {
@@ -4150,7 +4554,8 @@
           "2 - sqrt(3)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "2d1c5b22-ed44-46ff-8b9b-9182b0ca3c0a"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(1\\). Calculați \\(- \\sin{\\left(x^{2} \\right)} \\sin{\\left(- x^{2} + x \\right)} - \\cos{\\left(x \\right)} + \\cos{\\left(x^{2} \\right)} \\cos{\\left(- x^{2} + x \\right)}\\).",
@@ -4161,19 +4566,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fcb4f0d0-6b62-432b-be46-4d3da8d02b17"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "435ad8f7-389f-4ba9-8896-d48603576a59"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8c39b821-2588-4a0e-812b-ac4086f79db1"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "72fa3b4e-39b5-4676-ac87-b5e8de258273"
         }
       ],
       "practice_scope": {
@@ -4201,7 +4610,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "87943eb4-7cad-4b77-9db4-4e2efb0824c5"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\prod_{k=0}^{4}\\left(\\cos{\\left(2^{k} x \\right)}\\right)\\).",
@@ -4212,19 +4622,23 @@
       "options": [
         {
           "text": "\\(\\frac{33}{32}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d1f53f8-e67b-4ead-80b1-5dedac27fa4c"
         },
         {
           "text": "\\(- \\frac{31}{32}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "da249f2c-ce6f-4ae4-b23d-aeb08708f9f5"
         },
         {
           "text": "\\(\\frac{1}{32}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c32cb1e4-abad-46a6-9a2b-8a80e1b6d372"
         },
         {
           "text": "\\(\\frac{65}{32}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d11a4a39-b66f-4576-b0b6-cf10050d5f3d"
         }
       ],
       "practice_scope": {
@@ -4255,7 +4669,8 @@
           "65/32"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "3f365f64-3eb3-4fcd-9d66-d4db371c9207"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{3 \\pi}{2}\\). Calculați \\(\\prod_{k=0}^{1}\\left(\\frac{\\left(\\cos{\\left(\\frac{x}{2^{k}} \\right)} + 1\\right) \\sin{\\left(\\frac{x}{2^{k + 1}} \\right)}}{\\sin{\\left(\\frac{x}{2^{k}} \\right)}}\\right)\\).",
@@ -4266,19 +4681,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\left(-2 + \\sqrt{2}\\right) \\sqrt{\\sqrt{2} + 2}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9bce8fa-01d9-4fe5-9afc-828b47155d09"
         },
         {
           "text": "\\(-1 - \\frac{\\left(2 - \\sqrt{2}\\right) \\sqrt{\\sqrt{2} + 2}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ed7a8fab-00b0-4d5c-a690-b3750d86a756"
         },
         {
           "text": "\\(\\frac{\\left(-2 + \\sqrt{2}\\right) \\sqrt{\\sqrt{2} + 2}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fd3ec699-c664-42f8-917e-de6f35b5499d"
         },
         {
           "text": "\\(\\frac{\\left(-2 + \\sqrt{2}\\right) \\sqrt{\\sqrt{2} + 2}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "47a662dc-a8a6-4928-a519-2d1cdbc51806"
         }
       ],
       "practice_scope": {
@@ -4309,7 +4728,8 @@
           "(-2 + sqrt(2))*sqrt(sqrt(2) + 2)/4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "505109d8-af21-456e-945c-d9c193e27448"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{6}\\), y=\\(\\frac{\\pi}{4}\\). Calculați \\(\\sin{\\left(x - y \\right)}\\).",
@@ -4320,19 +4740,23 @@
       "options": [
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "75442147-12e4-41c2-b3a7-b0a5cf00f796"
         },
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2470ac22-19eb-4601-98d8-88ba93e48e6e"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3a8d533b-73bd-45d9-9773-b812d640613c"
         },
         {
           "text": "\\(- \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "50cc1bb5-5b96-40f6-8a71-cedf6da79ad9"
         }
       ],
       "practice_scope": {
@@ -4361,7 +4785,8 @@
           "-sqrt(6)/4 + sqrt(2)/4 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "f25fb40c-8964-4bcb-a685-5a57285db027"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(- x + \\frac{\\pi}{4} \\right)} + \\cos{\\left(- x + \\frac{\\pi}{4} \\right)}\\).",
@@ -4372,19 +4797,23 @@
       "options": [
         {
           "text": "\\(\\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "235df138-2ee5-49e6-a5b6-c707de1a3532"
         },
         {
           "text": "\\(- \\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2ab6445b-4f51-4e10-b6b9-56dae569ae50"
         },
         {
           "text": "\\(- \\frac{3}{2} + \\frac{\\sqrt{3}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7864c2dd-ffb5-42b9-9b9b-6dc0b245777d"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{2} + \\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "281b88cb-b430-403c-9a97-c261284d6f82"
         }
       ],
       "practice_scope": {
@@ -4412,7 +4841,8 @@
           "sqrt(3)/2 + 3/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "b1c4b0b9-9835-4728-beff-7cfc73df9c5f"
     },
     {
       "text": "Se cunosc sin x=\\(\\frac{20}{29}\\) și cos y=\\(- \\frac{21}{29}\\), cu x în cadranul I și y în cadranul II. Calculați sin(x+y). Argumentele sunt în radiani.",
@@ -4423,19 +4853,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e79301b9-1b90-490a-aa71-096f241f2791"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "20ffd7c9-c246-4aba-9f5e-f46c90613423"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0e7e7aee-d4c0-476d-a9ec-cd19d7ec2217"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f71b511d-b159-4c63-a90d-29952eb16593"
         }
       ],
       "practice_scope": {
@@ -4463,7 +4897,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "a6e888de-38e4-4ce6-ac4d-098747fa7d5f"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{3 \\pi}{2}\\). Calculați \\(\\cos{\\left(\\frac{x}{2} \\right)}\\).",
@@ -4474,19 +4909,23 @@
       "options": [
         {
           "text": "\\(1 - \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9fc397f8-f729-4e2b-9562-0608372c39a8"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f900f686-5709-413c-94db-17c156d927eb"
         },
         {
           "text": "\\(2 - \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6093474d-2c56-46b1-bb94-8d7aa03721b5"
         },
         {
           "text": "\\(- \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b36792bf-f9ec-4aa2-a85f-e84a3993105a"
         }
       ],
       "practice_scope": {
@@ -4514,7 +4953,8 @@
           "-sqrt(2)/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "d6d7f2b3-4a41-444d-8504-6943ac6ff278"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5}{7}\\). Calculați \\(\\sin{\\left(x \\right)} + \\sin{\\left(x + \\frac{2 \\pi}{3} \\right)} + \\sin{\\left(x + \\frac{4 \\pi}{3} \\right)}\\).",
@@ -4525,19 +4965,23 @@
       "options": [
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a37cc0bc-5a9d-4f55-bd76-37b03016f261"
         },
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dd9bbaa4-fb24-4f27-b6e4-ffd56fa2eba9"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6136df13-c35e-4e6f-bd70-ec5883672b4d"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1d31402-2293-40fb-9335-18682cf887e7"
         }
       ],
       "practice_scope": {
@@ -4565,7 +5009,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "87762152-4ef3-42c2-9360-2920ad4c2c87"
     },
     {
       "text": "Două unghiuri reale satisfac sin x+sin y=\\(\\frac{\\sqrt{2}}{4} + \\frac{1}{2} + \\frac{\\sqrt{6}}{4}\\) și cos x+cos y=\\(- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{3}}{2}\\). Calculați cos(x−y).",
@@ -4576,19 +5021,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d8e85252-16f5-4cf9-8fff-f5b0199a242f"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b452f932-d685-42c3-95b8-62fd578387a8"
         },
         {
           "text": "\\(-1 + \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6001125a-3a08-4bcc-8491-b19e45a3d79c"
         },
         {
           "text": "\\(\\frac{\\sqrt{2}}{2} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cec8bf57-3e70-455f-b734-2ab03ad04046"
         }
       ],
       "practice_scope": {
@@ -4613,7 +5062,8 @@
           "sqrt(2)/2 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "6a3f9f6b-6b88-4aa3-a624-e1035d2fc4b7"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\), a=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(- a + x \\right)} + \\sin{\\left(a + x \\right)}\\).",
@@ -4624,19 +5074,23 @@
       "options": [
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "648315fe-d5a7-4dec-aaca-ef11e6602abb"
         },
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "28ea7203-afcf-41a9-aed1-52eefaa949fc"
         },
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1d870af5-77db-4f98-bed3-fa6e0e1ca4c0"
         },
         {
           "text": "\\(\\frac{5}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1c7b0508-d895-4530-a6a9-dbdc6f064946"
         }
       ],
       "practice_scope": {
@@ -4665,7 +5119,8 @@
           "5/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "5b733690-774d-4eb2-8379-cb9aac909239"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\), y=\\(\\frac{\\pi}{6}\\). Calculați \\(\\cos{\\left(x - y \\right)} \\cos{\\left(x + y \\right)}\\).",
@@ -4676,19 +5131,23 @@
       "options": [
         {
           "text": "\\(\\frac{5}{4} - \\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "44736b50-162d-4b0e-b5aa-24f9e7e6fa62"
         },
         {
           "text": "\\(- \\frac{3}{4} - \\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1b067d60-643b-4d56-ba05-fc23d8d9646e"
         },
         {
           "text": "\\(\\frac{9}{4} - \\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "633f30b4-99d8-49c5-9c72-2052e1368c5b"
         },
         {
           "text": "\\(\\frac{1}{4} - \\frac{\\sqrt{3}}{4}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3dafa42b-c1bb-4e5c-bfd9-d2141c929798"
         }
       ],
       "practice_scope": {
@@ -4717,7 +5176,8 @@
           "1/4 - sqrt(3)/4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e04915ef-54a9-4a46-b2ba-0a786634786e"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(2 x \\right)}\\).",
@@ -4728,19 +5188,23 @@
       "options": [
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "165db8af-5bf0-41ff-b947-03c04570da08"
         },
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "82aca6b1-0648-4a86-8709-552994e40104"
         },
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7467d3c7-981c-4ca9-81d5-cef3b6f6af4a"
         },
         {
           "text": "\\(\\frac{5}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "734a85e6-b078-4d09-99f4-08e7061d2605"
         }
       ],
       "practice_scope": {
@@ -4768,7 +5232,8 @@
           "5/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "24ac5caf-2344-4301-81d8-effa90d91c32"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\frac{2 \\tan{\\left(x \\right)}}{1 - \\tan^{2}{\\left(x \\right)}}\\).",
@@ -4779,19 +5244,23 @@
       "options": [
         {
           "text": "\\(1 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "76398516-2876-4b1e-bb8e-61c13d9f2d1b"
         },
         {
           "text": "\\(- \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "156860e3-a9c0-48e9-b7cb-1c40e49f924e"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4997357c-52ad-4cec-ba44-ba3fee3d8e3f"
         },
         {
           "text": "\\(2 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5a967bbc-9a31-454b-8d31-4d26b6f72906"
         }
       ],
       "practice_scope": {
@@ -4819,7 +5288,8 @@
           "2 - sqrt(3)/3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "a26e4412-073f-4fd8-bb2a-cd1d8442f0eb"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\frac{\\sin{\\left(2 x \\right)}}{\\cos{\\left(2 x \\right)} + 1}\\).",
@@ -4830,19 +5300,23 @@
       "options": [
         {
           "text": "\\(\\sqrt{3} + 3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "410509e7-84ad-48ab-909c-45666ae476ef"
         },
         {
           "text": "\\(1 + \\sqrt{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6caf11e5-4720-4a17-8a38-da0eef246fc2"
         },
         {
           "text": "\\(\\sqrt{3} + 2\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "419d155d-060a-4b99-b615-62acabd6fe42"
         },
         {
           "text": "\\(\\sqrt{3} + 4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e8cf1834-22a3-4a65-a500-932e4c187afd"
         }
       ],
       "practice_scope": {
@@ -4870,7 +5344,8 @@
           "sqrt(3) + 4"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "8150985d-bbb8-4f32-8a1c-34eff6247f55"
     },
     {
       "text": "Se cunoaște cos x=\\(- \\frac{21}{29}\\), cu x în cadranul 3 și 0<x<2π. Determinați (sin(x/2);cos(x/2)).",
@@ -4881,19 +5356,23 @@
       "options": [
         {
           "text": "\\(\\left( \\frac{5 \\sqrt{29}}{29} + 1, \\  - \\frac{2 \\sqrt{29}}{29}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "53978114-5362-4b8f-aa89-30b44317adf0"
         },
         {
           "text": "\\(\\left( -1 + \\frac{5 \\sqrt{29}}{29}, \\  - \\frac{2 \\sqrt{29}}{29}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9730a57-4779-4c7b-9f78-d94b01b2ca8a"
         },
         {
           "text": "\\(\\left( \\frac{5 \\sqrt{29}}{29} + 2, \\  - \\frac{2 \\sqrt{29}}{29}\\right)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7a3211c3-0f22-48d1-a5ac-39fd968da051"
         },
         {
           "text": "\\(\\left( \\frac{5 \\sqrt{29}}{29}, \\  - \\frac{2 \\sqrt{29}}{29}\\right)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8d8dc9d9-eea4-4715-954a-75cb687c0b33"
         }
       ],
       "practice_scope": {
@@ -4918,7 +5397,8 @@
           "(5*sqrt(29)/29, -2*sqrt(29)/29)"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "e7ed36d6-af43-4b80-9e81-f29d0df008a8"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\sin{\\left(3 x \\right)}\\).",
@@ -4929,19 +5409,23 @@
       "options": [
         {
           "text": "\\(- \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "aa9fbdec-e1aa-48d7-a9f9-9aff83267ad2"
         },
         {
           "text": "\\(1 - \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "31f3a5c9-baf2-4dcb-a9aa-38f9d4c0f19c"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8f95543d-98d0-4ed9-8af2-a997e4881e7d"
         },
         {
           "text": "\\(2 - \\frac{\\sqrt{2}}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e7c9c858-a5ad-4aa1-83d2-2ab4af33ec18"
         }
       ],
       "practice_scope": {
@@ -4969,7 +5453,8 @@
           "2 - sqrt(2)/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "9d440782-df71-44f8-b1b7-00a3bde95c4d"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\cos{\\left(4 x \\right)}\\).",
@@ -4980,19 +5465,23 @@
       "options": [
         {
           "text": "\\(\\frac{3}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "508c8f53-9a35-48de-bc78-89953a139f8f"
         },
         {
           "text": "\\(\\frac{1}{2}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d14f245e-af81-4f38-80eb-4043fc257ed9"
         },
         {
           "text": "\\(- \\frac{1}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5b55d36-711e-4fed-ab72-b8b377b6537d"
         },
         {
           "text": "\\(\\frac{5}{2}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e5c64eab-b4f3-4fca-b02c-1782aa340c99"
         }
       ],
       "practice_scope": {
@@ -5020,7 +5509,8 @@
           "5/2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "1569d3f5-f564-420d-9189-d37823433b17"
     },
     {
       "text": "Unghiurile x,y sunt ascuțite, cu tan x=\\(\\frac{5}{6}\\) și tan y=\\(\\frac{1}{7}\\). Calculați tan(2x+y).",
@@ -5031,19 +5521,23 @@
       "options": [
         {
           "text": "\\(\\frac{448}{17}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dbc8602e-632e-4ca1-9d73-49c5768fc872"
         },
         {
           "text": "\\(\\frac{414}{17}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3c11e67c-87a1-4201-a33d-bcf0d8809b55"
         },
         {
           "text": "\\(\\frac{431}{17}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d4a3f606-bc6d-419b-b94a-1b524b505d50"
         },
         {
           "text": "\\(\\frac{465}{17}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cdd33ea8-ac7c-4470-883d-f48de382db58"
         }
       ],
       "practice_scope": {
@@ -5068,7 +5562,8 @@
           "465/17"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "75136377-595b-4572-aa17-e2e86ce35c82"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\tan{\\left(x \\right)} + 2 \\tan{\\left(2 x \\right)}\\).",
@@ -5079,19 +5574,23 @@
       "options": [
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "14b94a38-5f65-48fc-838b-fb410fd25d9c"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bdcac8f-9ddb-4289-9607-07db09a56c22"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ec491ad3-405f-4ce5-9752-d72e23f9bde5"
         },
         {
           "text": "\\(\\frac{\\sqrt{3}}{3} + 2\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6ab6df36-434d-4a8f-aeff-e78c3fe84aae"
         }
       ],
       "practice_scope": {
@@ -5119,7 +5618,8 @@
           "sqrt(3)/3 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "ef4f431e-606a-41fa-ac59-8c5b1249b4c5"
     },
     {
       "text": "Se cunosc (sin x;sin y;sin z)=\\(\\left( \\frac{20}{29}, \\  \\frac{20}{29}, \\  - \\frac{20}{29}\\right)\\), iar x,y,z sunt în cadranele I,II,IV, în această ordine. Calculați sin(x+y+z).",
@@ -5130,19 +5630,23 @@
       "options": [
         {
           "text": "\\(\\frac{20}{29}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fafb08e4-ee4a-403c-8d5c-0801f077ecef"
         },
         {
           "text": "\\(\\frac{49}{29}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "589220a4-a600-469e-b84d-b5f92831d008"
         },
         {
           "text": "\\(- \\frac{9}{29}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3d304bab-0431-4d47-9643-05c92e2cb28c"
         },
         {
           "text": "\\(\\frac{78}{29}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2e73ccec-5727-4337-ab4a-98440e3b4795"
         }
       ],
       "practice_scope": {
@@ -5176,7 +5680,8 @@
           "78/29"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "4831f620-6d26-4cfa-b1ec-665802ee99ad"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{12}\\). Calculați \\(\\frac{\\sin{\\left(x \\right)} \\cos{\\left(x \\right)} + \\sin{\\left(x \\right)} \\cos{\\left(x \\right)}}{- \\sin^{2}{\\left(x \\right)} + \\cos^{2}{\\left(x \\right)}}\\).",
@@ -5187,19 +5692,23 @@
       "options": [
         {
           "text": "\\(1 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d25f4e50-bac3-4415-84f1-c5fcdb5b1beb"
         },
         {
           "text": "\\(- \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4311c818-45d2-4530-b258-e3f94bc6ca35"
         },
         {
           "text": "\\(-1 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dcbad92b-7ab3-4aab-810f-94fa31a1a8f0"
         },
         {
           "text": "\\(2 - \\frac{\\sqrt{3}}{3}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d8af6a65-bc96-44cf-a72a-2a0f9270013b"
         }
       ],
       "practice_scope": {
@@ -5227,7 +5736,8 @@
           "2 - sqrt(3)/3"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "1c2e262a-e91e-4c9d-a79d-17fc2e538b2a"
     },
     {
       "text": "Argumentele sunt în radiani. Date: x=\\(\\frac{5}{4}\\). Calculați \\(- \\sin{\\left(x^{2} \\right)} \\sin{\\left(- x^{2} + x \\right)} - \\cos{\\left(x \\right)} + \\cos{\\left(x^{2} \\right)} \\cos{\\left(- x^{2} + x \\right)}\\).",
@@ -5238,19 +5748,23 @@
       "options": [
         {
           "text": "\\(1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "03eab766-41de-44d1-bfd7-894ae65ef1c6"
         },
         {
           "text": "\\(-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6018db2f-3265-4ccf-bd91-1e0a9f8d1358"
         },
         {
           "text": "\\(0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f7dbb39b-a697-4f7f-91a7-86efb2ea57be"
         },
         {
           "text": "\\(2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "58261105-5d82-4c9b-b1aa-43da126d8320"
         }
       ],
       "practice_scope": {
@@ -5278,7 +5792,8 @@
           "2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "0678ee9f-ade7-438e-bb6d-5e602b7d9be5"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{\\pi}{3}\\). Calculați \\(\\prod_{k=0}^{5}\\left(\\cos{\\left(2^{k} x \\right)}\\right)\\).",
@@ -5289,19 +5804,23 @@
       "options": [
         {
           "text": "\\(\\frac{63}{64}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9abf8a4b-fd68-4037-be34-1866206218d8"
         },
         {
           "text": "\\(- \\frac{65}{64}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "31a317ef-17ed-4872-a687-91282bc7252c"
         },
         {
           "text": "\\(\\frac{127}{64}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2534462a-72e8-43fa-9d3e-b6d218cb68ce"
         },
         {
           "text": "\\(- \\frac{1}{64}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "87f32f49-0cf6-4663-828c-6c0a1ad14338"
         }
       ],
       "practice_scope": {
@@ -5332,7 +5851,8 @@
           "-1/64"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "23249f98-e690-49a5-990d-6540b8762b88"
     },
     {
       "text": "Toate argumentele sunt în radiani. Date: x=\\(\\frac{5 \\pi}{3}\\). Calculați \\(\\prod_{k=0}^{1}\\left(\\frac{\\left(\\cos{\\left(\\frac{x}{2^{k}} \\right)} + 1\\right) \\sin{\\left(\\frac{x}{2^{k + 1}} \\right)}}{\\sin{\\left(\\frac{x}{2^{k}} \\right)}}\\right)\\).",
@@ -5343,19 +5863,23 @@
       "options": [
         {
           "text": "\\(- \\frac{3 \\sqrt{2}}{8} + \\frac{\\sqrt{6}}{8}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1c33122e-f3b6-4a31-acdf-a67ea94c2797"
         },
         {
           "text": "\\(- \\frac{3 \\sqrt{2}}{8} + \\frac{\\sqrt{6}}{8} + 1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b6a4d876-d571-4d7d-a9ab-e42a47e2e39b"
         },
         {
           "text": "\\(-1 - \\frac{3 \\sqrt{2}}{8} + \\frac{\\sqrt{6}}{8}\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5c2766da-4ea7-43af-b8dc-cff631eb5b04"
         },
         {
           "text": "\\(- \\frac{3 \\sqrt{2}}{8} + \\frac{\\sqrt{6}}{8} + 2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8b6b6e5f-d2c0-4848-8e3a-a55e8cb72972"
         }
       ],
       "practice_scope": {
@@ -5386,7 +5910,9 @@
           "-3*sqrt(2)/8 + sqrt(6)/8 + 2"
         ],
         "answer_kind": "math"
-      }
+      },
+      "id": "111439f9-897e-4e75-baae-75958ae12a18"
     }
-  ]
+  ],
+  "id": "162561fe-d6cc-42c4-a25b-c6743113d277"
 }

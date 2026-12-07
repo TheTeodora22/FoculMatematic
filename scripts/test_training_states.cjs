@@ -10,6 +10,7 @@ function persistence(fetch) {
     const context = vm.createContext({fetch, AbortController, data: {submitUrl: '/test'},
         FormData: class {constructor() {this.values = new Map();} append(k,v) {this.values.set(k,v);}},
         getCsrfToken: () => 'fixture',
+        reportSaveFailure: () => {},
         window: {setTimeout(fn, delay) {timers.set(1, {fn, delay}); return 1;}, clearTimeout(id) {timers.delete(id);}},
     });
     vm.runInContext(snippet('    async function persistAnswer(', '    function bindForm('), context);
