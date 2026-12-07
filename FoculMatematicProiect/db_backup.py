@@ -3,6 +3,7 @@ import os
 import shutil
 import sqlite3
 import subprocess
+from contextlib import closing
 from datetime import datetime
 from pathlib import Path
 
@@ -17,11 +18,14 @@ def backup_dir() -> Path:
 
 
 def retention_count() -> int:
-    return int(getattr(settings, "BACKUP_RETENTION", 14))
+    count = int(getattr(settings, 'BACKUP_RETENTION', 14))
+    if count < 1:
+        raise ValueError('BACKUP_RETENTION trebuie să fie cel puțin 1.')
+    return count
 
 
 def _timestamp() -> str:
-    return datetime.now().strftime("%Y%m%d_%H%M%S")
+    return datetime.now().strftime("%Y%m%d_%H%M%S_%f")
 
 
 def _is_sqlite() -> bool:
@@ -37,8 +41,15 @@ def _backup_sqlite(dest: Path) -> None:
     db_path = Path(db_name)
 
     if db_path.exists() and not db_name.startswith(":"):
-        with open(db_path, "rb") as src, gzip.open(dest, "wb") as out:
-            shutil.copyfileobj(src, out)
+        # sqlite's backup API includes committed WAL pages and creates a consistent snapshot.
+        temporary = dest.with_suffix('')
+        try:
+            with closing(sqlite3.connect(str(db_path))) as src, closing(sqlite3.connect(str(temporary))) as target:
+                src.backup(target)
+            with temporary.open('rb') as src, gzip.open(dest, 'wb') as out:
+                shutil.copyfileobj(src, out)
+        finally:
+            temporary.unlink(missing_ok=True)
         return
 
     raw_conn = connection.connection
@@ -49,7 +60,11 @@ def _backup_sqlite(dest: Path) -> None:
     tmp_path = dest.with_suffix("")
     tmp_sqlite = sqlite3.connect(str(tmp_path))
     try:
-        raw_conn.backup(tmp_sqlite)
+        # In-memory Django TestCase databases may hold an open transaction.
+        if connection.in_atomic_block:
+            tmp_sqlite.executescript('\n'.join(raw_conn.iterdump()))
+        else:
+            raw_conn.backup(tmp_sqlite)
     finally:
         tmp_sqlite.close()
 
@@ -69,18 +84,16 @@ def create_backup() -> Path:
         return dest
 
     if _is_postgresql():
-        database_url = os.getenv("DATABASE_URL")
-        if not database_url:
-            raise RuntimeError("DATABASE_URL lipsește pentru backup PostgreSQL.")
         dest = dest_dir / f"postgres_{stamp}.sql.gz"
+        from .restore_verification import pg_environment, pg_arguments
         result = subprocess.run(
-            ["pg_dump", "--no-owner", "--no-acl", database_url],
+            ['pg_dump', '--no-owner', '--no-acl', *pg_arguments()],
+            env=pg_environment(),
             capture_output=True,
             check=False,
         )
         if result.returncode != 0:
-            stderr = result.stderr.decode("utf-8", errors="replace")
-            raise RuntimeError(f"pg_dump a eșuat: {stderr}")
+            raise RuntimeError('pg_dump a eșuat; verifică accesul și versiunea clientului PostgreSQL.')
         with gzip.open(dest, "wb") as out:
             out.write(result.stdout)
         return dest
@@ -93,7 +106,7 @@ def prune_old_backups() -> int:
     """Șterge backup-uri vechi, păstrând ultimele BACKUP_RETENTION fișiere."""
     dest_dir = backup_dir()
     files = sorted(
-        dest_dir.glob("*"),
+        [p for p in dest_dir.glob('*.gz') if p.is_file()],
         key=lambda p: p.stat().st_mtime,
         reverse=True,
     )

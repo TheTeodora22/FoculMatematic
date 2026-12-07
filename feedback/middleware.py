@@ -1,4 +1,5 @@
 import traceback
+import logging
 
 from django.core.exceptions import PermissionDenied
 from django.http import Http404
@@ -18,13 +19,17 @@ class ErrorCaptureMiddleware:
         if isinstance(exception, (Http404, PermissionDenied)):
             return None
 
-        report = create_server_report(
-            page_url=request.build_absolute_uri(),
-            user_agent=request.META.get("HTTP_USER_AGENT", ""),
-            exception_type=type(exception).__name__,
-            traceback_text=traceback.format_exc(),
-            user=getattr(request, "user", None),
-        )
-        request._error_report_id = report.pk
-        notify_admin(report)
+        try:
+            report = create_server_report(
+                page_url=request.path,
+                user_agent=request.META.get("HTTP_USER_AGENT", ""),
+                exception_type=type(exception).__name__,
+                traceback_text='\n'.join(f'{frame.name}:{frame.lineno}' for frame in traceback.extract_tb(exception.__traceback__)),
+                user=getattr(request, "user", None),
+            )
+            request._error_report_id = report.pk
+            notify_admin(report)
+        except Exception:
+            # Reporting must never hide the original error (including database outages).
+            logging.getLogger(__name__).error('Server error reporting unavailable; type=%s', type(exception).__name__)
         return None

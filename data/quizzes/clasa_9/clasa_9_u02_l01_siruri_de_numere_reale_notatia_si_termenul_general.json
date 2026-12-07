@@ -12,19 +12,23 @@
       "options": [
         {
           "text": "12",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6fef41c9-a9a2-4537-b3f1-941c6bb4595c"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fdfd74f6-6cd3-4b2a-a546-13b61cd5752a"
         },
         {
           "text": "13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a14a7a82-df28-439f-b6f5-cc7ad55e3a8d"
         },
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "37a42b2d-8381-4c69-adad-dbe5b1aaca48"
         }
       ],
       "catalog": {
@@ -33,7 +37,8 @@
         "type_name": "Termeni din formulă explicită",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "661a74e6-4686-4c8e-aac0-118b1dd178a3"
     },
     {
       "text": "Dacă xₙ₊₁=2xₙ+1, n≥1, și x₁=1, calculați x₄.",
@@ -44,19 +49,23 @@
       "options": [
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "38af94d4-803c-47c7-b0bc-f436c394d073"
         },
         {
           "text": "15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "40b6e61d-e73a-4815-b038-411571639250"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aaf694ef-b6b9-4ad2-aef2-845a4da67eef"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "08906115-e626-421c-889a-ccd6ff58f367"
         }
       ],
       "catalog": {
@@ -65,7 +74,8 @@
         "type_name": "Termeni din recurență",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "34efae71-1b97-427d-ac9b-f9e9f979b1df"
     },
     {
       "text": "Al n-lea termen este numărul cu exact n cifre, toate egale cu 1, n≥1. Care este formula lui aₙ?",
@@ -76,19 +86,23 @@
       "options": [
         {
           "text": "\\(110^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4aff8d99-461f-488c-aa93-a9cfa3bc5013"
         },
         {
           "text": "\\(1(10^n+1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bb3d723-2ac3-434b-abf4-4ccb0884565e"
         },
         {
           "text": "\\(1(10^n-1)/9\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e0205ed4-a72b-4390-95df-ca4fb1a859bf"
         },
         {
           "text": "\\(1(10^{n-1}-1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6b1f25d7-7bff-46fc-a842-2a8e7c62079a"
         }
       ],
       "catalog": {
@@ -97,7 +111,8 @@
         "type_name": "Formula unui șir descris prin termeni",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f1e7aac0-81be-4eca-9922-c3f1a6428358"
     },
     {
       "text": "Pentru aₙ=n(n+1), n≥1, determinați rangul termenului egal cu 12.",
@@ -108,19 +123,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8ad903fa-c3a4-41f3-b233-bd2674fddf14"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "abb19fb2-8bb8-4f59-bcde-856484ef9832"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "511b0075-f511-41c2-bf7e-faf37d15f11e"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c1d9eb93-3fbe-4a44-a980-583b159f448f"
         }
       ],
       "catalog": {
@@ -129,7 +148,8 @@
         "type_name": "Apartenența la un șir",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "df0d26d4-6384-4241-8f04-e1a3d3b8c545"
     },
     {
       "text": "Fie aₖ=(k+1)/(k+2), k≥1. Determinați \\(b_n=\\prod_{k=1}^n a_k\\).",
@@ -140,19 +160,23 @@
       "options": [
         {
           "text": "\\(2/(n+2)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "57df96fc-c990-43f2-83ce-5803243e37d1"
         },
         {
           "text": "\\(1/(n+2)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4f4007d2-acb4-496b-9c95-80c4d1a03a2e"
         },
         {
           "text": "\\((n+2)/2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9a390e74-23d1-49c6-9159-869f4994caaf"
         },
         {
           "text": "\\(2/(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07f7bde5-86db-43c5-8da8-c06ed45a7332"
         }
       ],
       "catalog": {
@@ -161,7 +185,8 @@
         "type_name": "Șir produs cumulativ",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "82fd0d41-2e87-4199-877a-7a2e17b56400"
     },
     {
       "text": "Fie aₖ=k²+1, k≥1. Calculați \\(\\sum_{k=1}^{3}(a_{k+1}-a_k)\\).",
@@ -172,19 +197,23 @@
       "options": [
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d5798e3a-0c12-4a4b-9050-6c827ea0bd7d"
         },
         {
           "text": "15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b2f46672-c550-4c49-a986-807aff640fa1"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be9ceb64-122e-44c9-9a33-f58ed0c6d178"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb1d895c-aff5-4963-88ec-2095d4f1f6b8"
         }
       ],
       "catalog": {
@@ -193,7 +222,8 @@
         "type_name": "Șirul diferențelor consecutive",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "489c2051-c4f0-4474-9850-b2ec8c9ce77e"
     },
     {
       "text": "Fie a₁=1, aₙ₊₁=aₙ+2n, n≥1. Care este termenul general?",
@@ -204,19 +234,23 @@
       "options": [
         {
           "text": "\\(a_n=1+n(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e7ddbc07-41e4-4501-afd7-d42f29b4bdb5"
         },
         {
           "text": "\\(a_n=1+2n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1b3ed8bc-53f2-4543-9a90-8d16a590fa6a"
         },
         {
           "text": "\\(a_n=1+n(n-1)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3db63470-0944-4b31-a6ca-ce2734ab1d6f"
         },
         {
           "text": "\\(a_n=1+n^2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a897db1e-cfdc-4569-89f8-f06ad1db9821"
         }
       ],
       "catalog": {
@@ -225,7 +259,8 @@
         "type_name": "Recurență aditivă cu indice",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "814f1496-8551-4f7e-a167-25d991e883ff"
     },
     {
       "text": "Fie a₀=2, a₁=3, aₙ₊₂=3aₙ₊₁−2aₙ, n≥0. Care formulă este corectă pentru orice n≥0?",
@@ -236,19 +271,23 @@
       "options": [
         {
           "text": "\\(a_n=2^n-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "553e01d2-03ed-43da-9d26-627ef56e4b90"
         },
         {
           "text": "\\(a_n=2^n+n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0d4674a5-e608-425b-a8a3-36ab2c31ae18"
         },
         {
           "text": "\\(a_n=2\\cdot 2^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "773fa4bf-1fa8-4434-a871-6fbcbc2a81be"
         },
         {
           "text": "\\(a_n=2^n+1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3ecd244d-d804-4ea5-a80d-bd91a0a7a1dc"
         }
       ],
       "catalog": {
@@ -257,7 +296,8 @@
         "type_name": "Recurență liniară de ordin doi",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8dd99e39-3a74-4198-8d9e-31034a99f608"
     },
     {
       "text": "Fie a₁=1, a₂=2, aₙ₊₂=aₙ+2, n≥1. Calculați a_7.",
@@ -268,19 +308,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2f8fcb9c-8463-43d7-ba3e-c79156da8716"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d6fa7425-08b9-48e2-8d41-1d7eb18e2672"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bc0ee25-ef32-4b2b-9b03-0f7ab41c4098"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eac1754d-4f3a-41f5-bc2f-d51ccd3f85f4"
         }
       ],
       "catalog": {
@@ -289,7 +333,8 @@
         "type_name": "Recurență pe indici din două în două",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6f2b0373-9297-418b-bb65-aede6f965576"
     },
     {
       "text": "Fie a₁=1, (n+1)aₙ₊₁=naₙ pentru n≥1. Determinați aₙ.",
@@ -300,19 +345,23 @@
       "options": [
         {
           "text": "\\(a_n=1n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "831b9490-e7d5-4bcd-a5d7-bb6fcf812936"
         },
         {
           "text": "\\(a_n=1/n\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e287a7bc-baee-428a-a3aa-d73dea34015e"
         },
         {
           "text": "\\(a_n=1/(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c7a55c7e-2f52-4140-8367-0c9f5773eea9"
         },
         {
           "text": "\\(a_n=1(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "527bee42-b6fe-43fb-a6ec-7a1e6b91fecf"
         }
       ],
       "catalog": {
@@ -321,7 +370,8 @@
         "type_name": "Recurență multiplicativă cu coeficient de rang",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "dae02c01-ab30-4aef-938c-b5191ea36438"
     },
     {
       "text": "Suma primilor n termeni este Sₙ=n²+1n, n≥1. Determinați aₙ pentru orice n≥1.",
@@ -332,19 +382,23 @@
       "options": [
         {
           "text": "\\(a_n=2n+1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "355899b4-65a6-44c5-be3a-8f537059ecc4"
         },
         {
           "text": "\\(a_n=n+1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "777c0592-2fb1-4d57-ad21-f8dcc7df9d38"
         },
         {
           "text": "\\(a_n=2n+0\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "542c8ef0-ea3a-4924-a315-70e5b989226d"
         },
         {
           "text": "\\(a_n=2n+2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2dfb2a57-16e0-4f2d-ae89-a40eae1e8c11"
         }
       ],
       "catalog": {
@@ -353,7 +407,8 @@
         "type_name": "Recuperarea termenului din suma parțială",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "caac3242-d641-4dd9-8bab-357c76cf920d"
     },
     {
       "text": "Fie x₁=3, xₙ₊₁=1/xₙ, n≥1. Calculați x_5.",
@@ -364,19 +419,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "20b75a83-e3a0-4f36-aff1-e24ef2d2b7e0"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "48ddc31f-5d0c-4a85-9565-9610ce294327"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "09092250-9ca0-4777-ae8f-40299e10b84e"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "55ed143e-00a4-4b1a-8877-9371574271c9"
         }
       ],
       "catalog": {
@@ -385,7 +444,8 @@
         "type_name": "Periodicitate recurentă",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "50171a95-68cb-4d64-af2e-631b830b736f"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{3} f_k\\).",
@@ -396,19 +456,23 @@
       "options": [
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "77e06c5e-5f7c-4786-9ea0-1df5997484ea"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ec2b76b4-b78a-4efb-bfe7-3cddb717a999"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be667e19-60f7-46f2-8c52-6549d9a83ab7"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d88adbb7-ed59-421b-bac9-c71461d70e5c"
         }
       ],
       "catalog": {
@@ -417,7 +481,8 @@
         "type_name": "Sume ale numerelor Fibonacci",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "db179df9-15e9-40b4-a0ca-42ee6d782d8b"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{3} f_k^2\\).",
@@ -428,19 +493,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d4037185-94a6-4f58-95e6-213e1f932fe2"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "435c77b5-1322-4489-a4ce-d7d0208e1fe0"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "279c2176-3127-4b62-bff3-3cac1b62cb43"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ed27ad4b-70e5-4595-a4ea-66bde0d38871"
         }
       ],
       "catalog": {
@@ -449,7 +518,8 @@
         "type_name": "Pătrate și produse Fibonacci",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "edb5f8d8-82cb-4882-997d-8d63a64a9bd3"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{3}f_{2k-1}\\).",
@@ -460,19 +530,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fc0efc9a-4598-4a29-9c4c-ede5afbdffba"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f68a02bb-d11e-4315-87b3-fb837555d3a5"
         },
         {
           "text": "8",
-          "is_correct": true
+          "is_correct": true,
+          "id": "690c92b6-99ac-4ba8-a90a-8938da14760b"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "26e46361-2949-47b4-9da0-9c550836eb51"
         }
       ],
       "catalog": {
@@ -481,7 +555,8 @@
         "type_name": "Subșiruri și identități Fibonacci",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "ff79d306-b3aa-488b-978f-d493cd2567ed"
     },
     {
       "text": "Un șir pozitiv satisface \\(\\prod_{k=1}^n x_k=(n+1)/1\\) pentru orice n≥1. Determinați xₙ pentru n≥2.",
@@ -492,19 +567,23 @@
       "options": [
         {
           "text": "\\(x_n=(n+0)/(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bc02c585-ae0a-45eb-8ab5-690bf75be636"
         },
         {
           "text": "\\(x_n=1/1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "95d0abdb-d0bb-412a-ad76-c3f4e1b7d623"
         },
         {
           "text": "\\(x_n=(n+1)/1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f6eaa35e-b084-4b28-aab5-a2cea6f8d6d3"
         },
         {
           "text": "\\(x_n=(n+1)/(n+0)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0dd929c9-6093-403e-b347-78d1361ffc52"
         }
       ],
       "catalog": {
@@ -513,7 +592,8 @@
         "type_name": "Șir determinat de identități de produse",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0525d6e8-b4fb-4a1e-b1c4-f93fb1443ba9"
     },
     {
       "text": "Fie aₙ=n(n+2), n≥1. Calculați a_4.",
@@ -524,19 +604,23 @@
       "options": [
         {
           "text": "24",
-          "is_correct": true
+          "is_correct": true,
+          "id": "626a9a09-6598-4f9a-9b3c-a8e36a3a3d10"
         },
         {
           "text": "23",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07583de3-391d-478a-b9fb-d67ea9c5cb36"
         },
         {
           "text": "25",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d2c1ff3a-efc0-431c-9631-b1d578d61252"
         },
         {
           "text": "26",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1a4596e-53fa-45ce-9d14-649a95227a13"
         }
       ],
       "catalog": {
@@ -545,7 +629,8 @@
         "type_name": "Termeni din formulă explicită",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f2d67ca1-1c7c-49ec-8f0e-a3ccd88462f1"
     },
     {
       "text": "Dacă xₙ₊₁=3xₙ+2, n≥1, și x₁=1, calculați x₄.",
@@ -556,19 +641,23 @@
       "options": [
         {
           "text": "52",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e95e7838-85b2-4782-8cc3-b8e66691dfe2"
         },
         {
           "text": "53",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f51751bd-967c-4995-b19f-e1aeaa737ba5"
         },
         {
           "text": "54",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b81bdb9-71d5-4fd8-ad88-fe343be9b4ff"
         },
         {
           "text": "55",
-          "is_correct": false
+          "is_correct": false,
+          "id": "086be590-d3c6-48fb-ab06-996c1e32335a"
         }
       ],
       "catalog": {
@@ -577,7 +666,8 @@
         "type_name": "Termeni din recurență",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3d78cf39-a6b4-4cdd-8718-43dda353464f"
     },
     {
       "text": "Al n-lea termen este numărul cu exact n cifre, toate egale cu 2, n≥1. Care este formula lui aₙ?",
@@ -588,19 +678,23 @@
       "options": [
         {
           "text": "\\(210^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "86ed5967-4ea7-4505-b033-ca82af6161fe"
         },
         {
           "text": "\\(2(10^n+1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "93128eeb-ded6-4383-a85d-1e44a1e4a1d0"
         },
         {
           "text": "\\(2(10^n-1)/9\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7c038dde-9b09-4bce-a7d7-92dfd5ff9ce8"
         },
         {
           "text": "\\(2(10^{n-1}-1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d320ef3c-3fc8-4965-b167-91498e169a86"
         }
       ],
       "catalog": {
@@ -609,7 +703,8 @@
         "type_name": "Formula unui șir descris prin termeni",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8f7c5777-f14f-4393-8fb7-1cc374ddc791"
     },
     {
       "text": "Pentru aₙ=n(n+2), n≥1, determinați rangul termenului egal cu 24.",
@@ -620,19 +715,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "90c1e387-942f-4486-a570-b442959def58"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ffc7fdb7-0b54-4a13-b12c-a2223805a143"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c757cdae-1b61-4d45-9618-9b821eb9daf0"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2b52d88a-69a3-4b50-8006-f44118d3edac"
         }
       ],
       "catalog": {
@@ -641,7 +740,8 @@
         "type_name": "Apartenența la un șir",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "92d1809a-b17a-4bc8-97f5-e69190dc3aa7"
     },
     {
       "text": "Fie aₖ=(k+2)/(k+3), k≥1. Determinați \\(b_n=\\prod_{k=1}^n a_k\\).",
@@ -652,19 +752,23 @@
       "options": [
         {
           "text": "\\(3/(n+3)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e15b5c03-c7c7-4e1d-b39d-257154232caf"
         },
         {
           "text": "\\(1/(n+3)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "10101b30-0a97-4b1b-b059-f6bab3a9de0c"
         },
         {
           "text": "\\((n+3)/3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f89d26eb-5c7f-410e-8762-9d7b1cc7f2bf"
         },
         {
           "text": "\\(3/(n+2)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4a8b1d1f-eb6f-4b6e-a879-9bbaa438f185"
         }
       ],
       "catalog": {
@@ -673,7 +777,8 @@
         "type_name": "Șir produs cumulativ",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8c1eaf50-2100-4a24-b646-e652963726b1"
     },
     {
       "text": "Fie aₖ=k²+2, k≥1. Calculați \\(\\sum_{k=1}^{4}(a_{k+1}-a_k)\\).",
@@ -684,19 +789,23 @@
       "options": [
         {
           "text": "23",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a1b4455a-a1fe-49eb-9fd7-d47b0a9c1b49"
         },
         {
           "text": "24",
-          "is_correct": true
+          "is_correct": true,
+          "id": "60de7979-8ffe-4775-96f5-fc8d59654a7a"
         },
         {
           "text": "25",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1a1c734a-7830-47a9-9095-33661beefa63"
         },
         {
           "text": "26",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6e43f425-aa42-4b57-a60b-36ad3b824920"
         }
       ],
       "catalog": {
@@ -705,7 +814,8 @@
         "type_name": "Șirul diferențelor consecutive",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e10ff390-f557-422f-a532-e76f1167eecb"
     },
     {
       "text": "Fie a₁=2, aₙ₊₁=aₙ+2n, n≥1. Care este termenul general?",
@@ -716,19 +826,23 @@
       "options": [
         {
           "text": "\\(a_n=2+n(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3384641e-23ac-4f4f-8cc7-572ca8723dc1"
         },
         {
           "text": "\\(a_n=2+2n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "24b8b19d-1ef4-4a61-9831-49f698ce0436"
         },
         {
           "text": "\\(a_n=2+n(n-1)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5befafa3-d2ad-4012-9c4b-efdd42438679"
         },
         {
           "text": "\\(a_n=2+n^2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "090eb495-d771-4276-9142-2ba59c4ba630"
         }
       ],
       "catalog": {
@@ -737,7 +851,8 @@
         "type_name": "Recurență aditivă cu indice",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b759f589-1699-4a31-9044-8d28a6e6ff7c"
     },
     {
       "text": "Fie a₀=2, a₁=4, aₙ₊₂=4aₙ₊₁−3aₙ, n≥0. Care formulă este corectă pentru orice n≥0?",
@@ -748,19 +863,23 @@
       "options": [
         {
           "text": "\\(a_n=3^n-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e2571f21-9483-458c-b24f-1bb3fb0ea199"
         },
         {
           "text": "\\(a_n=3^n+n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "81253783-dda4-4e23-8d99-6650797f5ea8"
         },
         {
           "text": "\\(a_n=2\\cdot 3^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "415dafa7-d6ed-4f21-b50c-42770118267d"
         },
         {
           "text": "\\(a_n=3^n+1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "78768b07-bdf9-423f-9863-ef4c6232f504"
         }
       ],
       "catalog": {
@@ -769,7 +888,8 @@
         "type_name": "Recurență liniară de ordin doi",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e53a15bb-b9e0-474c-9503-1bcc9f4f89c4"
     },
     {
       "text": "Fie a₁=2, a₂=3, aₙ₊₂=aₙ+3, n≥1. Calculați a_9.",
@@ -780,19 +900,23 @@
       "options": [
         {
           "text": "14",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3c0fc1b3-b8bf-46b0-9035-247d33e8f697"
         },
         {
           "text": "13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "85640dc3-ff1b-4d48-abff-67966eecc67d"
         },
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e8c83ad2-20d6-4a77-a0f3-9c087b9665a7"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5536e756-5fa0-4248-9301-dff9a1f0b585"
         }
       ],
       "catalog": {
@@ -801,7 +925,8 @@
         "type_name": "Recurență pe indici din două în două",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "078282f5-8b1c-4c72-9c7f-913692408871"
     },
     {
       "text": "Fie a₁=2, (n+1)aₙ₊₁=naₙ pentru n≥1. Determinați aₙ.",
@@ -812,19 +937,23 @@
       "options": [
         {
           "text": "\\(a_n=2n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7895a44e-4d4d-4756-8d87-cd2179a80043"
         },
         {
           "text": "\\(a_n=2/n\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2be25912-08bf-47aa-89dc-975df2e917dd"
         },
         {
           "text": "\\(a_n=2/(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7371401c-dc7e-4e43-a54b-46189895f41d"
         },
         {
           "text": "\\(a_n=2(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ede88f0c-5f7d-4c17-a270-e4847fa41ae6"
         }
       ],
       "catalog": {
@@ -833,7 +962,8 @@
         "type_name": "Recurență multiplicativă cu coeficient de rang",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "aa9ae974-1ded-4951-a959-52d9c97f2d09"
     },
     {
       "text": "Suma primilor n termeni este Sₙ=n²+2n, n≥1. Determinați aₙ pentru orice n≥1.",
@@ -844,19 +974,23 @@
       "options": [
         {
           "text": "\\(a_n=2n+2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be5616b1-3159-431e-80f5-2181dc23089b"
         },
         {
           "text": "\\(a_n=n+2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b9a3162e-c0b7-4945-8113-5688ac7eef50"
         },
         {
           "text": "\\(a_n=2n+1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "29e193e0-2d20-4b4c-8d64-df93be9d1dab"
         },
         {
           "text": "\\(a_n=2n+3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bcf0afc9-9fb9-44cd-a291-0ad37777ed90"
         }
       ],
       "catalog": {
@@ -865,7 +999,8 @@
         "type_name": "Recuperarea termenului din suma parțială",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7a5b9fa2-c756-4ef6-9aa7-0fe8720b2016"
     },
     {
       "text": "Fie x₁=4, xₙ₊₁=1/xₙ, n≥1. Calculați x_7.",
@@ -876,19 +1011,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "caf1a6bb-02e9-43ba-815a-01bed00c3c7d"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1202bbcb-5884-418e-ab06-87ad63c2e14d"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a68a7186-309d-4e3a-a7e3-5afe0e6ba1b9"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ff2a0621-92cb-4497-b676-45c85273ba02"
         }
       ],
       "catalog": {
@@ -897,7 +1036,8 @@
         "type_name": "Periodicitate recurentă",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "ab2005b3-f622-4285-8596-8c61a3bf91d8"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{4} f_k\\).",
@@ -908,19 +1048,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d17fa1e3-b4cf-4e23-9997-db03d592ee5c"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7366c55d-a42f-4b41-88ed-6c25cf2f5c4d"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "59fe5e5f-9f96-40be-bda4-abae136e95b2"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8428505f-f30b-461f-8aef-a1092063b92a"
         }
       ],
       "catalog": {
@@ -929,7 +1073,8 @@
         "type_name": "Sume ale numerelor Fibonacci",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "75871b35-786e-4f39-98d1-c2360baa1a97"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{4} f_k^2\\).",
@@ -940,19 +1085,23 @@
       "options": [
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c22d8a45-e8a3-4636-b402-8467b58e2ca2"
         },
         {
           "text": "15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f939c959-2a0c-4eb6-8f4f-7d31995dc83e"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "357dc82d-4dfd-4a42-85e4-632e070e53ef"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8eb7af9b-d47b-4386-a9cb-d4934183491c"
         }
       ],
       "catalog": {
@@ -961,7 +1110,8 @@
         "type_name": "Pătrate și produse Fibonacci",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "31461f13-9b3b-481e-89bd-4dc2155701ab"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{4}f_{2k-1}\\).",
@@ -972,19 +1122,23 @@
       "options": [
         {
           "text": "20",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0e5baf40-bfae-4a19-9254-cc6597cea5e2"
         },
         {
           "text": "22",
-          "is_correct": false
+          "is_correct": false,
+          "id": "96ba78f7-4bbe-4a43-a7b7-88e3a92bb24f"
         },
         {
           "text": "21",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e08a00ce-4c18-43a0-8e24-0728b52f3c82"
         },
         {
           "text": "23",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f592f1e-7055-45d9-a444-68653395173b"
         }
       ],
       "catalog": {
@@ -993,7 +1147,8 @@
         "type_name": "Subșiruri și identități Fibonacci",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7c2db3a3-1814-440e-a3df-0b97081b1eaa"
     },
     {
       "text": "Un șir pozitiv satisface \\(\\prod_{k=1}^n x_k=(n+2)/2\\) pentru orice n≥1. Determinați xₙ pentru n≥2.",
@@ -1004,19 +1159,23 @@
       "options": [
         {
           "text": "\\(x_n=(n+1)/(n+2)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9c1151b8-b4f3-4dc4-aaac-3d8ad70f7844"
         },
         {
           "text": "\\(x_n=1/2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d5379588-9167-477e-a7a5-1bde1671d78c"
         },
         {
           "text": "\\(x_n=(n+2)/2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "11741945-1542-4e92-80f2-147030322f1c"
         },
         {
           "text": "\\(x_n=(n+2)/(n+1)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6fa6a9a3-29bf-40e5-9c93-a6b0f315caf3"
         }
       ],
       "catalog": {
@@ -1025,7 +1184,8 @@
         "type_name": "Șir determinat de identități de produse",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f6d28d2d-c90f-47e2-9351-30966080d612"
     },
     {
       "text": "Fie aₙ=n(n+3), n≥1. Calculați a_5.",
@@ -1036,19 +1196,23 @@
       "options": [
         {
           "text": "40",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f2eb59b2-4caa-4397-9ea8-de729aaf9c61"
         },
         {
           "text": "39",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9fc1ebdb-6fd2-4eec-b13e-14b02ded80ac"
         },
         {
           "text": "41",
-          "is_correct": false
+          "is_correct": false,
+          "id": "41990451-0762-4b90-bc96-7758d5f82d6f"
         },
         {
           "text": "42",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d1a678c4-7a7d-4784-96cb-8cb0451d8e71"
         }
       ],
       "catalog": {
@@ -1057,7 +1221,8 @@
         "type_name": "Termeni din formulă explicită",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "9c81cc2f-807c-48f0-9498-be2719b15690"
     },
     {
       "text": "Dacă xₙ₊₁=4xₙ+3, n≥1, și x₁=1, calculați x₄.",
@@ -1068,19 +1233,23 @@
       "options": [
         {
           "text": "126",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ecb2e926-bb6b-48f2-976b-ca616b9eeb19"
         },
         {
           "text": "127",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f5b1a238-88ea-4140-a239-7b4a0db044a1"
         },
         {
           "text": "128",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9833e799-6a8c-4373-addd-1fd15bcd59e7"
         },
         {
           "text": "129",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b120dc5-c960-4caf-980f-1a9cb81ccee8"
         }
       ],
       "catalog": {
@@ -1089,7 +1258,8 @@
         "type_name": "Termeni din recurență",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b70ff68d-04fa-4f4c-b6e5-7f722913ea5e"
     },
     {
       "text": "Al n-lea termen este numărul cu exact n cifre, toate egale cu 3, n≥1. Care este formula lui aₙ?",
@@ -1100,19 +1270,23 @@
       "options": [
         {
           "text": "\\(310^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "26026c2d-bace-4e6d-87ac-b3e28d51c89e"
         },
         {
           "text": "\\(3(10^n+1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3e6d814c-563a-4377-b85e-e391c14ec958"
         },
         {
           "text": "\\(3(10^n-1)/9\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d57d1bb0-58e2-4d5e-b730-8b68deaf9998"
         },
         {
           "text": "\\(3(10^{n-1}-1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d605d20a-7549-47ec-87e5-3e64c64cbf77"
         }
       ],
       "catalog": {
@@ -1121,7 +1295,8 @@
         "type_name": "Formula unui șir descris prin termeni",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5c15999d-d80f-4d97-8223-c453f289f978"
     },
     {
       "text": "Pentru aₙ=n(n+3), n≥1, determinați rangul termenului egal cu 40.",
@@ -1132,19 +1307,23 @@
       "options": [
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fdc469a7-cd59-48fa-9646-7efb4c9be759"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1752b076-e554-403b-9113-d230a23408e8"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "acdde73a-f977-4f33-a0c2-007c8e0b4660"
         },
         {
           "text": "5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7c3e6c69-36fa-4b31-9bfa-48e67e16bc7b"
         }
       ],
       "catalog": {
@@ -1153,7 +1332,8 @@
         "type_name": "Apartenența la un șir",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "13e1abb1-922f-4065-ba59-4782b9cd3e71"
     },
     {
       "text": "Fie aₖ=(k+3)/(k+4), k≥1. Determinați \\(b_n=\\prod_{k=1}^n a_k\\).",
@@ -1164,19 +1344,23 @@
       "options": [
         {
           "text": "\\(4/(n+4)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "99f1cd42-725d-462a-8628-8537c43332cc"
         },
         {
           "text": "\\(1/(n+4)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c67fa7aa-fa2e-40ff-a26c-854a58c7f26f"
         },
         {
           "text": "\\((n+4)/4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5db72b68-5520-407b-b953-d35b242ad078"
         },
         {
           "text": "\\(4/(n+3)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "69d3f9b5-7a84-49fd-971c-ae1b5800fd54"
         }
       ],
       "catalog": {
@@ -1185,7 +1369,8 @@
         "type_name": "Șir produs cumulativ",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f2b6244f-92df-4ce4-94be-daf059a28f4a"
     },
     {
       "text": "Fie aₖ=k²+3, k≥1. Calculați \\(\\sum_{k=1}^{5}(a_{k+1}-a_k)\\).",
@@ -1196,19 +1381,23 @@
       "options": [
         {
           "text": "34",
-          "is_correct": false
+          "is_correct": false,
+          "id": "475187d8-091d-42ba-8e0f-62b0dbd8890a"
         },
         {
           "text": "35",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ca150208-aff1-4bbb-9f22-f494a4170a7c"
         },
         {
           "text": "36",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ba6a576b-f67a-48d3-ade7-f9ac501c6c6e"
         },
         {
           "text": "37",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cfbd2aa9-8214-4bec-9bde-097300c7e99a"
         }
       ],
       "catalog": {
@@ -1217,7 +1406,8 @@
         "type_name": "Șirul diferențelor consecutive",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "63614ad0-fd7e-4bf2-a98f-cd0ebbad1abc"
     },
     {
       "text": "Fie a₁=3, aₙ₊₁=aₙ+2n, n≥1. Care este termenul general?",
@@ -1228,19 +1418,23 @@
       "options": [
         {
           "text": "\\(a_n=3+n(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "56c4d4c3-ef93-4006-aaa1-7d470ccb5805"
         },
         {
           "text": "\\(a_n=3+2n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cdb590ec-e3fb-407b-85f7-66cf84b95c11"
         },
         {
           "text": "\\(a_n=3+n(n-1)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "095927bc-381f-4e1f-b73f-6d0fc75766e6"
         },
         {
           "text": "\\(a_n=3+n^2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d546bc0f-61ed-45d3-bd05-d0b432e6afb6"
         }
       ],
       "catalog": {
@@ -1249,7 +1443,8 @@
         "type_name": "Recurență aditivă cu indice",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e1bc070a-6135-4416-8eed-6ded07a8f15e"
     },
     {
       "text": "Fie a₀=2, a₁=5, aₙ₊₂=5aₙ₊₁−4aₙ, n≥0. Care formulă este corectă pentru orice n≥0?",
@@ -1260,19 +1455,23 @@
       "options": [
         {
           "text": "\\(a_n=4^n-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aaecde08-1400-4a0a-b9a5-858977f3304f"
         },
         {
           "text": "\\(a_n=4^n+n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "261bf72b-7a5a-4c3e-8700-9fdff0ea4b4a"
         },
         {
           "text": "\\(a_n=2\\cdot 4^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6aee7b19-8b64-48a5-afff-ef79c99134b1"
         },
         {
           "text": "\\(a_n=4^n+1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8794e51b-dbec-437d-a5d3-3b5862234cf7"
         }
       ],
       "catalog": {
@@ -1281,7 +1480,8 @@
         "type_name": "Recurență liniară de ordin doi",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e8b06612-a174-4877-ac14-48f3602f8169"
     },
     {
       "text": "Fie a₁=3, a₂=4, aₙ₊₂=aₙ+4, n≥1. Calculați a_11.",
@@ -1292,19 +1492,23 @@
       "options": [
         {
           "text": "23",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8e4ac8eb-826b-4d2f-a3bf-7c0b36523420"
         },
         {
           "text": "22",
-          "is_correct": false
+          "is_correct": false,
+          "id": "caf62eca-d6a7-46d4-8409-f52c35306ed3"
         },
         {
           "text": "24",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f08c8a77-2b16-4b51-a23e-d25a053b64f7"
         },
         {
           "text": "25",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d322ace-f6c2-4719-a71f-1eb856b6226e"
         }
       ],
       "catalog": {
@@ -1313,7 +1517,8 @@
         "type_name": "Recurență pe indici din două în două",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "249ddbe0-ca0a-43ca-8c84-b8d72b8a69c6"
     },
     {
       "text": "Fie a₁=3, (n+1)aₙ₊₁=naₙ pentru n≥1. Determinați aₙ.",
@@ -1324,19 +1529,23 @@
       "options": [
         {
           "text": "\\(a_n=3n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "38322289-0473-4224-b7aa-0bfd9e052189"
         },
         {
           "text": "\\(a_n=3/n\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d4f53580-efaf-4fee-b77f-10e4dcbd78b8"
         },
         {
           "text": "\\(a_n=3/(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5e173ea8-43cc-43a9-93bc-d261381314dd"
         },
         {
           "text": "\\(a_n=3(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "05a4f730-6dda-4856-94f0-a2a7d234a290"
         }
       ],
       "catalog": {
@@ -1345,7 +1554,8 @@
         "type_name": "Recurență multiplicativă cu coeficient de rang",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6b74bdf4-f694-4a75-a161-9f4d494a8bb2"
     },
     {
       "text": "Suma primilor n termeni este Sₙ=n²+3n, n≥1. Determinați aₙ pentru orice n≥1.",
@@ -1356,19 +1566,23 @@
       "options": [
         {
           "text": "\\(a_n=2n+3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7cc37bf8-73b5-45c7-b5d4-707e91759c8d"
         },
         {
           "text": "\\(a_n=n+3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b56e2740-4d4a-47c9-b687-b97c93ab02ae"
         },
         {
           "text": "\\(a_n=2n+2\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0f457061-f564-4fb1-9c9c-d61ef8688e49"
         },
         {
           "text": "\\(a_n=2n+4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "83716681-fb1b-42de-9014-3eebaa6a8cee"
         }
       ],
       "catalog": {
@@ -1377,7 +1591,8 @@
         "type_name": "Recuperarea termenului din suma parțială",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "47ff7b1d-bd64-4484-9c62-620324672eb1"
     },
     {
       "text": "Fie x₁=5, xₙ₊₁=1/xₙ, n≥1. Calculați x_9.",
@@ -1388,19 +1603,23 @@
       "options": [
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "57265b1c-151d-4ad9-8747-74437526ab04"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9e5b3e70-3865-4fed-bc76-0a326c2e6e8c"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3ad52fc6-7f94-4fb5-8993-059f980ccae9"
         },
         {
           "text": "5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b719879c-488c-4b13-9f37-d9ef9318cc5d"
         }
       ],
       "catalog": {
@@ -1409,7 +1628,8 @@
         "type_name": "Periodicitate recurentă",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "36de4452-cf08-48fb-bbbd-2bfce6c125e5"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{5} f_k\\).",
@@ -1420,19 +1640,23 @@
       "options": [
         {
           "text": "12",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c5011722-9488-436b-9a17-aa1affaf0dc1"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fde1e42c-6639-4c3c-9796-c74e99bec447"
         },
         {
           "text": "13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "76fb88c1-af8a-4492-87d3-b6887cdd2649"
         },
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6468fe4e-88b6-4730-be75-cc3f40407f2b"
         }
       ],
       "catalog": {
@@ -1441,7 +1665,8 @@
         "type_name": "Sume ale numerelor Fibonacci",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c388e3b1-d27c-4a0c-8db9-3add2803a3af"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{5} f_k^2\\).",
@@ -1452,19 +1677,23 @@
       "options": [
         {
           "text": "39",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6087ff6c-63f7-41f6-b3c0-363993434bd8"
         },
         {
           "text": "40",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a740d2a4-5ee3-41f8-8a58-ac040ae7212a"
         },
         {
           "text": "41",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6643c00a-72c3-40db-863b-f5bda1c759de"
         },
         {
           "text": "42",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2abf410c-f50a-4209-8fe8-2a90e2b8bee7"
         }
       ],
       "catalog": {
@@ -1473,7 +1702,8 @@
         "type_name": "Pătrate și produse Fibonacci",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d8d9e3f2-ec98-41fa-9ac5-7a6798802366"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{5}f_{2k-1}\\).",
@@ -1484,19 +1714,23 @@
       "options": [
         {
           "text": "54",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07d7463e-0913-445b-9bac-43f029615b26"
         },
         {
           "text": "56",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3776cc67-51a5-49c2-9bf5-668cf08ce24a"
         },
         {
           "text": "55",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3e06303e-1189-4a65-b7f3-ff07b73e01df"
         },
         {
           "text": "57",
-          "is_correct": false
+          "is_correct": false,
+          "id": "29767948-6f31-46d2-9a55-07d51dad5a03"
         }
       ],
       "catalog": {
@@ -1505,7 +1739,8 @@
         "type_name": "Subșiruri și identități Fibonacci",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5e6e826f-99cc-4631-9fe6-e6c3f1b3dc12"
     },
     {
       "text": "Un șir pozitiv satisface \\(\\prod_{k=1}^n x_k=(n+3)/3\\) pentru orice n≥1. Determinați xₙ pentru n≥2.",
@@ -1516,19 +1751,23 @@
       "options": [
         {
           "text": "\\(x_n=(n+2)/(n+3)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cd435a8e-1de7-463b-92c2-f11a77b79965"
         },
         {
           "text": "\\(x_n=1/3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c8419034-7ae4-49bb-86c5-df076212a062"
         },
         {
           "text": "\\(x_n=(n+3)/3\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5a26ef17-f4d5-4c91-b4a1-832cc409fdcb"
         },
         {
           "text": "\\(x_n=(n+3)/(n+2)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "854866c4-1c82-42ef-a637-8f0e508703c8"
         }
       ],
       "catalog": {
@@ -1537,7 +1776,8 @@
         "type_name": "Șir determinat de identități de produse",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3856e002-2717-442b-a1bb-b2e7c411549e"
     },
     {
       "text": "Fie aₙ=n(n+4), n≥1. Calculați a_6.",
@@ -1548,19 +1788,23 @@
       "options": [
         {
           "text": "60",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5fb72b8a-82f9-46e0-aabf-8a99fbeb9631"
         },
         {
           "text": "59",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9587f6d7-ea9a-4ee4-bac8-01a49a186203"
         },
         {
           "text": "61",
-          "is_correct": false
+          "is_correct": false,
+          "id": "059c93a7-bda8-4130-877a-7236637d071a"
         },
         {
           "text": "62",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2fd1ab20-d7ac-4571-8203-9fe59c52156f"
         }
       ],
       "catalog": {
@@ -1569,7 +1813,8 @@
         "type_name": "Termeni din formulă explicită",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "08e9fe3c-cfbc-4ab7-a57d-11b9633eb0ba"
     },
     {
       "text": "Dacă xₙ₊₁=5xₙ+4, n≥1, și x₁=1, calculați x₄.",
@@ -1580,19 +1825,23 @@
       "options": [
         {
           "text": "248",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0eb66464-3a31-49ae-bb09-30f22c4a4678"
         },
         {
           "text": "249",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7dda07e1-2028-4a83-ac79-47546aab3b51"
         },
         {
           "text": "250",
-          "is_correct": false
+          "is_correct": false,
+          "id": "342bb0e4-a498-4ca8-b089-dd47eabf0f2b"
         },
         {
           "text": "251",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c37e7f7f-b411-47a0-8039-289393b3f55e"
         }
       ],
       "catalog": {
@@ -1601,7 +1850,8 @@
         "type_name": "Termeni din recurență",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "56b6e4b6-bb22-4371-ac87-e04c540be302"
     },
     {
       "text": "Al n-lea termen este numărul cu exact n cifre, toate egale cu 4, n≥1. Care este formula lui aₙ?",
@@ -1612,19 +1862,23 @@
       "options": [
         {
           "text": "\\(410^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a8226c03-a35a-4948-83dd-d37a51d196e2"
         },
         {
           "text": "\\(4(10^n+1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2905cd07-ba18-47c8-b618-6b2efa099a5d"
         },
         {
           "text": "\\(4(10^n-1)/9\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6ae45cf9-5e7f-4bd8-ade8-37e4953a8321"
         },
         {
           "text": "\\(4(10^{n-1}-1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f1506672-67fc-4675-a07a-64491d99171b"
         }
       ],
       "catalog": {
@@ -1633,7 +1887,8 @@
         "type_name": "Formula unui șir descris prin termeni",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0689b19b-2a45-401e-b636-b274d49e530e"
     },
     {
       "text": "Pentru aₙ=n(n+4), n≥1, determinați rangul termenului egal cu 60.",
@@ -1644,19 +1899,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "560b7503-c080-4674-8906-2fcccaf87cd1"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dc6ea44a-0828-4f54-8657-a90755b2738b"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "35524cdd-7541-4518-9af7-3f41610904ff"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6d61d3fc-fe7d-4480-937d-fe28a4fd3adc"
         }
       ],
       "catalog": {
@@ -1665,7 +1924,8 @@
         "type_name": "Apartenența la un șir",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e89d06b0-e300-4619-8dc8-ec89f263c9c3"
     },
     {
       "text": "Fie aₖ=(k+4)/(k+5), k≥1. Determinați \\(b_n=\\prod_{k=1}^n a_k\\).",
@@ -1676,19 +1936,23 @@
       "options": [
         {
           "text": "\\(5/(n+5)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8b1fdc1a-0f54-475e-aa83-456a401164ce"
         },
         {
           "text": "\\(1/(n+5)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4a103f5e-f0db-4170-9c7b-d947f14ce4d7"
         },
         {
           "text": "\\((n+5)/5\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5eb3552-9bcb-4710-84b8-8a91e4dcc352"
         },
         {
           "text": "\\(5/(n+4)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "84ad2a58-aece-412f-905e-45d990cb9fb9"
         }
       ],
       "catalog": {
@@ -1697,7 +1961,8 @@
         "type_name": "Șir produs cumulativ",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "1274d5a4-4f5a-4aa7-8120-e39333f419e3"
     },
     {
       "text": "Fie aₖ=k²+4, k≥1. Calculați \\(\\sum_{k=1}^{6}(a_{k+1}-a_k)\\).",
@@ -1708,19 +1973,23 @@
       "options": [
         {
           "text": "47",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7f5738af-4bcd-4d83-8c58-696667c22715"
         },
         {
           "text": "48",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8af92d07-8db1-4d53-9bf9-697a831c081f"
         },
         {
           "text": "49",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b31a9821-384a-4369-ad9b-32accadd8a86"
         },
         {
           "text": "50",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eaed6a9e-4546-4ff2-a4c8-57d8a2dcad79"
         }
       ],
       "catalog": {
@@ -1729,7 +1998,8 @@
         "type_name": "Șirul diferențelor consecutive",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f6d75aaa-5bae-4722-ad6e-f845af55cca5"
     },
     {
       "text": "Fie a₁=4, aₙ₊₁=aₙ+2n, n≥1. Care este termenul general?",
@@ -1740,19 +2010,23 @@
       "options": [
         {
           "text": "\\(a_n=4+n(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a79ef844-29fa-46e0-b326-0c978d0f3eec"
         },
         {
           "text": "\\(a_n=4+2n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "342de87e-fb8b-4efd-9410-9ca07a6bd930"
         },
         {
           "text": "\\(a_n=4+n(n-1)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7c7b5c79-222a-4f36-ba85-2de3cef656bc"
         },
         {
           "text": "\\(a_n=4+n^2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7309dae2-b5cb-4181-9bef-328868d416bf"
         }
       ],
       "catalog": {
@@ -1761,7 +2035,8 @@
         "type_name": "Recurență aditivă cu indice",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e4cbce54-aa0b-4579-9b14-e6030646fec5"
     },
     {
       "text": "Fie a₀=2, a₁=6, aₙ₊₂=6aₙ₊₁−5aₙ, n≥0. Care formulă este corectă pentru orice n≥0?",
@@ -1772,19 +2047,23 @@
       "options": [
         {
           "text": "\\(a_n=5^n-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c602c6c2-274f-48d0-b37f-6a65e5dcc234"
         },
         {
           "text": "\\(a_n=5^n+n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "74d704cf-e6c7-4758-939d-f4ab3604e5d4"
         },
         {
           "text": "\\(a_n=2\\cdot 5^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "115e2c0e-7de6-4c8c-9567-092a3c0548e3"
         },
         {
           "text": "\\(a_n=5^n+1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7bc5b937-cc7b-4d38-94b2-6b754b1d9fd5"
         }
       ],
       "catalog": {
@@ -1793,7 +2072,8 @@
         "type_name": "Recurență liniară de ordin doi",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "1bc629c2-90ee-4d4e-a129-0dbfef7ab1fd"
     },
     {
       "text": "Fie a₁=4, a₂=5, aₙ₊₂=aₙ+5, n≥1. Calculați a_13.",
@@ -1804,19 +2084,23 @@
       "options": [
         {
           "text": "34",
-          "is_correct": true
+          "is_correct": true,
+          "id": "277a677e-a0a4-4818-94ce-c25b20a25a99"
         },
         {
           "text": "33",
-          "is_correct": false
+          "is_correct": false,
+          "id": "22abac7c-6adc-40ff-987e-71123d06c79b"
         },
         {
           "text": "35",
-          "is_correct": false
+          "is_correct": false,
+          "id": "354d4aca-cf9a-413f-acb0-e230083b5f06"
         },
         {
           "text": "36",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf016ad3-a5d5-43f1-bc86-2a7538102ded"
         }
       ],
       "catalog": {
@@ -1825,7 +2109,8 @@
         "type_name": "Recurență pe indici din două în două",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "446a937c-7a38-4dde-9362-7826835f0197"
     },
     {
       "text": "Fie a₁=4, (n+1)aₙ₊₁=naₙ pentru n≥1. Determinați aₙ.",
@@ -1836,19 +2121,23 @@
       "options": [
         {
           "text": "\\(a_n=4n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "32c8b1df-35f0-44e4-b9d4-00db27fc5853"
         },
         {
           "text": "\\(a_n=4/n\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "aa51bdd8-49dd-4189-bd5f-3505cdbe7ccb"
         },
         {
           "text": "\\(a_n=4/(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d3a499b5-ac38-41e3-bf6c-6882774630bd"
         },
         {
           "text": "\\(a_n=4(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "993a2f79-e3d4-4631-a4d0-d29af4901bfe"
         }
       ],
       "catalog": {
@@ -1857,7 +2146,8 @@
         "type_name": "Recurență multiplicativă cu coeficient de rang",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4be66b46-e489-470f-b952-6394161f7745"
     },
     {
       "text": "Suma primilor n termeni este Sₙ=n²+4n, n≥1. Determinați aₙ pentru orice n≥1.",
@@ -1868,19 +2158,23 @@
       "options": [
         {
           "text": "\\(a_n=2n+4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "39b2a3f5-b2b8-4491-8e5e-39584e05121c"
         },
         {
           "text": "\\(a_n=n+4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "69e8364e-e5d3-4d7f-ac47-2ccaaf6f74bd"
         },
         {
           "text": "\\(a_n=2n+3\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a1b22ed0-a4c8-40d4-a459-3a81bcd407a3"
         },
         {
           "text": "\\(a_n=2n+5\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5946b2ce-51bc-4009-a255-bf74163a55fd"
         }
       ],
       "catalog": {
@@ -1889,7 +2183,8 @@
         "type_name": "Recuperarea termenului din suma parțială",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "ead5cf27-70c0-490b-a846-240da590da0a"
     },
     {
       "text": "Fie x₁=6, xₙ₊₁=1/xₙ, n≥1. Calculați x_11.",
@@ -1900,19 +2195,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "205e3e84-39bf-454b-b889-d30b3eef124f"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "511575bf-b604-455f-824e-232184bc6cb3"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2aa83fe5-2097-40d0-8a5a-93a0f80ba24a"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "adaeca58-5c1a-4d94-898d-84bf5c52fc2c"
         }
       ],
       "catalog": {
@@ -1921,7 +2220,8 @@
         "type_name": "Periodicitate recurentă",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f5e6c24f-86c5-4646-9b6e-8d79c636d0ee"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{6} f_k\\).",
@@ -1932,19 +2232,23 @@
       "options": [
         {
           "text": "20",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fe94f05d-212b-40d8-8850-ddc8ea8ac301"
         },
         {
           "text": "19",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e2dcb6a5-5532-42eb-92f3-5829ff7f114d"
         },
         {
           "text": "21",
-          "is_correct": false
+          "is_correct": false,
+          "id": "72d4bd26-7247-4fa5-b010-47f5a907cd76"
         },
         {
           "text": "22",
-          "is_correct": false
+          "is_correct": false,
+          "id": "85a0eece-b77b-45aa-ad5c-5db18394ea4b"
         }
       ],
       "catalog": {
@@ -1953,7 +2257,8 @@
         "type_name": "Sume ale numerelor Fibonacci",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "77c7b495-9c76-41c0-a3b2-f94d1762adbc"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{6} f_k^2\\).",
@@ -1964,19 +2269,23 @@
       "options": [
         {
           "text": "103",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b88456f8-e3e2-45c7-8540-7c913aa5fb34"
         },
         {
           "text": "104",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1e4caf15-baa9-4e91-aa33-ab3e79b7c805"
         },
         {
           "text": "105",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e77ab838-298c-469a-a6db-2760deffea7e"
         },
         {
           "text": "106",
-          "is_correct": false
+          "is_correct": false,
+          "id": "336ab199-468a-4743-b4b5-005396be10e5"
         }
       ],
       "catalog": {
@@ -1985,7 +2294,8 @@
         "type_name": "Pătrate și produse Fibonacci",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "be979fb2-d8e3-4878-8fd8-36b221c1b7e9"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{6}f_{2k-1}\\).",
@@ -1996,19 +2306,23 @@
       "options": [
         {
           "text": "143",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a36092d4-bec7-479d-9ebc-8fbc99dfaa0a"
         },
         {
           "text": "145",
-          "is_correct": false
+          "is_correct": false,
+          "id": "048c8313-46f7-40d5-8b4f-ee34fc285fcc"
         },
         {
           "text": "144",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4f0463df-c8ab-4123-b837-92da023928cb"
         },
         {
           "text": "146",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bbf0f606-4261-4dec-b227-dd4a7bfa387c"
         }
       ],
       "catalog": {
@@ -2017,7 +2331,8 @@
         "type_name": "Subșiruri și identități Fibonacci",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c0e0102f-deb6-4ce5-a4f7-93dd7382affb"
     },
     {
       "text": "Un șir pozitiv satisface \\(\\prod_{k=1}^n x_k=(n+4)/4\\) pentru orice n≥1. Determinați xₙ pentru n≥2.",
@@ -2028,19 +2343,23 @@
       "options": [
         {
           "text": "\\(x_n=(n+3)/(n+4)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ffffa53b-5c4a-4303-b449-4786ed2255c2"
         },
         {
           "text": "\\(x_n=1/4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "57327c83-49be-4c69-8c6b-ed2a9c045616"
         },
         {
           "text": "\\(x_n=(n+4)/4\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fa636344-eab7-46a8-a323-d0671878eda9"
         },
         {
           "text": "\\(x_n=(n+4)/(n+3)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "87f79bb0-c20a-4b80-8f7f-cafff2f4a65f"
         }
       ],
       "catalog": {
@@ -2049,7 +2368,8 @@
         "type_name": "Șir determinat de identități de produse",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "9547cbd6-0548-4b1e-a77d-a5963bff5e3f"
     },
     {
       "text": "Fie aₙ=n(n+5), n≥1. Calculați a_7.",
@@ -2060,19 +2380,23 @@
       "options": [
         {
           "text": "84",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f10ae854-0b0f-4c94-a6cd-6834fbd221fe"
         },
         {
           "text": "83",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7a0c759a-6e5c-492d-96c8-a14e0ae8ebe4"
         },
         {
           "text": "85",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ee053e4f-c5cb-488c-bf3e-fee7032a6597"
         },
         {
           "text": "86",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0b48d542-4a10-46c3-902b-3cfd971bcc71"
         }
       ],
       "catalog": {
@@ -2081,7 +2405,8 @@
         "type_name": "Termeni din formulă explicită",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "13d5a319-6548-43c8-ae77-045052ffeaff"
     },
     {
       "text": "Dacă xₙ₊₁=6xₙ+5, n≥1, și x₁=1, calculați x₄.",
@@ -2092,19 +2417,23 @@
       "options": [
         {
           "text": "430",
-          "is_correct": false
+          "is_correct": false,
+          "id": "929472ef-edc3-4ffe-8f8a-0aea69bf1d2d"
         },
         {
           "text": "431",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e12c867d-0dc0-437d-b8c3-8e991c169eee"
         },
         {
           "text": "432",
-          "is_correct": false
+          "is_correct": false,
+          "id": "575a56a3-3e04-462a-8409-7d970151d9a4"
         },
         {
           "text": "433",
-          "is_correct": false
+          "is_correct": false,
+          "id": "14577eb8-55b0-4ed7-adff-30b4ae81caf8"
         }
       ],
       "catalog": {
@@ -2113,7 +2442,8 @@
         "type_name": "Termeni din recurență",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6169cc46-df9f-47d5-977d-56d148f16af1"
     },
     {
       "text": "Al n-lea termen este numărul cu exact n cifre, toate egale cu 5, n≥1. Care este formula lui aₙ?",
@@ -2124,19 +2454,23 @@
       "options": [
         {
           "text": "\\(510^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "435e4f2f-4bdf-4183-bf41-7b3e2683a8b7"
         },
         {
           "text": "\\(5(10^n+1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f63a0f61-0fd3-4192-955e-210bd86f4875"
         },
         {
           "text": "\\(5(10^n-1)/9\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "39873dbf-31a5-4896-8f1d-a67212acf2c1"
         },
         {
           "text": "\\(5(10^{n-1}-1)/9\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9ea132ff-6064-451a-a373-56a6ef75021e"
         }
       ],
       "catalog": {
@@ -2145,7 +2479,8 @@
         "type_name": "Formula unui șir descris prin termeni",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "de2efc36-e56c-4f9c-a6ed-ea9dcd558653"
     },
     {
       "text": "Pentru aₙ=n(n+5), n≥1, determinați rangul termenului egal cu 84.",
@@ -2156,19 +2491,23 @@
       "options": [
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1b7a8963-b17f-4afd-8f9e-c0d2f402363c"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a936adf3-7d17-40df-8c1c-74ba3b537597"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8244aeb7-9832-41f7-b246-5885157db584"
         },
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4437d71d-2462-4a40-b481-89c601b0cb22"
         }
       ],
       "catalog": {
@@ -2177,7 +2516,8 @@
         "type_name": "Apartenența la un șir",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "96931e49-a2bb-4a5e-8d88-194461fe3fac"
     },
     {
       "text": "Fie aₖ=(k+5)/(k+6), k≥1. Determinați \\(b_n=\\prod_{k=1}^n a_k\\).",
@@ -2188,19 +2528,23 @@
       "options": [
         {
           "text": "\\(6/(n+6)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2f30822a-5ec6-44c4-bbfb-1dfd69f9c252"
         },
         {
           "text": "\\(1/(n+6)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "237a291a-26da-4990-aefb-b1a3a0f848b7"
         },
         {
           "text": "\\((n+6)/6\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a3b0ee31-59bb-463e-8763-2d204da72c80"
         },
         {
           "text": "\\(6/(n+5)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "31891e11-13c4-472e-b99c-c78da811e2b1"
         }
       ],
       "catalog": {
@@ -2209,7 +2553,8 @@
         "type_name": "Șir produs cumulativ",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f10f2e53-8e28-4158-913c-2bc6a9b83470"
     },
     {
       "text": "Fie aₖ=k²+5, k≥1. Calculați \\(\\sum_{k=1}^{7}(a_{k+1}-a_k)\\).",
@@ -2220,19 +2565,23 @@
       "options": [
         {
           "text": "62",
-          "is_correct": false
+          "is_correct": false,
+          "id": "413c1bf1-56ed-4cad-9ee5-8c33f743f5f3"
         },
         {
           "text": "63",
-          "is_correct": true
+          "is_correct": true,
+          "id": "641fa8f0-7096-410c-8b47-277e8c1f3a66"
         },
         {
           "text": "64",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a227199-001e-4b58-84dc-b233bacb4852"
         },
         {
           "text": "65",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3f75f9f4-d03b-4ee7-8c87-0f7e336e6457"
         }
       ],
       "catalog": {
@@ -2241,7 +2590,8 @@
         "type_name": "Șirul diferențelor consecutive",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "cd470be5-f047-4b57-9fb5-996597cc0174"
     },
     {
       "text": "Fie a₁=5, aₙ₊₁=aₙ+2n, n≥1. Care este termenul general?",
@@ -2252,19 +2602,23 @@
       "options": [
         {
           "text": "\\(a_n=5+n(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c3880496-1e2e-4359-a8d0-8d6dfdbee7a8"
         },
         {
           "text": "\\(a_n=5+2n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "12f7a6a2-cc88-4b1e-b476-9090a412f758"
         },
         {
           "text": "\\(a_n=5+n(n-1)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "44c27c26-056c-48c6-b0a4-197b7884e2f1"
         },
         {
           "text": "\\(a_n=5+n^2\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5c1fb3cd-7f4f-4151-b4ba-e7f70f98bbc9"
         }
       ],
       "catalog": {
@@ -2273,7 +2627,8 @@
         "type_name": "Recurență aditivă cu indice",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0844d254-e82f-492c-a8d7-322d4319bba6"
     },
     {
       "text": "Fie a₀=2, a₁=7, aₙ₊₂=7aₙ₊₁−6aₙ, n≥0. Care formulă este corectă pentru orice n≥0?",
@@ -2284,19 +2639,23 @@
       "options": [
         {
           "text": "\\(a_n=6^n-1\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6b7cd8f5-3a5a-4f65-af97-7cb260607f3a"
         },
         {
           "text": "\\(a_n=6^n+n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "54ee2b2a-612d-445e-a1fe-623eb09ef7a1"
         },
         {
           "text": "\\(a_n=2\\cdot 6^n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "21b33388-8522-4e6d-923b-46170f8f0013"
         },
         {
           "text": "\\(a_n=6^n+1\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c666dbb9-b218-4501-a6ba-d2c5edd44c42"
         }
       ],
       "catalog": {
@@ -2305,7 +2664,8 @@
         "type_name": "Recurență liniară de ordin doi",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "15c0a8af-9a4b-470d-8f20-d12f98b0e730"
     },
     {
       "text": "Fie a₁=5, a₂=6, aₙ₊₂=aₙ+6, n≥1. Calculați a_15.",
@@ -2316,19 +2676,23 @@
       "options": [
         {
           "text": "47",
-          "is_correct": true
+          "is_correct": true,
+          "id": "54f182be-9960-47d9-8ce9-05554009eda7"
         },
         {
           "text": "46",
-          "is_correct": false
+          "is_correct": false,
+          "id": "194c6c44-5355-4f94-a8ba-89d784a169a8"
         },
         {
           "text": "48",
-          "is_correct": false
+          "is_correct": false,
+          "id": "708ad57b-e779-446b-8f64-f52218335e20"
         },
         {
           "text": "49",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ff0245e0-7210-4b1a-b53e-342c2c69712f"
         }
       ],
       "catalog": {
@@ -2337,7 +2701,8 @@
         "type_name": "Recurență pe indici din două în două",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "452ff2de-8e99-47e6-b293-a62e413328f9"
     },
     {
       "text": "Fie a₁=5, (n+1)aₙ₊₁=naₙ pentru n≥1. Determinați aₙ.",
@@ -2348,19 +2713,23 @@
       "options": [
         {
           "text": "\\(a_n=5n\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dba1b1f8-2855-475a-b11e-b7b5a981f17c"
         },
         {
           "text": "\\(a_n=5/n\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4a4493b2-fb8d-4e83-a8c4-d08ccb2bb8d3"
         },
         {
           "text": "\\(a_n=5/(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "624b56b0-1e52-470c-b603-f719bc1db496"
         },
         {
           "text": "\\(a_n=5(n+1)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fe4011b2-441f-41a2-899d-bd24539af03d"
         }
       ],
       "catalog": {
@@ -2369,7 +2738,8 @@
         "type_name": "Recurență multiplicativă cu coeficient de rang",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fbfbb212-6396-4418-96ba-d7cd6e2cb4f6"
     },
     {
       "text": "Suma primilor n termeni este Sₙ=n²+5n, n≥1. Determinați aₙ pentru orice n≥1.",
@@ -2380,19 +2750,23 @@
       "options": [
         {
           "text": "\\(a_n=2n+5\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2606895c-22c0-4101-9512-af219e7c06f7"
         },
         {
           "text": "\\(a_n=n+5\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "43a41ebb-d791-4586-8537-dc62ea43bfd8"
         },
         {
           "text": "\\(a_n=2n+4\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "72733f80-f8a0-4324-82dc-b2722e1c7cf5"
         },
         {
           "text": "\\(a_n=2n+6\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "398fafc2-2ba4-4126-ac18-d35cd898a900"
         }
       ],
       "catalog": {
@@ -2401,7 +2775,8 @@
         "type_name": "Recuperarea termenului din suma parțială",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8cb74485-8f3b-4575-a6c2-88ef0beaba05"
     },
     {
       "text": "Fie x₁=7, xₙ₊₁=1/xₙ, n≥1. Calculați x_13.",
@@ -2412,19 +2787,23 @@
       "options": [
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8487c6f8-1b57-4cf9-95ba-5abb8d30a3b7"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6847d9ed-4912-49e6-aa2c-246bc02be21f"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a446d1db-ed41-45c9-ac2d-bfc2135a7449"
         },
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "49c46bb7-7d66-48ed-aeca-2f7af35d157e"
         }
       ],
       "catalog": {
@@ -2433,7 +2812,8 @@
         "type_name": "Periodicitate recurentă",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "cc012c22-0924-47b2-b632-fca49e91d064"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{7} f_k\\).",
@@ -2444,19 +2824,23 @@
       "options": [
         {
           "text": "33",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2aad5b22-b7ee-4cbc-b5b3-fc0f3870f9e9"
         },
         {
           "text": "32",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be4cdf16-ea26-42e7-9e50-28695508718d"
         },
         {
           "text": "34",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7b7b55be-76a2-4a25-a96b-719c7f2f9f97"
         },
         {
           "text": "35",
-          "is_correct": false
+          "is_correct": false,
+          "id": "45a07c75-d19f-4ac7-ab0b-4781e9f2aef1"
         }
       ],
       "catalog": {
@@ -2465,7 +2849,8 @@
         "type_name": "Sume ale numerelor Fibonacci",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8ff2a3fa-4c5d-447a-8765-244d6768d8fa"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{7} f_k^2\\).",
@@ -2476,19 +2861,23 @@
       "options": [
         {
           "text": "272",
-          "is_correct": false
+          "is_correct": false,
+          "id": "53366aab-cb78-47cf-a98a-c4da04c6f811"
         },
         {
           "text": "273",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8f32aae5-d0b6-4fb7-8033-60a6daf8baea"
         },
         {
           "text": "274",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a387178f-6351-4dd3-9dc3-2c041f26f994"
         },
         {
           "text": "275",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1cf473a9-e154-4e59-96cf-f4d08cd3c6dc"
         }
       ],
       "catalog": {
@@ -2497,7 +2886,8 @@
         "type_name": "Pătrate și produse Fibonacci",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2225b888-ef30-4a88-97d2-57f0d06a326b"
     },
     {
       "text": "Fie f₀=0, f₁=1 și fₙ₊₂=fₙ₊₁+fₙ pentru n≥0. Calculați \\(\\sum_{k=1}^{7}f_{2k-1}\\).",
@@ -2508,19 +2898,23 @@
       "options": [
         {
           "text": "376",
-          "is_correct": false
+          "is_correct": false,
+          "id": "924f7f80-698e-44ae-908f-f07331900206"
         },
         {
           "text": "378",
-          "is_correct": false
+          "is_correct": false,
+          "id": "43d00abf-e18f-4912-a40c-70c8da5161f9"
         },
         {
           "text": "377",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e9decf6a-63f0-4204-a2d6-602cefaec480"
         },
         {
           "text": "379",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7580f722-30df-4ddd-9760-7e4af102bf99"
         }
       ],
       "catalog": {
@@ -2529,7 +2923,8 @@
         "type_name": "Subșiruri și identități Fibonacci",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e3ff5beb-badc-4a40-9937-c053c3d8beeb"
     },
     {
       "text": "Un șir pozitiv satisface \\(\\prod_{k=1}^n x_k=(n+5)/5\\) pentru orice n≥1. Determinați xₙ pentru n≥2.",
@@ -2540,19 +2935,23 @@
       "options": [
         {
           "text": "\\(x_n=(n+4)/(n+5)\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7ef16ba4-88b7-49c8-966d-01db51023469"
         },
         {
           "text": "\\(x_n=1/5\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f085df42-b7ad-4419-96e6-a546bdad4fe3"
         },
         {
           "text": "\\(x_n=(n+5)/5\\)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "07500d5a-e224-4b6b-8a7f-c148baee63c2"
         },
         {
           "text": "\\(x_n=(n+5)/(n+4)\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b03ac579-560c-43b0-b380-c90c3a4354a9"
         }
       ],
       "catalog": {
@@ -2561,7 +2960,9 @@
         "type_name": "Șir determinat de identități de produse",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e1a120bc-f947-45a4-b3fc-ebcd077f939a"
     }
-  ]
+  ],
+  "id": "617e127c-080a-4b49-8c55-52eaee2cb1d7"
 }

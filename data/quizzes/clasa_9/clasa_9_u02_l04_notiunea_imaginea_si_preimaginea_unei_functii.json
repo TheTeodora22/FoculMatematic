@@ -12,19 +12,23 @@
       "options": [
         {
           "text": "{1; 2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "39150af8-0a11-4d51-bec3-e7ea42f6088f"
         },
         {
           "text": "{1; 2; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5d84a416-b983-4bb6-9bfd-66e7361338b0"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b6e8b057-c8e0-41dc-8111-a6b6ec1395c3"
         },
         {
           "text": "{2; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "51f57297-31e0-479c-8609-256b89f06cba"
         }
       ],
       "catalog": {
@@ -33,7 +37,8 @@
         "type_name": "Imagine din diagramă",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "27f9ef0d-e37c-473f-b1c7-a95a57d01db6"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{1;2;3} este dată prin 1↦1, 2↦2, 3↦1, 4↦3. Aflați preimaginea f⁻¹({1;3}).",
@@ -44,19 +49,23 @@
       "options": [
         {
           "text": "{1; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "db0b0b2f-4a21-4f5f-ad83-77abe850ba03"
         },
         {
           "text": "{1; 3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "12918c65-1001-4c62-98fc-25784727ade0"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "68d565c6-5e1d-4eb8-a116-a96912f5629a"
         },
         {
           "text": "{2; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be9214e4-8ca4-435e-85ea-61d3b5263e07"
         }
       ],
       "catalog": {
@@ -65,7 +74,8 @@
         "type_name": "Preimagine din diagramă",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b7ef4490-e8a3-4050-b310-a78452a256dc"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−2x+1. Determinați imaginea intervalului [−1, 3).",
@@ -76,19 +86,23 @@
       "options": [
         {
           "text": "[-5, 3]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0fd33740-a53d-4e81-8338-0a0b3feb83ed"
         },
         {
           "text": "[-5, 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1ee75aa7-3c0e-410d-939a-bc5c3b599710"
         },
         {
           "text": "(-5, 3]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5a243a57-156c-420a-aea5-2450dec8b5e2"
         },
         {
           "text": "(-5, 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3c4e2cc0-d307-434a-8856-47502b289b2e"
         }
       ],
       "catalog": {
@@ -97,7 +111,8 @@
         "type_name": "Imaginea intervalului prin funcție afină",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "19eca26f-5f3b-4958-a2e5-407a5638b797"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−2x+1. Aflați f⁻¹((−∞, -5]).",
@@ -108,19 +123,23 @@
       "options": [
         {
           "text": "(3, +∞)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb3448ff-1970-4514-999a-3b423aefab1b"
         },
         {
           "text": "(−∞, 3]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "17b0acef-65c7-49b9-8870-b97a2b7f72b5"
         },
         {
           "text": "(−∞, 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "598be3b9-af1b-433d-815e-31bd9c8ab4a2"
         },
         {
           "text": "[3, +∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2a4ad37d-29ed-493a-8e40-bec49accf4e8"
         }
       ],
       "catalog": {
@@ -129,7 +148,8 @@
         "type_name": "Preimaginea intervalului prin funcție afină",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "93f92c75-81cc-46d6-a2f3-9c67f128f099"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict crescătoare și f([1, 3])=[1, 5]. Determinați perechea (a; b) din f(x)=ax+b.",
@@ -140,19 +160,23 @@
       "options": [
         {
           "text": "(2; -1)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "af6e1585-532a-459a-9590-ee93bfd29381"
         },
         {
           "text": "(-2; -1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6582e9b2-4cae-4944-a733-a7aec26865ad"
         },
         {
           "text": "(2; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "527114ba-6982-4f1d-b842-6f33ccb1bef0"
         },
         {
           "text": "(3; -1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f2f624f6-cbc3-4488-bfee-3e881f93ee83"
         }
       ],
       "catalog": {
@@ -161,7 +185,8 @@
         "type_name": "Recuperarea funcției din imaginea unui interval",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "edf33f55-c4f1-4704-bf54-1a62d0c7165a"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict descrescătoare și f⁻¹([-7, -3))=(1, 3]. Determinați (a; b), unde f(x)=ax+b.",
@@ -172,19 +197,23 @@
       "options": [
         {
           "text": "(2; -1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d0bfa5bf-7f7c-4706-8075-b1d73f459667"
         },
         {
           "text": "(-2; -1)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7b0dc8da-38b6-456a-a59a-e0803ef8f8e2"
         },
         {
           "text": "(-2; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "abdeaf92-15f5-431e-b32d-892be5fb79c7"
         },
         {
           "text": "(-3; -1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f788bd3-7bcf-4104-827d-36fbea406dc3"
         }
       ],
       "catalog": {
@@ -193,7 +222,8 @@
         "type_name": "Recuperarea funcției din preimagine",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "142b2615-d91d-4dc2-9dc5-f9627038c71b"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{2;3;4} este dată prin săgețile 1↦2, 2↦3, 3↦2, 4↦4. Determinați f({1;2;3}).",
@@ -204,19 +234,23 @@
       "options": [
         {
           "text": "{2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "97e3f769-146d-4a26-8980-a4f96fc5c76f"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "706008ce-c41a-4fd3-a22e-a5be97b6f662"
         },
         {
           "text": "{2; 3}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a40f1a10-9493-4830-9f14-5e913c6d23b4"
         },
         {
           "text": "{3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fddeade0-015d-4101-9a53-15c42116afe9"
         }
       ],
       "catalog": {
@@ -225,7 +259,8 @@
         "type_name": "Imagine din diagramă",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6dd3fa76-5213-49c7-9794-697263cbb5cb"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{2;3;4} este dată prin 1↦2, 2↦3, 3↦2, 4↦4. Aflați preimaginea f⁻¹({2;4}).",
@@ -236,19 +271,23 @@
       "options": [
         {
           "text": "{1; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0b70d987-cce9-4358-86de-fd3e52a97162"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "98575cd8-657f-4c21-b678-4fce4220f28f"
         },
         {
           "text": "{2; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2fa70ee8-302c-4ded-8093-2cc9144dbb7e"
         },
         {
           "text": "{1; 3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c795343d-3a9a-4543-a729-89e5e8255273"
         }
       ],
       "catalog": {
@@ -257,7 +296,8 @@
         "type_name": "Preimagine din diagramă",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "27e76b91-c345-4c98-b54d-c382874903ed"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−3x+2. Determinați imaginea intervalului [−1, 4).",
@@ -268,19 +308,23 @@
       "options": [
         {
           "text": "(-10, 5]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bb6f2b7f-7902-4aa6-b060-8804eba8eee4"
         },
         {
           "text": "[-10, 5]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "38d98dda-c068-4153-997e-362471db82d1"
         },
         {
           "text": "[-10, 5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fdfeb2cd-da68-4d79-8b26-5e303318ba3c"
         },
         {
           "text": "(-10, 5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "358b982b-82ea-475f-b94d-bc6566d217c3"
         }
       ],
       "catalog": {
@@ -289,7 +333,8 @@
         "type_name": "Imaginea intervalului prin funcție afină",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8f1f1861-8e9e-4111-8ff2-a0468f457779"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−3x+2. Aflați f⁻¹((−∞, -13]).",
@@ -300,19 +345,23 @@
       "options": [
         {
           "text": "(5, +∞)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a9cd2a2a-b16e-4809-a4a8-0637624a4cea"
         },
         {
           "text": "[5, +∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "90af2cef-ea2a-47f4-8c90-caf8758f02ca"
         },
         {
           "text": "(−∞, 5]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d2c1c31d-7870-4f5e-838c-565a4c0a1fc7"
         },
         {
           "text": "(−∞, 5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fbe2bab5-a41f-48f8-a480-e38fd87808cd"
         }
       ],
       "catalog": {
@@ -321,7 +370,8 @@
         "type_name": "Preimaginea intervalului prin funcție afină",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "22987c57-7d16-4ac0-b05d-9e50fdea1a1c"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict crescătoare și f([2, 4])=[6, 12]. Determinați perechea (a; b) din f(x)=ax+b.",
@@ -332,19 +382,23 @@
       "options": [
         {
           "text": "(-3; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "501079ea-17f6-4f54-9743-b2d57d0906a4"
         },
         {
           "text": "(3; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "25dfa59f-41de-47bd-a8b1-265666643897"
         },
         {
           "text": "(3; 0)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "486acd82-4858-4099-bbd1-c2507a02695a"
         },
         {
           "text": "(4; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "78b02782-c4dc-443a-a7d6-b22ffa73a958"
         }
       ],
       "catalog": {
@@ -353,7 +407,8 @@
         "type_name": "Recuperarea funcției din imaginea unui interval",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8316d0b6-b345-4664-a43f-0c4e2530992f"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict descrescătoare și f⁻¹([-12, -6))=(2, 4]. Determinați (a; b), unde f(x)=ax+b.",
@@ -364,19 +419,23 @@
       "options": [
         {
           "text": "(3; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "30301096-677a-4b78-98d4-783c78ed2b83"
         },
         {
           "text": "(-3; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9fab99f-ecd9-499b-b724-b1bc29c98762"
         },
         {
           "text": "(-4; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c18d5eb-69f4-45b3-a935-9be07b0b911b"
         },
         {
           "text": "(-3; 0)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "df42821d-cbc0-486d-a4b1-bb7bde7bc527"
         }
       ],
       "catalog": {
@@ -385,7 +444,8 @@
         "type_name": "Recuperarea funcției din preimagine",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f595249d-8527-4184-bbc7-51bb21d7041e"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{3;4;5} este dată prin săgețile 1↦3, 2↦4, 3↦3, 4↦5. Determinați f({1;2;3}).",
@@ -396,19 +456,23 @@
       "options": [
         {
           "text": "{3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6017df56-3216-4cd9-86e9-6b88b696872e"
         },
         {
           "text": "{3; 4; 5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "774a3339-f948-4668-818e-5bab5db9bd82"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "341450f2-4353-4972-86ca-ee299284812c"
         },
         {
           "text": "{4; 5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1bb670f8-bb24-4b54-ab8d-a4bf34454852"
         }
       ],
       "catalog": {
@@ -417,7 +481,8 @@
         "type_name": "Imagine din diagramă",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e07ffcb3-4360-47bc-98df-b96cc39bf57d"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{3;4;5} este dată prin 1↦3, 2↦4, 3↦3, 4↦5. Aflați preimaginea f⁻¹({3;5}).",
@@ -428,19 +493,23 @@
       "options": [
         {
           "text": "{1; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7b6ef368-eebd-40fe-b30b-6b83257205c3"
         },
         {
           "text": "{1; 3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "78896ac9-dc6f-494e-af6f-142b709deac6"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "341de79b-8e71-4a74-9359-56f029811d62"
         },
         {
           "text": "{2; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9588620a-259e-4a5c-8128-6f838b85f1b5"
         }
       ],
       "catalog": {
@@ -449,7 +518,8 @@
         "type_name": "Preimagine din diagramă",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8be55d8e-eaf5-48f3-a895-b2651481196c"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−4x+3. Determinați imaginea intervalului [−1, 5).",
@@ -460,19 +530,23 @@
       "options": [
         {
           "text": "[-17, 7]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d9e4a222-69a2-4fef-8aa9-bd30a4974806"
         },
         {
           "text": "[-17, 7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "805cd530-06f4-48e0-927d-85b093e9c66b"
         },
         {
           "text": "(-17, 7]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "57d231d4-5b25-4f1f-bc3c-c9ec6e8f69e1"
         },
         {
           "text": "(-17, 7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "81ad3c23-ab16-4bee-9d4c-6f6cd65c1fea"
         }
       ],
       "catalog": {
@@ -481,7 +555,8 @@
         "type_name": "Imaginea intervalului prin funcție afină",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "552af1d3-aefc-4d55-91e7-0b42b6611eff"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−4x+3. Aflați f⁻¹((−∞, -25]).",
@@ -492,19 +567,23 @@
       "options": [
         {
           "text": "(7, +∞)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "43de61c7-71bf-4633-b25f-33533c1a644e"
         },
         {
           "text": "(−∞, 7]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "803ff09f-4954-4da4-a849-528e4a34a7a2"
         },
         {
           "text": "(−∞, 7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f210b94-fa2f-4547-884e-f2b554b2667c"
         },
         {
           "text": "[7, +∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d9710a16-2c87-4e8d-8937-c9cb068e3ce8"
         }
       ],
       "catalog": {
@@ -513,7 +592,8 @@
         "type_name": "Preimaginea intervalului prin funcție afină",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fc63bf09-c7b4-4e75-94eb-40bb055bfa2a"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict crescătoare și f([3, 5])=[13, 21]. Determinați perechea (a; b) din f(x)=ax+b.",
@@ -524,19 +604,23 @@
       "options": [
         {
           "text": "(4; 1)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "adaf3ace-a300-47a2-a079-46f2c9b9b27a"
         },
         {
           "text": "(-4; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "93a95b44-8453-40b5-9dff-cbb344fb19f4"
         },
         {
           "text": "(4; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f28e2779-7282-4b44-94ff-7d473dca48c1"
         },
         {
           "text": "(5; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8303f40c-d9d6-4ab0-a8d7-46af29316574"
         }
       ],
       "catalog": {
@@ -545,7 +629,8 @@
         "type_name": "Recuperarea funcției din imaginea unui interval",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8a2f45bd-7279-43df-ad65-ddc99c17e853"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict descrescătoare și f⁻¹([-19, -11))=(3, 5]. Determinați (a; b), unde f(x)=ax+b.",
@@ -556,19 +641,23 @@
       "options": [
         {
           "text": "(4; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ba66a5a-4785-437e-947c-42f2f0a9f889"
         },
         {
           "text": "(-4; 1)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "55b12310-3e61-4492-99f3-5696d3e01d5b"
         },
         {
           "text": "(-4; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "99e6ff31-6577-4ea7-85c0-7a5cf9186972"
         },
         {
           "text": "(-5; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "81881867-31fe-4e3a-bd4d-84f1086159b8"
         }
       ],
       "catalog": {
@@ -577,7 +666,8 @@
         "type_name": "Recuperarea funcției din preimagine",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7fb0aece-fc34-49b7-a5d8-92ca68d317ac"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{4;5;6} este dată prin săgețile 1↦4, 2↦5, 3↦4, 4↦6. Determinați f({1;2;3}).",
@@ -588,19 +678,23 @@
       "options": [
         {
           "text": "{4; 5; 6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "08076945-2441-4c7c-8ab3-09f3403831b8"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f453a22-5baf-4f68-a3cf-0cdbec478395"
         },
         {
           "text": "{4; 5}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dbb39b64-e33d-4458-8db2-6781dc02d184"
         },
         {
           "text": "{5; 6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4351c5b2-2847-40f5-bf94-3690b9e60890"
         }
       ],
       "catalog": {
@@ -609,7 +703,8 @@
         "type_name": "Imagine din diagramă",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "be33bbeb-6837-4bf7-bbf2-fea8bd5dbbce"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{4;5;6} este dată prin 1↦4, 2↦5, 3↦4, 4↦6. Aflați preimaginea f⁻¹({4;6}).",
@@ -620,19 +715,23 @@
       "options": [
         {
           "text": "{1; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c8ed0bec-feb7-4e6c-85c4-56035e93eb2d"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b9adaa56-f4c3-48d9-9d46-740c716f80d8"
         },
         {
           "text": "{2; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f54b3051-d7c2-4325-a665-0d61ad2e09ff"
         },
         {
           "text": "{1; 3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ff51769e-7c83-496e-ad1b-c5bce3b9367d"
         }
       ],
       "catalog": {
@@ -641,7 +740,8 @@
         "type_name": "Preimagine din diagramă",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "28d479fe-f7a9-4985-ba8d-434dcb3fa28f"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−5x+4. Determinați imaginea intervalului [−1, 6).",
@@ -652,19 +752,23 @@
       "options": [
         {
           "text": "(-26, 9]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "35bab68c-25b5-4b27-9d1f-2a4d89b7bc0e"
         },
         {
           "text": "[-26, 9]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3397c082-0449-41af-967a-401575da212e"
         },
         {
           "text": "[-26, 9)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0050dd86-9c90-4024-830c-1103f3df1089"
         },
         {
           "text": "(-26, 9)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2fa510c3-cfe1-4ddc-be3b-59f110136743"
         }
       ],
       "catalog": {
@@ -673,7 +777,8 @@
         "type_name": "Imaginea intervalului prin funcție afină",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f488b98a-ea25-4dbb-a241-485136eee247"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−5x+4. Aflați f⁻¹((−∞, -41]).",
@@ -684,19 +789,23 @@
       "options": [
         {
           "text": "(9, +∞)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b2c25322-9460-44f0-8927-a94c9573fded"
         },
         {
           "text": "[9, +∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "842fb787-8dc3-419c-8ff9-ea1ba1c7e85f"
         },
         {
           "text": "(−∞, 9]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d6121743-217d-419e-98ba-152a0bdc3f93"
         },
         {
           "text": "(−∞, 9)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "935ffa2c-ffb0-491b-8d55-716e7cf854fa"
         }
       ],
       "catalog": {
@@ -705,7 +814,8 @@
         "type_name": "Preimaginea intervalului prin funcție afină",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "03daf203-e8f3-4674-9604-133a4f9f13b7"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict crescătoare și f([4, 6])=[22, 32]. Determinați perechea (a; b) din f(x)=ax+b.",
@@ -716,19 +826,23 @@
       "options": [
         {
           "text": "(-5; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "52abc5fd-a0b3-402a-97cb-f0aaf1683cab"
         },
         {
           "text": "(5; 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9cff26da-543c-48ff-8ec3-3dcebba8d45d"
         },
         {
           "text": "(5; 2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "038d3431-7cbc-4e01-9fda-ee2694ef1e43"
         },
         {
           "text": "(6; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c8e09437-7039-4fdc-9c17-af900b14c452"
         }
       ],
       "catalog": {
@@ -737,7 +851,8 @@
         "type_name": "Recuperarea funcției din imaginea unui interval",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c38d0330-36a2-4e6a-b39b-706c6fe0f3ea"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict descrescătoare și f⁻¹([-28, -18))=(4, 6]. Determinați (a; b), unde f(x)=ax+b.",
@@ -748,19 +863,23 @@
       "options": [
         {
           "text": "(5; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9a4004d6-3b00-4ff9-bb66-f47822548bd7"
         },
         {
           "text": "(-5; 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "68ed6ddb-74e9-4016-8336-1a4037123680"
         },
         {
           "text": "(-6; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9ee3ab3d-2f85-429c-9f6f-0d71d39b171d"
         },
         {
           "text": "(-5; 2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "424b34c1-8f36-4f34-9feb-1e06fdd64f78"
         }
       ],
       "catalog": {
@@ -769,7 +888,8 @@
         "type_name": "Recuperarea funcției din preimagine",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "cb2cb2c4-9c7c-448c-b635-86de904ed856"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{5;6;7} este dată prin săgețile 1↦5, 2↦6, 3↦5, 4↦7. Determinați f({1;2;3}).",
@@ -780,19 +900,23 @@
       "options": [
         {
           "text": "{5; 6}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3d433f0f-40ea-49df-b727-16c8fcde62af"
         },
         {
           "text": "{5; 6; 7}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "62fc54a4-8167-4f96-8c9c-3b92d700a527"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a1404998-2fe8-4c9c-aba2-e6787480b230"
         },
         {
           "text": "{6; 7}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4719954e-78fc-4e95-b42a-b4870ced368b"
         }
       ],
       "catalog": {
@@ -801,7 +925,8 @@
         "type_name": "Imagine din diagramă",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b4cfa425-00cd-462b-9731-c23be97f647b"
     },
     {
       "text": "Funcția f:{1;2;3;4}→{5;6;7} este dată prin 1↦5, 2↦6, 3↦5, 4↦7. Aflați preimaginea f⁻¹({5;7}).",
@@ -812,19 +937,23 @@
       "options": [
         {
           "text": "{1; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b773b1d4-52d0-4aed-ac1f-165fef7589d4"
         },
         {
           "text": "{1; 3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "06d8aebe-64e8-4ae5-990a-a1babaa3bab7"
         },
         {
           "text": "{1; 2; 3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8581c4fe-fbe6-4e7e-b548-9a1dda332020"
         },
         {
           "text": "{2; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1669fa71-fb98-4ce3-830d-ffde16e6ca29"
         }
       ],
       "catalog": {
@@ -833,7 +962,8 @@
         "type_name": "Preimagine din diagramă",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6adb3bf4-dd05-4ce9-8b0e-fb477a1a9873"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−6x+5. Determinați imaginea intervalului [−1, 7).",
@@ -844,19 +974,23 @@
       "options": [
         {
           "text": "[-37, 11]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be89c843-001e-4690-91c1-7114db25bf02"
         },
         {
           "text": "[-37, 11)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d332df08-8fcc-4cc5-ab9c-c124a28144e3"
         },
         {
           "text": "(-37, 11]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "21ac1b05-0ecd-4b2d-b7e7-d917a6e65f51"
         },
         {
           "text": "(-37, 11)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "99c854d3-06b6-4e51-b08c-90eeeb3c3959"
         }
       ],
       "catalog": {
@@ -865,7 +999,8 @@
         "type_name": "Imaginea intervalului prin funcție afină",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "da93c5c0-2f6e-4f99-9567-6dbfcf800b34"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−6x+5. Aflați f⁻¹((−∞, -61]).",
@@ -876,19 +1011,23 @@
       "options": [
         {
           "text": "(11, +∞)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "864d12da-be87-4d25-8c16-d767a0ff5041"
         },
         {
           "text": "(−∞, 11]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a831e021-92a0-4952-be25-faed0b393a1f"
         },
         {
           "text": "(−∞, 11)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7f09a3cf-f5ae-4a22-a63b-32a2ca830256"
         },
         {
           "text": "[11, +∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6219ae98-5687-4035-a2f3-bc5c5409bfe9"
         }
       ],
       "catalog": {
@@ -897,7 +1036,8 @@
         "type_name": "Preimaginea intervalului prin funcție afină",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a984410a-d67b-42cb-991b-b52018ba6d87"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict crescătoare și f([5, 7])=[33, 45]. Determinați perechea (a; b) din f(x)=ax+b.",
@@ -908,19 +1048,23 @@
       "options": [
         {
           "text": "(6; 3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "98df34b6-c933-4bd0-8ecd-faf449038268"
         },
         {
           "text": "(-6; 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf9ea6f0-83e5-4659-8ecb-cb0153670116"
         },
         {
           "text": "(6; 4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "afc02e74-e517-4923-a672-e1ea10489827"
         },
         {
           "text": "(7; 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c83f30df-c0b9-4d4d-a5ef-d9f494e7b0d8"
         }
       ],
       "catalog": {
@@ -929,7 +1073,8 @@
         "type_name": "Recuperarea funcției din imaginea unui interval",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3026050d-6ee2-4fe5-8c0d-ef4343885f12"
     },
     {
       "text": "O funcție afină f:ℝ→ℝ este strict descrescătoare și f⁻¹([-39, -27))=(5, 7]. Determinați (a; b), unde f(x)=ax+b.",
@@ -940,19 +1085,23 @@
       "options": [
         {
           "text": "(6; 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b24735a1-111b-400c-8531-a8371e668acb"
         },
         {
           "text": "(-6; 3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b1c4c9ed-1e76-4c55-ab6b-139c51623fff"
         },
         {
           "text": "(-6; 4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f9a696d0-46b3-40c1-b361-aac328670c62"
         },
         {
           "text": "(-7; 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3e352a40-7bc2-4d6a-ab78-a1bf8392c55a"
         }
       ],
       "catalog": {
@@ -961,7 +1110,9 @@
         "type_name": "Recuperarea funcției din preimagine",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7c429f4e-a942-4056-bb4d-7aa2d373c865"
     }
-  ]
+  ],
+  "id": "523131e3-dc7c-4375-8e46-cdf03da6901f"
 }

@@ -25,6 +25,7 @@ def _topic_training_counts(user, topic_ids: list[int]) -> dict[int, dict]:
         UserQuestionProgress.objects.filter(
             user=user,
             question__quiz_id__in=topic_ids,
+            question__is_archived=False,
         )
         .values("question__quiz_id")
         .annotate(

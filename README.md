@@ -111,6 +111,7 @@ Autentificare JWT. Endpoints principale:
 ## Deploy producție (generic)
 
 CI/CD: [verificări automate și livrare Docker](deploy/ci-cd.md).
+Checklist implementare și dovezi: [pregătire pentru lansare](deploy/readiness.md).
 
 Ghid complet: [`deploy/checklist.md`](deploy/checklist.md)
 

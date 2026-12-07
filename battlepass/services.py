@@ -1,6 +1,8 @@
 from datetime import date
 
 from django.utils import timezone
+from django.db import transaction
+from accounts.models import Profile
 
 from accounts.utils import get_or_create_profile
 
@@ -16,8 +18,11 @@ def get_active_season():
     )
 
 
+@transaction.atomic
 def grant_tier_rewards(user, new_level: int) -> list[str]:
     """Acordă itemele de battle pass pentru nivelul atins. Returnează numele recompenselor noi."""
+    profile = get_or_create_profile(user)
+    Profile.objects.select_for_update().get(pk=profile.pk)
     season = get_active_season()
     if season is None:
         return []
@@ -31,9 +36,10 @@ def grant_tier_rewards(user, new_level: int) -> list[str]:
     for tier in tiers:
         if tier.reward_value in owned_keys:
             continue
-        OwnedItem.objects.create(user=user, item_key=tier.reward_value)
+        _, created = OwnedItem.objects.get_or_create(user=user, item_key=tier.reward_value)
         owned_keys.add(tier.reward_value)
-        new_rewards.append(tier.reward_name)
+        if created:
+            new_rewards.append(tier.reward_name)
 
     return new_rewards
 

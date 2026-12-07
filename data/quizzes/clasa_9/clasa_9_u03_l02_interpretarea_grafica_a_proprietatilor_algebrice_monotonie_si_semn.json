@@ -12,19 +12,23 @@
       "options": [
         {
           "text": "Strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f19c73ce-3066-4de7-ba88-8d9658baf3c3"
         },
         {
           "text": "Strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "304de1c9-5cef-4d2d-a89e-569871f58a62"
         },
         {
           "text": "Constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "87a49c05-3da0-4a13-991b-6f472cfa2ce7"
         },
         {
           "text": "Nu este monotonă pe ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b108cf84-a9b5-40ab-9e98-1e42a1d9331c"
         }
       ],
       "catalog": {
@@ -44,7 +48,8 @@
           "Constantă.",
           "Nu este monotonă pe ℝ."
         ]
-      }
+      },
+      "id": "7a4aa559-e856-48e1-a7cf-cc70dc8b9168"
     },
     {
       "text": "Pentru ce m funcția f(x)=(m−1)x+2 este strict crescătoare pe ℝ?",
@@ -55,19 +60,23 @@
       "options": [
         {
           "text": "m<1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eea9da00-72ad-47d1-861f-41aa4e2ac9d9"
         },
         {
           "text": "m>1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7bcf729b-f11c-4c8c-8b61-9b1c54afca5a"
         },
         {
           "text": "m≥1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9a70388f-d82f-431d-8b47-7d3ca52f17bb"
         },
         {
           "text": "m=1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bde5181-4277-481e-a25e-343f90f1d085"
         }
       ],
       "catalog": {
@@ -87,7 +96,8 @@
           "m≥1",
           "m=1"
         ]
-      }
+      },
+      "id": "dcd540db-af9d-48da-be56-eabc5d7e9795"
     },
     {
       "text": "Graficul f(x)=(m−1)x+1 conține A(2; -1). Care sunt m și monotonia?",
@@ -98,19 +108,23 @@
       "options": [
         {
           "text": "m=0; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c902da07-3bce-4528-b26e-7f3d8c1713f6"
         },
         {
           "text": "m=1; constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6b6efd57-e7eb-4799-917f-88bf04c36b71"
         },
         {
           "text": "m=0; strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "400e82bb-7863-4b69-b491-6e285cbfb079"
         },
         {
           "text": "m=2; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf835c1b-df35-48bf-85ca-a9dd18755330"
         }
       ],
       "catalog": {
@@ -130,7 +144,8 @@
           "m=0; strict descrescătoare.",
           "m=2; strict crescătoare."
         ]
-      }
+      },
+      "id": "78a1837a-1d02-4055-be48-48f4b606496d"
     },
     {
       "text": "Fie f(x)=mx+1. Graficul conține A(m; 5), iar f este strict descrescătoare. Determinați m.",
@@ -141,19 +156,23 @@
       "options": [
         {
           "text": "-3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2a27d8a4-6d0e-44fc-beab-efbe99562292"
         },
         {
           "text": "-1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2c3fe5ba-f4f6-47a3-b232-a6be1fe96cc3"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c3006a50-65fd-4ff7-aab4-864c4a2b1727"
         },
         {
           "text": "-2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0d9a8a48-e41e-456a-a8c6-175869789a23"
         }
       ],
       "catalog": {
@@ -173,7 +192,8 @@
           "0",
           "-2"
         ]
-      }
+      },
+      "id": "b64a3d6d-6bee-4cce-a337-638eab2d631b"
     },
     {
       "text": "Pentru m real, studiați monotonia lui f(x)=((m−1)²+1)x−2.",
@@ -184,19 +204,23 @@
       "options": [
         {
           "text": "Strict crescătoare pentru orice m∈ℝ.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "305a457f-5bbd-4520-b153-63c43395b61d"
         },
         {
           "text": "Strict descrescătoare pentru orice m∈ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a1ba2143-c350-4219-ac0a-2547c23359a4"
         },
         {
           "text": "Constantă pentru m=1.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a627e814-12a4-4e0d-bf69-ad5500e771c7"
         },
         {
           "text": "Strict crescătoare numai pentru m>1.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "407cef12-ca72-4e25-9678-113fafe1fc3a"
         }
       ],
       "catalog": {
@@ -216,7 +240,8 @@
           "Constantă pentru m=1.",
           "Strict crescătoare numai pentru m>1."
         ]
-      }
+      },
+      "id": "90e64e9e-8aee-4395-8f24-5ca6bc12d5e6"
     },
     {
       "text": "Fie f(x)=−x pentru x<0, respectiv f(x)=−2x+m−1 pentru x≥0. Pentru ce m este f strict descrescătoare pe ℝ?",
@@ -227,19 +252,23 @@
       "options": [
         {
           "text": "m<1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c66bc15c-5d9b-46f6-9630-5e30a44e40b2"
         },
         {
           "text": "m≤1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2b6e2604-60a9-4576-9693-3a49dd073222"
         },
         {
           "text": "m≥1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b109fbcc-72e3-4334-9116-50fffb61a91d"
         },
         {
           "text": "m>1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a7653326-ebca-4dcd-aa47-ebeed1b45d83"
         }
       ],
       "catalog": {
@@ -259,7 +288,8 @@
           "m≥1",
           "m>1"
         ]
-      }
+      },
+      "id": "605ae0fa-0936-4aaa-8b47-b6c138b36301"
     },
     {
       "text": "Câte funcții f(x)=ax+b cu a,b∈ℤ sunt strict descrescătoare, satisfac f(2)=1 și 0≤b≤7?",
@@ -270,19 +300,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e4381dcc-d740-45a0-848f-fb3e673105b6"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5416dc51-03ca-45eb-a5e0-332cb59028fe"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2715d315-8af9-412d-85da-b903e3161dce"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c3d256d7-6308-4946-90cb-fd63771cb805"
         }
       ],
       "catalog": {
@@ -302,7 +336,8 @@
           "3",
           "5"
         ]
-      }
+      },
+      "id": "1dc5c216-bf33-4162-ad09-3f461b540789"
     },
     {
       "text": "Pentru ce m funcția f(x)=1x+(m−1)[x], unde [x]=⌊x⌋, este strict crescătoare pe ℝ?",
@@ -313,19 +348,23 @@
       "options": [
         {
           "text": "m>1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9142f45a-1d5e-4405-a2d4-d3320940e1ce"
         },
         {
           "text": "m≤1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1a52bdf0-68fe-4a50-9a23-2ea90de355dd"
         },
         {
           "text": "m<1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c87c558f-dac1-4cd6-8c24-4e00ebd17769"
         },
         {
           "text": "m≥1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7601d5aa-74ab-4d8d-9f9f-0833fdea5c0e"
         }
       ],
       "catalog": {
@@ -345,7 +384,8 @@
           "m<1",
           "m≥1"
         ]
-      }
+      },
+      "id": "333a2b79-e715-475c-9ab4-1482db0479db"
     },
     {
       "text": "Fie f(x)=−1x+1 și g(x)=2x−1. Care sunt, în ordine, monotoniile lui f∘f, f∘g, g∘f, g∘g?",
@@ -356,19 +396,23 @@
       "options": [
         {
           "text": "Crescătoare, descrescătoare, descrescătoare, crescătoare (toate strict).",
-          "is_correct": true
+          "is_correct": true,
+          "id": "183f42f0-08d8-4ad9-858b-a74dd3601caa"
         },
         {
           "text": "Descrescătoare, crescătoare, crescătoare, descrescătoare (toate strict).",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0e791cfb-9b08-443b-ad3c-46da1bebd224"
         },
         {
           "text": "Toate sunt strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "530f8905-9bf4-4fd6-8e0d-02493c07b404"
         },
         {
           "text": "Toate sunt strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5d23340-ac5d-48f2-9485-5b1b01f5be98"
         }
       ],
       "catalog": {
@@ -388,7 +432,8 @@
           "Toate sunt strict crescătoare.",
           "Toate sunt strict descrescătoare."
         ]
-      }
+      },
+      "id": "b9dc5839-db31-4a9b-9aba-218c65216a86"
     },
     {
       "text": "Fie f(x)=2x pentru x∈ℚ și f(x)=−2x pentru x∉ℚ. Care este f(f(x)) și monotonia sa pe ℝ?",
@@ -399,19 +444,23 @@
       "options": [
         {
           "text": "f(f(x))=−4x; strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5d5efa43-eb08-4b34-89a4-11458db7150d"
         },
         {
           "text": "f(f(x))=4x; strict crescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4fecedbe-c2b6-42cb-ad1e-03373a9c0e04"
         },
         {
           "text": "f(f(x))=2x; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ed187947-a378-48b4-9001-d6b68b79deb3"
         },
         {
           "text": "f(f(x)) nu este monotonă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5235d2c3-2cac-4d1f-b456-50e1a0f29b16"
         }
       ],
       "catalog": {
@@ -431,7 +480,8 @@
           "f(f(x))=2x; strict crescătoare.",
           "f(f(x)) nu este monotonă."
         ]
-      }
+      },
+      "id": "a91e95f1-e672-4623-b57a-4981f689dfa6"
     },
     {
       "text": "Care este monotonia funcției f(x)=−2x+3 pe ℝ?",
@@ -442,19 +492,23 @@
       "options": [
         {
           "text": "Strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "851141c7-1fce-4450-bbc5-6f7bbb04ffb2"
         },
         {
           "text": "Constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "84743702-9303-4456-9880-9ac91421200d"
         },
         {
           "text": "Strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b6a80d03-1fb3-4648-b147-aa7726f5ede2"
         },
         {
           "text": "Nu este monotonă pe ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ef2d6cda-0fa4-4acd-a537-69eab0b9df4e"
         }
       ],
       "catalog": {
@@ -474,7 +528,8 @@
           "Strict descrescătoare.",
           "Nu este monotonă pe ℝ."
         ]
-      }
+      },
+      "id": "61d84340-c5e2-40bd-89e0-c13690fcb460"
     },
     {
       "text": "Pentru ce m funcția f(x)=(m−2)x+3 este strict crescătoare pe ℝ?",
@@ -485,19 +540,23 @@
       "options": [
         {
           "text": "m<2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c36d0f2f-f799-458c-9737-1731dfcb4c20"
         },
         {
           "text": "m≥2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e80a1c19-ced2-49aa-aaf3-a546c07c4090"
         },
         {
           "text": "m=2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8913f290-8c0e-42ec-b1bb-1cdb713cce04"
         },
         {
           "text": "m>2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ba083623-0a6c-4d75-aeee-3e03e86bd6f4"
         }
       ],
       "catalog": {
@@ -517,7 +576,8 @@
           "m=2",
           "m>2"
         ]
-      }
+      },
+      "id": "5d25ebcc-5380-4c54-bf63-54d9ff002b00"
     },
     {
       "text": "Graficul f(x)=(m−2)x+1 conține A(2; -3). Care sunt m și monotonia?",
@@ -528,19 +588,23 @@
       "options": [
         {
           "text": "m=0; strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "572117b5-f59e-4cee-ab8e-6a300266af31"
         },
         {
           "text": "m=0; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "36a21d73-57f3-4cef-ae08-6859d3312c44"
         },
         {
           "text": "m=2; constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d158bef-1a4c-4c2a-a4b3-537953631084"
         },
         {
           "text": "m=4; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "27b42a50-009a-46a6-bbc3-ec7c86fe8713"
         }
       ],
       "catalog": {
@@ -560,7 +624,8 @@
           "m=2; constantă.",
           "m=4; strict crescătoare."
         ]
-      }
+      },
+      "id": "5e05f0f0-4a56-49a7-9676-81c4a1a9b47e"
     },
     {
       "text": "Fie f(x)=mx+2. Graficul conține A(m; 11), iar f este strict descrescătoare. Determinați m.",
@@ -571,19 +636,23 @@
       "options": [
         {
           "text": "-4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e526c275-5cf1-4902-9028-7e6dbdb8ec8a"
         },
         {
           "text": "-3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fd150050-0f67-4c54-ad52-413060b5c213"
         },
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb01a737-ff26-4433-b89d-993cf0dbe2ee"
         },
         {
           "text": "-1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1fa8ac48-55c6-4614-ab53-ea9ecb345c4e"
         }
       ],
       "catalog": {
@@ -603,7 +672,8 @@
           "-2",
           "-1"
         ]
-      }
+      },
+      "id": "6e1de0b8-ca74-4b58-9699-9852fcf3c0d6"
     },
     {
       "text": "Pentru m real, studiați monotonia lui f(x)=((m−2)²+1)x−3.",
@@ -614,19 +684,23 @@
       "options": [
         {
           "text": "Strict descrescătoare pentru orice m∈ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3b9ad95d-b513-43b8-9ab9-4590bb6b29f8"
         },
         {
           "text": "Constantă pentru m=2.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5a3f1f45-7b6e-4ae4-a5ea-1bdd379f8cac"
         },
         {
           "text": "Strict crescătoare pentru orice m∈ℝ.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1fcf9d87-44f0-4da9-a046-b775937781b9"
         },
         {
           "text": "Strict crescătoare numai pentru m>2.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b29ac941-03e4-4ddd-870d-10e5f9bed011"
         }
       ],
       "catalog": {
@@ -646,7 +720,8 @@
           "Strict crescătoare pentru orice m∈ℝ.",
           "Strict crescătoare numai pentru m>2."
         ]
-      }
+      },
+      "id": "74037f4c-1e22-4ad5-9a43-c2628b607ebb"
     },
     {
       "text": "Fie f(x)=−x pentru x<0, respectiv f(x)=−2x+m−2 pentru x≥0. Pentru ce m este f strict descrescătoare pe ℝ?",
@@ -657,19 +732,23 @@
       "options": [
         {
           "text": "m<2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5497fbcc-19d8-43c9-a18b-6ebcc9369281"
         },
         {
           "text": "m≥2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1710c453-5341-4361-84c5-911b78e0dd82"
         },
         {
           "text": "m>2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "02aedefa-00df-4eb2-bd3e-201f9f577df8"
         },
         {
           "text": "m≤2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c21d1d91-bf69-4a06-b44c-34c02cc1e031"
         }
       ],
       "catalog": {
@@ -689,7 +768,8 @@
           "m>2",
           "m≤2"
         ]
-      }
+      },
+      "id": "cf481a22-1c79-4ae3-93d1-463c2e719939"
     },
     {
       "text": "Câte funcții f(x)=ax+b cu a,b∈ℤ sunt strict descrescătoare, satisfac f(2)=2 și 0≤b≤8?",
@@ -700,19 +780,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "76d8e4de-bf65-4667-ad9e-66f69ac110f1"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2bba0400-f143-4771-b72e-3dd752d6bad9"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "538ffd69-9fb5-4512-896b-dc67c8f5beb3"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f9d75bf5-5cf2-4b6c-b245-2bb7800c6af4"
         }
       ],
       "catalog": {
@@ -732,7 +816,8 @@
           "4",
           "5"
         ]
-      }
+      },
+      "id": "5c02e29c-fec2-4cdf-9137-084d37241c5b"
     },
     {
       "text": "Pentru ce m funcția f(x)=2x+(m−2)[x], unde [x]=⌊x⌋, este strict crescătoare pe ℝ?",
@@ -743,19 +828,23 @@
       "options": [
         {
           "text": "m>2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c6e635e3-2a20-47d1-b2ae-c6b25200e06c"
         },
         {
           "text": "m≥2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "37fe5980-1ce5-4d1e-aef4-9a4d3f1e2f76"
         },
         {
           "text": "m≤2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d7685ecd-b857-4e08-bece-f9224d7f8bcb"
         },
         {
           "text": "m<2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b15d22cb-3c6f-47ee-848a-230863ff32e2"
         }
       ],
       "catalog": {
@@ -775,7 +864,8 @@
           "m≤2",
           "m<2"
         ]
-      }
+      },
+      "id": "abb54f0e-615d-4fcf-bce2-684c4fc81140"
     },
     {
       "text": "Fie f(x)=−2x+1 și g(x)=3x−1. Care sunt, în ordine, monotoniile lui f∘f, f∘g, g∘f, g∘g?",
@@ -786,19 +876,23 @@
       "options": [
         {
           "text": "Descrescătoare, crescătoare, crescătoare, descrescătoare (toate strict).",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bd46ee34-dc04-447c-b906-cadcf24a85c1"
         },
         {
           "text": "Toate sunt strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "98636328-5eda-4cc2-91cb-993eb536fef1"
         },
         {
           "text": "Crescătoare, descrescătoare, descrescătoare, crescătoare (toate strict).",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e8b07e22-3d57-45c3-9e7d-e55be520e239"
         },
         {
           "text": "Toate sunt strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2e214fe3-fdb4-4d30-a4fb-7268cbc18afc"
         }
       ],
       "catalog": {
@@ -818,7 +912,8 @@
           "Crescătoare, descrescătoare, descrescătoare, crescătoare (toate strict).",
           "Toate sunt strict descrescătoare."
         ]
-      }
+      },
+      "id": "fe4cd02b-1838-47b0-9a0d-74d61e09cd8d"
     },
     {
       "text": "Fie f(x)=3x pentru x∈ℚ și f(x)=−3x pentru x∉ℚ. Care este f(f(x)) și monotonia sa pe ℝ?",
@@ -829,19 +924,23 @@
       "options": [
         {
           "text": "f(f(x))=−9x; strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4bbf5b71-2fa6-4226-8fed-4518a6db1bcd"
         },
         {
           "text": "f(f(x))=3x; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f7649edc-fb97-4926-bf67-4b4f22e6949b"
         },
         {
           "text": "f(f(x)) nu este monotonă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ab314bb-d0e6-4fcd-9a56-d8a1d077a485"
         },
         {
           "text": "f(f(x))=9x; strict crescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8dd7e812-9f70-4947-a67a-2e8a34e414ca"
         }
       ],
       "catalog": {
@@ -861,7 +960,8 @@
           "f(f(x)) nu este monotonă.",
           "f(f(x))=9x; strict crescătoare."
         ]
-      }
+      },
+      "id": "232c77d1-87f2-44e4-a4db-466f7de02a4a"
     },
     {
       "text": "Care este monotonia funcției f(x)=−3x+4 pe ℝ?",
@@ -872,19 +972,23 @@
       "options": [
         {
           "text": "Strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f6d212b0-751d-4361-b143-c7866661271e"
         },
         {
           "text": "Strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c0cf3ed0-0cdc-4e80-a0e4-f74b57704261"
         },
         {
           "text": "Constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a86bb507-2353-40a4-bf84-4e164a60769e"
         },
         {
           "text": "Nu este monotonă pe ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb37d52d-9d66-438a-a6c6-8760b91fe58a"
         }
       ],
       "catalog": {
@@ -904,7 +1008,8 @@
           "Constantă.",
           "Nu este monotonă pe ℝ."
         ]
-      }
+      },
+      "id": "7a72b0e4-f669-44c7-b9c0-ab733b0be2df"
     },
     {
       "text": "Pentru ce m funcția f(x)=(m−3)x+4 este strict crescătoare pe ℝ?",
@@ -915,19 +1020,23 @@
       "options": [
         {
           "text": "m<3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3d31a46d-0fb0-4f88-865b-f33189f1fbf4"
         },
         {
           "text": "m>3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "319e774a-e4d8-4708-aebe-0ca19a99b998"
         },
         {
           "text": "m≥3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b61bcf70-f732-4836-9cb3-6b8975fb96a8"
         },
         {
           "text": "m=3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f9e47853-a42e-4b07-bc82-9f94438d90cd"
         }
       ],
       "catalog": {
@@ -947,7 +1056,8 @@
           "m≥3",
           "m=3"
         ]
-      }
+      },
+      "id": "1b82ff4d-9a7e-4a04-aa95-237537b37a31"
     },
     {
       "text": "Graficul f(x)=(m−3)x+1 conține A(2; -5). Care sunt m și monotonia?",
@@ -958,19 +1068,23 @@
       "options": [
         {
           "text": "m=0; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f17eff9b-8ad3-4a1e-ba12-72aad6ae3ebb"
         },
         {
           "text": "m=3; constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "34bdabe9-2b6a-478d-ae21-5bfdd3f8167f"
         },
         {
           "text": "m=0; strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d0aae064-1772-4111-9d60-4021421e73e1"
         },
         {
           "text": "m=6; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c8abfc57-e5f2-4bef-909a-55d3af2dbbda"
         }
       ],
       "catalog": {
@@ -990,7 +1104,8 @@
           "m=0; strict descrescătoare.",
           "m=6; strict crescătoare."
         ]
-      }
+      },
+      "id": "1c9c5ef1-4dbf-41ae-9bb3-32b6236ebb9b"
     },
     {
       "text": "Fie f(x)=mx+3. Graficul conține A(m; 19), iar f este strict descrescătoare. Determinați m.",
@@ -1001,19 +1116,23 @@
       "options": [
         {
           "text": "-5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6e262471-f20c-40e8-98fb-2288ba04433d"
         },
         {
           "text": "-3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "38ced3f2-50b4-4880-84f8-4cc0ecc7057c"
         },
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7bdd2fa8-5529-41fe-a004-3ce042f37fd1"
         },
         {
           "text": "-4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "25603397-3a20-4f24-b667-fd6d43c7814a"
         }
       ],
       "catalog": {
@@ -1033,7 +1152,8 @@
           "-2",
           "-4"
         ]
-      }
+      },
+      "id": "e2832186-fac2-4456-a9be-41dfd32d5e4a"
     },
     {
       "text": "Pentru m real, studiați monotonia lui f(x)=((m−3)²+1)x−4.",
@@ -1044,19 +1164,23 @@
       "options": [
         {
           "text": "Strict crescătoare pentru orice m∈ℝ.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bc203d73-34b1-4e0c-b296-ca13c892f3c1"
         },
         {
           "text": "Strict descrescătoare pentru orice m∈ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8476df5f-cbe2-426f-9d42-cd296c61a09c"
         },
         {
           "text": "Constantă pentru m=3.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3b0d0f34-6ef1-41cc-b6d7-bcaff9ef2dfc"
         },
         {
           "text": "Strict crescătoare numai pentru m>3.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e29d31c5-5fb0-4c26-b173-0a89cfa5c456"
         }
       ],
       "catalog": {
@@ -1076,7 +1200,8 @@
           "Constantă pentru m=3.",
           "Strict crescătoare numai pentru m>3."
         ]
-      }
+      },
+      "id": "3e5694f9-effd-468c-a35a-a61d10e78e1b"
     },
     {
       "text": "Fie f(x)=−x pentru x<0, respectiv f(x)=−2x+m−3 pentru x≥0. Pentru ce m este f strict descrescătoare pe ℝ?",
@@ -1087,19 +1212,23 @@
       "options": [
         {
           "text": "m<3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f6d33433-ce2e-486a-bc22-6ddad1fb4ee1"
         },
         {
           "text": "m≤3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c3938cc3-10a3-453f-a5f9-ea02ab50ce9e"
         },
         {
           "text": "m≥3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "53a59e04-c635-44bf-b39d-837d9d934d4a"
         },
         {
           "text": "m>3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "adf2ecb9-4797-4299-8355-e3f3c477c6bb"
         }
       ],
       "catalog": {
@@ -1119,7 +1248,8 @@
           "m≥3",
           "m>3"
         ]
-      }
+      },
+      "id": "2d797a6b-437e-47c4-8453-f473c6c2be94"
     },
     {
       "text": "Câte funcții f(x)=ax+b cu a,b∈ℤ sunt strict descrescătoare, satisfac f(2)=3 și 0≤b≤9?",
@@ -1130,19 +1260,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "66bb2e13-e43b-4b18-b094-7cc2affafe52"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2c0ca6cb-cc31-44c0-ace7-012b0d5a9e96"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ac187b7d-67a6-47a3-b7a4-37a2624c2c42"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "55986c64-562a-4faa-90b4-4adf4c00a9a9"
         }
       ],
       "catalog": {
@@ -1162,7 +1296,8 @@
           "3",
           "5"
         ]
-      }
+      },
+      "id": "afa38cc2-3923-4e88-86d1-88574c7dfce1"
     },
     {
       "text": "Pentru ce m funcția f(x)=3x+(m−3)[x], unde [x]=⌊x⌋, este strict crescătoare pe ℝ?",
@@ -1173,19 +1308,23 @@
       "options": [
         {
           "text": "m>3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c6446d54-1a42-4396-9637-3004632defcd"
         },
         {
           "text": "m≤3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8743c325-db0e-41af-8c65-edee1c521c3d"
         },
         {
           "text": "m<3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "346da748-5542-4ab6-b5bd-f3667b4625d7"
         },
         {
           "text": "m≥3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "46eb4775-c4a7-4dcf-8eff-4582599bb027"
         }
       ],
       "catalog": {
@@ -1205,7 +1344,8 @@
           "m<3",
           "m≥3"
         ]
-      }
+      },
+      "id": "0734113a-d5a8-4e69-9ac5-ed3e7e70d84f"
     },
     {
       "text": "Fie f(x)=−3x+1 și g(x)=4x−1. Care sunt, în ordine, monotoniile lui f∘f, f∘g, g∘f, g∘g?",
@@ -1216,19 +1356,23 @@
       "options": [
         {
           "text": "Crescătoare, descrescătoare, descrescătoare, crescătoare (toate strict).",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0704750b-1c57-4116-a61a-1c5653f76b90"
         },
         {
           "text": "Descrescătoare, crescătoare, crescătoare, descrescătoare (toate strict).",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dcadd270-287c-40a0-985a-eca6cb2466ad"
         },
         {
           "text": "Toate sunt strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "68db67a9-29d4-4ac4-bf9c-b6fe391e9976"
         },
         {
           "text": "Toate sunt strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "16a6c0d9-3d84-4fdc-931d-e7fb6714bcfd"
         }
       ],
       "catalog": {
@@ -1248,7 +1392,8 @@
           "Toate sunt strict crescătoare.",
           "Toate sunt strict descrescătoare."
         ]
-      }
+      },
+      "id": "a90437e4-81a1-472a-b9fc-f4773ab35a1c"
     },
     {
       "text": "Fie f(x)=4x pentru x∈ℚ și f(x)=−4x pentru x∉ℚ. Care este f(f(x)) și monotonia sa pe ℝ?",
@@ -1259,19 +1404,23 @@
       "options": [
         {
           "text": "f(f(x))=−16x; strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1a4effe0-fb04-4a43-be0e-632f013d5783"
         },
         {
           "text": "f(f(x))=16x; strict crescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "eb100a97-a8ce-4957-980f-84989e4a169e"
         },
         {
           "text": "f(f(x))=4x; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1695b8cc-b758-419c-b6dc-422921850e9d"
         },
         {
           "text": "f(f(x)) nu este monotonă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d3db9021-e88a-45c6-8b4b-fb15fad7c78e"
         }
       ],
       "catalog": {
@@ -1291,7 +1440,8 @@
           "f(f(x))=4x; strict crescătoare.",
           "f(f(x)) nu este monotonă."
         ]
-      }
+      },
+      "id": "5f44a591-ae05-410a-8825-452713e16d1c"
     },
     {
       "text": "Care este monotonia funcției f(x)=−4x+5 pe ℝ?",
@@ -1302,19 +1452,23 @@
       "options": [
         {
           "text": "Strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7ec7688e-08cd-4e01-904e-127ad4b600b9"
         },
         {
           "text": "Constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6bbbf5fc-ca63-4202-9bae-df63fd2dbb9a"
         },
         {
           "text": "Strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "62628785-012d-4c63-9f83-0556cc511035"
         },
         {
           "text": "Nu este monotonă pe ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4e84faaa-3b7d-41e2-a0fe-e61638b472eb"
         }
       ],
       "catalog": {
@@ -1334,7 +1488,8 @@
           "Strict descrescătoare.",
           "Nu este monotonă pe ℝ."
         ]
-      }
+      },
+      "id": "e8f00b15-aef7-4d15-9b95-ba8377162d00"
     },
     {
       "text": "Pentru ce m funcția f(x)=(m−4)x+5 este strict crescătoare pe ℝ?",
@@ -1345,19 +1500,23 @@
       "options": [
         {
           "text": "m<4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dabb6445-10b4-4ce0-80d9-bb3b3db4d51e"
         },
         {
           "text": "m≥4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ef89648d-124c-4d81-a3fd-f879d737ec81"
         },
         {
           "text": "m=4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d54af5a1-0e47-4811-bbe0-0670b0891825"
         },
         {
           "text": "m>4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "210c7004-13c4-46ef-80a6-0e20e4a74e19"
         }
       ],
       "catalog": {
@@ -1377,7 +1536,8 @@
           "m=4",
           "m>4"
         ]
-      }
+      },
+      "id": "b388357a-513d-4540-9880-1714a485fa1d"
     },
     {
       "text": "Graficul f(x)=(m−4)x+1 conține A(2; -7). Care sunt m și monotonia?",
@@ -1388,19 +1548,23 @@
       "options": [
         {
           "text": "m=0; strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "941cebb4-5014-4a0e-8b3c-3e6ea664dc8d"
         },
         {
           "text": "m=0; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c074584b-b886-42d0-9c93-92739899bb4b"
         },
         {
           "text": "m=4; constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3e7714e1-3557-43bf-b156-867a96513bc8"
         },
         {
           "text": "m=8; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e2479ac4-984d-4143-add1-d3c4dd1bf1b7"
         }
       ],
       "catalog": {
@@ -1420,7 +1584,8 @@
           "m=4; constantă.",
           "m=8; strict crescătoare."
         ]
-      }
+      },
+      "id": "fcf8334e-696d-41e2-9d30-56922849c081"
     },
     {
       "text": "Fie f(x)=mx+4. Graficul conține A(m; 29), iar f este strict descrescătoare. Determinați m.",
@@ -1431,19 +1596,23 @@
       "options": [
         {
           "text": "-6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aa5b9c85-f939-406b-9d96-c48d386fe073"
         },
         {
           "text": "-5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "93ca9ffb-f757-4390-9421-5fd11c4b5877"
         },
         {
           "text": "-4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dbab0d89-87e5-4d97-8034-8171b0c412fc"
         },
         {
           "text": "-3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "08d5a933-486b-40f5-95cf-502321d48805"
         }
       ],
       "catalog": {
@@ -1463,7 +1632,8 @@
           "-4",
           "-3"
         ]
-      }
+      },
+      "id": "31cef2bd-5134-4f74-aa87-42ad842e4c93"
     },
     {
       "text": "Pentru m real, studiați monotonia lui f(x)=((m−4)²+1)x−5.",
@@ -1474,19 +1644,23 @@
       "options": [
         {
           "text": "Strict descrescătoare pentru orice m∈ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "28250336-abfc-49a4-b4bb-84950b33be67"
         },
         {
           "text": "Constantă pentru m=4.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "41d92003-c1d7-45fd-830a-99672b941f13"
         },
         {
           "text": "Strict crescătoare pentru orice m∈ℝ.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e1ced7a4-03fc-433c-907c-8e3103b02513"
         },
         {
           "text": "Strict crescătoare numai pentru m>4.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "831c4aa4-c8a7-48aa-9be9-f49dc08b3e76"
         }
       ],
       "catalog": {
@@ -1506,7 +1680,8 @@
           "Strict crescătoare pentru orice m∈ℝ.",
           "Strict crescătoare numai pentru m>4."
         ]
-      }
+      },
+      "id": "d100d7b4-caf7-40dc-b70a-f33de32a6763"
     },
     {
       "text": "Fie f(x)=−x pentru x<0, respectiv f(x)=−2x+m−4 pentru x≥0. Pentru ce m este f strict descrescătoare pe ℝ?",
@@ -1517,19 +1692,23 @@
       "options": [
         {
           "text": "m<4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5aa47c39-ac26-4008-a15e-4dab6df1f5da"
         },
         {
           "text": "m≥4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2641e757-9598-4969-a415-51770180b534"
         },
         {
           "text": "m>4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb147b85-a289-47e2-aea5-97dd98b7bfb4"
         },
         {
           "text": "m≤4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7c07849b-c789-4078-9d7d-58dce6df5ba5"
         }
       ],
       "catalog": {
@@ -1549,7 +1728,8 @@
           "m>4",
           "m≤4"
         ]
-      }
+      },
+      "id": "f44902c6-ff6b-4cce-b66f-0b62aa2423f1"
     },
     {
       "text": "Câte funcții f(x)=ax+b cu a,b∈ℤ sunt strict descrescătoare, satisfac f(2)=4 și 0≤b≤10?",
@@ -1560,19 +1740,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "95b89071-3dac-4ed8-b691-38f75b1611e6"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bb7d3028-8ada-46aa-8a64-96d5ac66a874"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "06177265-ae02-4840-8985-fbb8f14787ab"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "05c6c2e9-a514-4f12-9adc-03b30bfc95b0"
         }
       ],
       "catalog": {
@@ -1592,7 +1776,8 @@
           "4",
           "5"
         ]
-      }
+      },
+      "id": "ddf3cf66-5913-4e59-9129-27274332b34a"
     },
     {
       "text": "Pentru ce m funcția f(x)=4x+(m−4)[x], unde [x]=⌊x⌋, este strict crescătoare pe ℝ?",
@@ -1603,19 +1788,23 @@
       "options": [
         {
           "text": "m>4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7010dd30-5f0d-4c6e-9783-315b6c199e57"
         },
         {
           "text": "m≥4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f9dd1ae9-ddd8-4139-9326-03a30eb6f5b7"
         },
         {
           "text": "m≤4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d2c5aead-24d0-434e-94fe-fc64edfb84b2"
         },
         {
           "text": "m<4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf9da3a1-7612-4daf-8c4e-b6c9272a6e85"
         }
       ],
       "catalog": {
@@ -1635,7 +1824,8 @@
           "m≤4",
           "m<4"
         ]
-      }
+      },
+      "id": "c1946da0-c091-413d-a2f8-be0f668be24d"
     },
     {
       "text": "Fie f(x)=−4x+1 și g(x)=5x−1. Care sunt, în ordine, monotoniile lui f∘f, f∘g, g∘f, g∘g?",
@@ -1646,19 +1836,23 @@
       "options": [
         {
           "text": "Descrescătoare, crescătoare, crescătoare, descrescătoare (toate strict).",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a1b7a625-003f-4a7c-8fcd-8f03ede5cef6"
         },
         {
           "text": "Toate sunt strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "454b11a8-e03f-4e10-97d1-81ececcff31f"
         },
         {
           "text": "Crescătoare, descrescătoare, descrescătoare, crescătoare (toate strict).",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ce0e3c28-66e2-4b8c-9307-f49cb7e0769a"
         },
         {
           "text": "Toate sunt strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "80567282-3314-4be4-83e9-4f8beb7c0107"
         }
       ],
       "catalog": {
@@ -1678,7 +1872,8 @@
           "Crescătoare, descrescătoare, descrescătoare, crescătoare (toate strict).",
           "Toate sunt strict descrescătoare."
         ]
-      }
+      },
+      "id": "c5cb190a-a72b-41e9-8704-d26590b14986"
     },
     {
       "text": "Fie f(x)=5x pentru x∈ℚ și f(x)=−5x pentru x∉ℚ. Care este f(f(x)) și monotonia sa pe ℝ?",
@@ -1689,19 +1884,23 @@
       "options": [
         {
           "text": "f(f(x))=−25x; strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "59f5317b-da2c-4998-8c0e-da6887bce43c"
         },
         {
           "text": "f(f(x))=5x; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d1ec2fdc-ca18-4ff0-a49c-2035f4150cb4"
         },
         {
           "text": "f(f(x)) nu este monotonă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d37f0321-e473-47bc-8546-d62353afa5a0"
         },
         {
           "text": "f(f(x))=25x; strict crescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ff58f449-97f7-4bdc-bcec-8fa9052d74a8"
         }
       ],
       "catalog": {
@@ -1721,7 +1920,8 @@
           "f(f(x)) nu este monotonă.",
           "f(f(x))=25x; strict crescătoare."
         ]
-      }
+      },
+      "id": "0eecc737-06c5-48d8-8550-ef3c409f5c26"
     },
     {
       "text": "Care este monotonia funcției f(x)=−5x+6 pe ℝ?",
@@ -1732,19 +1932,23 @@
       "options": [
         {
           "text": "Strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "23b88279-c796-4664-a771-6f59fb354299"
         },
         {
           "text": "Strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fd98af38-630c-4bb0-973c-5d2a891dfa71"
         },
         {
           "text": "Constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e1615ad4-512e-4836-9f95-181b9c35f664"
         },
         {
           "text": "Nu este monotonă pe ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "116c8d24-b432-4d28-be38-012b0cc30c7c"
         }
       ],
       "catalog": {
@@ -1764,7 +1968,8 @@
           "Constantă.",
           "Nu este monotonă pe ℝ."
         ]
-      }
+      },
+      "id": "3fd686d6-7865-400b-887a-c6e59dfa4240"
     },
     {
       "text": "Pentru ce m funcția f(x)=(m−5)x+6 este strict crescătoare pe ℝ?",
@@ -1775,19 +1980,23 @@
       "options": [
         {
           "text": "m<5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6bcfaa69-4bf3-400a-bd3f-792ac0adcd4e"
         },
         {
           "text": "m>5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6d01530a-1056-4cb2-9a85-4461970482cc"
         },
         {
           "text": "m≥5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f875e8c-f649-43ec-ac0c-f8fb4e1682ff"
         },
         {
           "text": "m=5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fea7f1ef-5112-4d6d-bd93-1b29a523e1d6"
         }
       ],
       "catalog": {
@@ -1807,7 +2016,8 @@
           "m≥5",
           "m=5"
         ]
-      }
+      },
+      "id": "a3645345-3ec6-48a0-ac6f-f402a6487be9"
     },
     {
       "text": "Graficul f(x)=(m−5)x+1 conține A(2; -9). Care sunt m și monotonia?",
@@ -1818,19 +2028,23 @@
       "options": [
         {
           "text": "m=0; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "861a46ee-8fbf-45a6-87c7-89c0cae2efc1"
         },
         {
           "text": "m=5; constantă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f28eeee4-8141-4d46-a528-af7bd4356d8b"
         },
         {
           "text": "m=0; strict descrescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3ae6b929-c4fa-4fa9-8fb5-53140461c852"
         },
         {
           "text": "m=10; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eea146b1-441e-4f40-b54e-75c3dd5ca472"
         }
       ],
       "catalog": {
@@ -1850,7 +2064,8 @@
           "m=0; strict descrescătoare.",
           "m=10; strict crescătoare."
         ]
-      }
+      },
+      "id": "a6ca72a8-274e-4ab3-8432-b6e84e645c32"
     },
     {
       "text": "Fie f(x)=mx+5. Graficul conține A(m; 41), iar f este strict descrescătoare. Determinați m.",
@@ -1861,19 +2076,23 @@
       "options": [
         {
           "text": "-7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e436b7fc-4978-4b9a-80b4-9b8323e3021b"
         },
         {
           "text": "-5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6ec235b9-c743-4621-85b3-258962f54321"
         },
         {
           "text": "-4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f3aa1600-f462-41a6-a0da-e956e31cd737"
         },
         {
           "text": "-6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b0d31f93-dc86-405c-be09-b69999cf831d"
         }
       ],
       "catalog": {
@@ -1893,7 +2112,8 @@
           "-4",
           "-6"
         ]
-      }
+      },
+      "id": "3420307e-77f4-4c4a-8296-138c44e44ec9"
     },
     {
       "text": "Pentru m real, studiați monotonia lui f(x)=((m−5)²+1)x−6.",
@@ -1904,19 +2124,23 @@
       "options": [
         {
           "text": "Strict crescătoare pentru orice m∈ℝ.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "420317b9-1c71-4b0d-adde-70d6f69a430b"
         },
         {
           "text": "Strict descrescătoare pentru orice m∈ℝ.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dbc68c66-a53e-41bc-98a9-888869af16d1"
         },
         {
           "text": "Constantă pentru m=5.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "05ca812e-b948-4311-8976-34cc1c6c1c67"
         },
         {
           "text": "Strict crescătoare numai pentru m>5.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a97f7df8-a1a4-43bd-9dd3-68f2861afc82"
         }
       ],
       "catalog": {
@@ -1936,7 +2160,8 @@
           "Constantă pentru m=5.",
           "Strict crescătoare numai pentru m>5."
         ]
-      }
+      },
+      "id": "833c56da-ff0f-43f4-9cb0-cfa1d41809a0"
     },
     {
       "text": "Fie f(x)=−x pentru x<0, respectiv f(x)=−2x+m−5 pentru x≥0. Pentru ce m este f strict descrescătoare pe ℝ?",
@@ -1947,19 +2172,23 @@
       "options": [
         {
           "text": "m<5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f61a0285-87db-4fce-b82c-f0f0e7879add"
         },
         {
           "text": "m≤5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "292fcd04-7c6b-41fc-881c-37f1d3511d78"
         },
         {
           "text": "m≥5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fc85cf5e-74ec-49ac-abed-cffd6b44fbf4"
         },
         {
           "text": "m>5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "115d9b2a-5327-4303-9145-9f0d7a8adfe5"
         }
       ],
       "catalog": {
@@ -1979,7 +2208,8 @@
           "m≥5",
           "m>5"
         ]
-      }
+      },
+      "id": "0df47590-3162-41ec-8eac-5995e5630453"
     },
     {
       "text": "Câte funcții f(x)=ax+b cu a,b∈ℤ sunt strict descrescătoare, satisfac f(2)=5 și 0≤b≤11?",
@@ -1990,19 +2220,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "284515e5-0b03-4bbb-8026-823b4a6cd1b4"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "87e92ab7-1ed6-43b4-b80a-5e56205100c9"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d2e45edf-9e7f-404f-9b80-acf9effee9b2"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d3833312-f2c5-44e6-901a-9cc823fc64b6"
         }
       ],
       "catalog": {
@@ -2022,7 +2256,8 @@
           "3",
           "5"
         ]
-      }
+      },
+      "id": "4d305574-835e-4ef9-920f-66f95c2029f5"
     },
     {
       "text": "Pentru ce m funcția f(x)=5x+(m−5)[x], unde [x]=⌊x⌋, este strict crescătoare pe ℝ?",
@@ -2033,19 +2268,23 @@
       "options": [
         {
           "text": "m>5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f1eb3e73-ada4-48c4-ab09-ed8361e3acda"
         },
         {
           "text": "m≤5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3a845421-52d4-46ff-a144-1714ecbb2e89"
         },
         {
           "text": "m<5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9c1efeb-538a-429f-9edc-187d6ba3884d"
         },
         {
           "text": "m≥5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5c177f48-f4d8-4203-ab8f-0a8891f7040f"
         }
       ],
       "catalog": {
@@ -2065,7 +2304,8 @@
           "m<5",
           "m≥5"
         ]
-      }
+      },
+      "id": "fe9453ba-fc47-44e2-ae36-2dc4f55991c1"
     },
     {
       "text": "Fie f(x)=−5x+1 și g(x)=6x−1. Care sunt, în ordine, monotoniile lui f∘f, f∘g, g∘f, g∘g?",
@@ -2076,19 +2316,23 @@
       "options": [
         {
           "text": "Crescătoare, descrescătoare, descrescătoare, crescătoare (toate strict).",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c826af53-f2d8-4549-86af-5287c400e094"
         },
         {
           "text": "Descrescătoare, crescătoare, crescătoare, descrescătoare (toate strict).",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f32327c-de26-4d6c-a7c2-4decc9546a6c"
         },
         {
           "text": "Toate sunt strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "492e0bde-8b8b-4d11-9339-f3143e04d7f3"
         },
         {
           "text": "Toate sunt strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "33cf56bf-b5b3-4196-a9a7-76f9161b5ab4"
         }
       ],
       "catalog": {
@@ -2108,7 +2352,8 @@
           "Toate sunt strict crescătoare.",
           "Toate sunt strict descrescătoare."
         ]
-      }
+      },
+      "id": "113828d1-705a-496d-9b49-723e4b0e78ac"
     },
     {
       "text": "Fie f(x)=6x pentru x∈ℚ și f(x)=−6x pentru x∉ℚ. Care este f(f(x)) și monotonia sa pe ℝ?",
@@ -2119,19 +2364,23 @@
       "options": [
         {
           "text": "f(f(x))=−36x; strict descrescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8dfa1937-6f4b-4610-bd18-315bdc7215b0"
         },
         {
           "text": "f(f(x))=36x; strict crescătoare.",
-          "is_correct": true
+          "is_correct": true,
+          "id": "73525782-bbb7-4029-b099-452d6c3f722e"
         },
         {
           "text": "f(f(x))=6x; strict crescătoare.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8685ec39-da3b-4f8c-9470-25cd3d1f237b"
         },
         {
           "text": "f(f(x)) nu este monotonă.",
-          "is_correct": false
+          "is_correct": false,
+          "id": "294c4b74-2ae2-4cc0-a0f4-0a39085cb08d"
         }
       ],
       "catalog": {
@@ -2151,7 +2400,9 @@
           "f(f(x))=6x; strict crescătoare.",
           "f(f(x)) nu este monotonă."
         ]
-      }
+      },
+      "id": "08231c5a-28b7-4c48-8acc-d5df19cda801"
     }
-  ]
+  ],
+  "id": "67b20a0b-86ad-4bdf-94d8-d90955baa791"
 }

@@ -12,19 +12,23 @@
       "options": [
         {
           "text": "{(-1, -1); (0, 1); (2, 5)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9e134a75-2193-4fce-bdeb-b23ea50dd6e3"
         },
         {
           "text": "{(-1, -1); (1, 0); (5, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "42a62236-efb9-4d23-8fc7-2c2858de3bc1"
         },
         {
           "text": "{(-1, -2); (0, 0); (2, 4)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "69e59bdd-584b-424b-9dc7-3294decda973"
         },
         {
           "text": "{(0, 1); (1, 3); (2, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e0c5b9e7-9529-4640-b85a-95fab6817fd2"
         }
       ],
       "catalog": {
@@ -33,7 +37,8 @@
         "type_name": "Graficul ca mulțime de perechi",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "50bf913b-0d6a-402b-9ad5-809dab369d6e"
     },
     {
       "text": "Graficul unei funcții este G={(1, 1); (2, 1); (3, 3)}. Care sunt domeniul D și cel mai mic codomeniu posibil C?",
@@ -44,19 +49,23 @@
       "options": [
         {
           "text": "D={1;3}, C={1;2;3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "32c75a05-a8c0-4e31-9d02-65a77fe18676"
         },
         {
           "text": "D={1;2;3}, C={1;3}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f0ace913-ab62-42b8-8f9b-5b2fa1e8eb42"
         },
         {
           "text": "D={1;2;3}, C={1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "50bb4ecd-0b35-4540-b79f-0893b515464b"
         },
         {
           "text": "D={1;2}, C={1;3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "65fd5683-31b3-4501-8939-b3e04a4075d3"
         }
       ],
       "catalog": {
@@ -65,7 +74,8 @@
         "type_name": "Reconstrucția funcției din grafic finit",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "691be208-b947-4e0e-a360-7dcbf2097ef9"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=2x+1. Pentru ce m punctul (m, 7) aparține lui G_f?",
@@ -76,19 +86,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8e1041f3-3eb3-4a54-8fe4-a433c31682d7"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c1a8f031-899d-46a1-ae7e-93cf09197fe3"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8ebce767-6b7a-4af7-be06-c07441502f7f"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "58e4e5cd-da48-44a0-9102-bd939726b9d1"
         }
       ],
       "catalog": {
@@ -97,7 +111,8 @@
         "type_name": "Apartenența unui punct la grafic",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "30f8b1f8-d1eb-465e-b42d-f585e0bb11ce"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=x²+1. Care este graficul restricției lui f la A={1;3;5}?",
@@ -108,19 +123,23 @@
       "options": [
         {
           "text": "{(1, 2); (3, 4); (5, 6)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "830b6c7e-8012-4e9e-81c0-d7f61be5bfbd"
         },
         {
           "text": "{(0, 1); (1, 2); (2, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "222fb2a9-3751-4880-8222-86ba939b7d23"
         },
         {
           "text": "{(2, 1); (10, 3); (26, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "60290c11-a99a-4215-81f4-edc6f1169de8"
         },
         {
           "text": "{(1, 2); (3, 10); (5, 26)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "956415de-2d38-427f-8cf9-d8d767434b8d"
         }
       ],
       "catalog": {
@@ -129,7 +148,8 @@
         "type_name": "Restricția unei funcții",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "277689ca-6f93-4ff5-95bf-436300c5d2d7"
     },
     {
       "text": "Fie f:[0,1]→ℝ, f(x)=x+1. Care funcție g:ℝ→ℝ este o prelungire a lui f?",
@@ -140,19 +160,23 @@
       "options": [
         {
           "text": "\\(g(x)=\\begin{cases}x+1,&x\\ge0\\\\x^2,&x<0\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cfc0b1e9-0c34-42d8-a81f-0cf752b4a410"
         },
         {
           "text": "g(x)=x+2 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5606cc46-4fd5-447f-87d6-83bdc2b56979"
         },
         {
           "text": "g(x)=−x+1 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "96e9e0c4-813a-4c49-b983-1d16afc2779b"
         },
         {
           "text": "g(x)=x+1 dacă x<0 și g(x)=x+2 dacă x≥0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "86018b4c-c038-4e7f-9a17-e6b4d901779c"
         }
       ],
       "catalog": {
@@ -161,7 +185,8 @@
         "type_name": "Extensia unei funcții",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6d92bca0-1b1d-48ed-bfb4-ef1e78ca00a0"
     },
     {
       "text": "Fie f:{−1;0;2}→ℝ, f(x)=3x+2. Care este graficul G_f?",
@@ -172,19 +197,23 @@
       "options": [
         {
           "text": "{(-1, -1); (2, 0); (8, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9bd2784-7adc-4317-9b75-8bc31257cb0d"
         },
         {
           "text": "{(-1, -1); (0, 2); (2, 8)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e5b08b6d-2cd3-4d0a-8f47-e9246a27e85a"
         },
         {
           "text": "{(-1, -3); (0, 0); (2, 6)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3a79c0ee-8db8-436a-8c4a-bf28776ff202"
         },
         {
           "text": "{(0, 2); (1, 5); (2, 8)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "49360132-9061-4fd0-ad80-05320a9e3677"
         }
       ],
       "catalog": {
@@ -193,7 +222,8 @@
         "type_name": "Graficul ca mulțime de perechi",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0d087f21-4d5a-489f-997f-0be0d88f2503"
     },
     {
       "text": "Graficul unei funcții este G={(1, 2); (2, 2); (3, 4)}. Care sunt domeniul D și cel mai mic codomeniu posibil C?",
@@ -204,19 +234,23 @@
       "options": [
         {
           "text": "D={2;4}, C={1;2;3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f4c6b7e-63dd-40a6-a902-06b9ddb78ded"
         },
         {
           "text": "D={1;2;3}, C={2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "43df7d6c-a2ee-467c-8cbf-6c6def36b41d"
         },
         {
           "text": "D={1;2;3}, C={2;4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "19dc5f7f-0394-41dc-a99a-b8ea7782eff7"
         },
         {
           "text": "D={1;2}, C={2;4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eb33592b-2636-4612-bdbb-6e66a4d7990f"
         }
       ],
       "catalog": {
@@ -225,7 +259,8 @@
         "type_name": "Reconstrucția funcției din grafic finit",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "1b88bd9b-84cc-4ef0-bc18-6d75a8d8d656"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=3x+2. Pentru ce m punctul (m, 14) aparține lui G_f?",
@@ -236,19 +271,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ef0f01fb-a3b0-4188-b659-9a16a37701e8"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "41983fc9-391c-4851-85f2-59457cfbf5f5"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f583fc97-0157-4962-b177-7f786484561d"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5d2be713-d505-4cb3-8f26-030e661fdcce"
         }
       ],
       "catalog": {
@@ -257,7 +296,8 @@
         "type_name": "Apartenența unui punct la grafic",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3aeb9591-05f4-4eb5-97db-0d4a290c73f7"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=x²+2. Care este graficul restricției lui f la A={1;3;5}?",
@@ -268,19 +308,23 @@
       "options": [
         {
           "text": "{(1, 3); (3, 11); (5, 27)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a334fae2-6abb-4d07-8f20-902747229b1c"
         },
         {
           "text": "{(1, 3); (3, 5); (5, 7)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4a189921-dda3-4c5e-a2e0-1d461e7170cb"
         },
         {
           "text": "{(0, 2); (1, 3); (2, 6)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "de6f0f49-7bd9-492c-8276-f35a9a6690ad"
         },
         {
           "text": "{(3, 1); (11, 3); (27, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e79bef70-5c62-452d-852b-87515b2cdacd"
         }
       ],
       "catalog": {
@@ -289,7 +333,8 @@
         "type_name": "Restricția unei funcții",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2b4ba94a-07ee-4a8d-b3a7-39d30bf2c2b2"
     },
     {
       "text": "Fie f:[0,2]→ℝ, f(x)=x+2. Care funcție g:ℝ→ℝ este o prelungire a lui f?",
@@ -300,19 +345,23 @@
       "options": [
         {
           "text": "g(x)=x+3 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "97b04f3f-2ef3-4d87-8b2d-2b3f6caafacb"
         },
         {
           "text": "\\(g(x)=\\begin{cases}x+2,&x\\ge0\\\\x^2,&x<0\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cff76b66-477b-4697-82ed-033b92098dad"
         },
         {
           "text": "g(x)=−x+2 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3945add9-1a36-42a9-b28a-767e45d82d1a"
         },
         {
           "text": "g(x)=x+2 dacă x<0 și g(x)=x+3 dacă x≥0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "46d6ba85-3608-4b1b-aca6-9b4e2a234f90"
         }
       ],
       "catalog": {
@@ -321,7 +370,8 @@
         "type_name": "Extensia unei funcții",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8f514094-424a-4a1a-aabf-0bf0dfe3afd2"
     },
     {
       "text": "Fie f:{−1;0;2}→ℝ, f(x)=4x+3. Care este graficul G_f?",
@@ -332,19 +382,23 @@
       "options": [
         {
           "text": "{(-1, -1); (3, 0); (11, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ac40b328-6716-44fe-b049-e07d43425b2d"
         },
         {
           "text": "{(-1, -4); (0, 0); (2, 8)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "74d9d4e1-82fe-495c-8164-139cde874860"
         },
         {
           "text": "{(-1, -1); (0, 3); (2, 11)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "51c920a7-3002-4e71-a148-231e1ceff83f"
         },
         {
           "text": "{(0, 3); (1, 7); (2, 11)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "938fe318-0d7f-4f2e-bf14-bf78fc4591a2"
         }
       ],
       "catalog": {
@@ -353,7 +407,8 @@
         "type_name": "Graficul ca mulțime de perechi",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "814ffa3e-ef37-4829-962b-f6782a5c0fa6"
     },
     {
       "text": "Graficul unei funcții este G={(1, 3); (2, 3); (3, 5)}. Care sunt domeniul D și cel mai mic codomeniu posibil C?",
@@ -364,19 +419,23 @@
       "options": [
         {
           "text": "D={3;5}, C={1;2;3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "93e8e7d0-05ab-4981-9a60-b1c3045a5cf3"
         },
         {
           "text": "D={1;2;3}, C={3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "676f05ac-0472-43b3-8b82-b5427328f097"
         },
         {
           "text": "D={1;2}, C={3;5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c09c55d2-2a15-410a-a315-14cf9bab904d"
         },
         {
           "text": "D={1;2;3}, C={3;5}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "981c798b-5dc5-4e0d-ba64-6bc1cd347a64"
         }
       ],
       "catalog": {
@@ -385,7 +444,8 @@
         "type_name": "Reconstrucția funcției din grafic finit",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "dad48794-83b2-4930-b453-09bde11cfd5b"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=4x+3. Pentru ce m punctul (m, 23) aparține lui G_f?",
@@ -396,19 +456,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ca00d8d3-f60c-4110-80f5-7f6c387dd436"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "76afaba2-3a06-43b2-990c-2381221f8fb8"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "20b1beef-fdef-40b8-8d0f-6ab4014a72e4"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d9e93cb1-2c9a-4af8-be6e-2ae823612c27"
         }
       ],
       "catalog": {
@@ -417,7 +481,8 @@
         "type_name": "Apartenența unui punct la grafic",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b449e63e-9f0c-4fdf-bbb7-d77185656520"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=x²+3. Care este graficul restricției lui f la A={1;3;5}?",
@@ -428,19 +493,23 @@
       "options": [
         {
           "text": "{(1, 4); (3, 6); (5, 8)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "374bd056-81ee-40f8-8db7-b60081520a63"
         },
         {
           "text": "{(1, 4); (3, 12); (5, 28)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0f6752de-b3d8-46e8-a7c2-e7651aa89617"
         },
         {
           "text": "{(0, 3); (1, 4); (2, 7)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2e356649-bdd0-4386-a232-f99f4855fc92"
         },
         {
           "text": "{(4, 1); (12, 3); (28, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "94089cc7-fe51-475d-afee-abc95adac373"
         }
       ],
       "catalog": {
@@ -449,7 +518,8 @@
         "type_name": "Restricția unei funcții",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0e6caa43-4593-46f8-b466-e4ad1a44e004"
     },
     {
       "text": "Fie f:[0,3]→ℝ, f(x)=x+3. Care funcție g:ℝ→ℝ este o prelungire a lui f?",
@@ -460,19 +530,23 @@
       "options": [
         {
           "text": "g(x)=x+4 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b3e76e19-82d5-4986-b45e-9138e4262f0b"
         },
         {
           "text": "g(x)=−x+3 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3e89e983-1da6-416b-94ad-ae87b102ded6"
         },
         {
           "text": "\\(g(x)=\\begin{cases}x+3,&x\\ge0\\\\x^2,&x<0\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "de583852-a8d4-4212-a487-e0fd3956fa01"
         },
         {
           "text": "g(x)=x+3 dacă x<0 și g(x)=x+4 dacă x≥0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eb00db28-6650-4064-99d3-b7f82fa4b2b2"
         }
       ],
       "catalog": {
@@ -481,7 +555,8 @@
         "type_name": "Extensia unei funcții",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f7ddafab-97af-4f91-936e-563e978a9e11"
     },
     {
       "text": "Fie f:{−1;0;2}→ℝ, f(x)=5x+4. Care este graficul G_f?",
@@ -492,19 +567,23 @@
       "options": [
         {
           "text": "{(-1, -1); (4, 0); (14, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5aff2a9b-22d7-4d21-b138-9c3d11a99053"
         },
         {
           "text": "{(-1, -5); (0, 0); (2, 10)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fa8b305b-f321-450d-a7d6-04a6a463eed1"
         },
         {
           "text": "{(0, 4); (1, 9); (2, 14)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "caf66122-b84d-4e4b-a856-5e19394d51b4"
         },
         {
           "text": "{(-1, -1); (0, 4); (2, 14)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dd6156d1-f60a-4059-9386-b2111fefb6e2"
         }
       ],
       "catalog": {
@@ -513,7 +592,8 @@
         "type_name": "Graficul ca mulțime de perechi",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d9bcd3ff-083e-48d0-a0bb-32c5d7cf3ba8"
     },
     {
       "text": "Graficul unei funcții este G={(1, 4); (2, 4); (3, 6)}. Care sunt domeniul D și cel mai mic codomeniu posibil C?",
@@ -524,19 +604,23 @@
       "options": [
         {
           "text": "D={1;2;3}, C={4;6}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "22d524bc-2572-4a04-9d38-37518d0e1314"
         },
         {
           "text": "D={4;6}, C={1;2;3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5d62b4d2-2fb5-44a1-bb99-4ef3f20083f6"
         },
         {
           "text": "D={1;2;3}, C={4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c126c5b6-8ba0-49c9-b3c3-f712ef247bfd"
         },
         {
           "text": "D={1;2}, C={4;6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1bce4802-f685-4042-ba40-018e7301c52e"
         }
       ],
       "catalog": {
@@ -545,7 +629,8 @@
         "type_name": "Reconstrucția funcției din grafic finit",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8e7ff05d-5bf5-40fa-b621-e19cafe00fb5"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=5x+4. Pentru ce m punctul (m, 34) aparține lui G_f?",
@@ -556,19 +641,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6f89bfa6-e9da-4675-b760-60a7e7869d43"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f7c43f22-1939-430b-9ce0-46908f859527"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0b5cbd91-6342-4a73-a5f7-aa0be8ffe833"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c8bbdfc8-eb56-49bc-8d6a-359a6c22113f"
         }
       ],
       "catalog": {
@@ -577,7 +666,8 @@
         "type_name": "Apartenența unui punct la grafic",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "07d10079-84c8-4ece-81c1-b470cfc8f267"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=x²+4. Care este graficul restricției lui f la A={1;3;5}?",
@@ -588,19 +678,23 @@
       "options": [
         {
           "text": "{(1, 5); (3, 7); (5, 9)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "86fc0272-f953-4467-b511-49c9bb006382"
         },
         {
           "text": "{(0, 4); (1, 5); (2, 8)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "241e4f82-f469-4933-a591-e7cacb994472"
         },
         {
           "text": "{(1, 5); (3, 13); (5, 29)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6c3602d1-98ff-45a6-95c9-68d03296214b"
         },
         {
           "text": "{(5, 1); (13, 3); (29, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9dc9023f-1fc2-4524-9831-9211c51cf562"
         }
       ],
       "catalog": {
@@ -609,7 +703,8 @@
         "type_name": "Restricția unei funcții",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "617a3b81-77f4-4a31-ba1a-870f363fcb88"
     },
     {
       "text": "Fie f:[0,4]→ℝ, f(x)=x+4. Care funcție g:ℝ→ℝ este o prelungire a lui f?",
@@ -620,19 +715,23 @@
       "options": [
         {
           "text": "g(x)=x+5 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ace6f3fe-a2d5-4bd6-90f8-6fb558a17452"
         },
         {
           "text": "g(x)=−x+4 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "629269a7-9cd5-49bf-a171-59530e55b9e6"
         },
         {
           "text": "g(x)=x+4 dacă x<0 și g(x)=x+5 dacă x≥0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6d232991-5897-4857-b0b6-8e9a7cfb00d0"
         },
         {
           "text": "\\(g(x)=\\begin{cases}x+4,&x\\ge0\\\\x^2,&x<0\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d061cbb5-d088-430e-b0f7-f9673444a367"
         }
       ],
       "catalog": {
@@ -641,7 +740,8 @@
         "type_name": "Extensia unei funcții",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c49fb92b-95db-45f3-8bcc-db9fe9a5c094"
     },
     {
       "text": "Fie f:{−1;0;2}→ℝ, f(x)=6x+5. Care este graficul G_f?",
@@ -652,19 +752,23 @@
       "options": [
         {
           "text": "{(-1, -1); (0, 5); (2, 17)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dac39c51-6dbb-4974-83c7-bf534e77e16b"
         },
         {
           "text": "{(-1, -1); (5, 0); (17, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "52efd2f4-4923-48a3-a536-e71c3b7015dc"
         },
         {
           "text": "{(-1, -6); (0, 0); (2, 12)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6fb5b9ad-80a3-4389-bfec-11dedd6944a0"
         },
         {
           "text": "{(0, 5); (1, 11); (2, 17)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0d7b9fe0-56c3-4895-b4bb-7799f69a2365"
         }
       ],
       "catalog": {
@@ -673,7 +777,8 @@
         "type_name": "Graficul ca mulțime de perechi",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3249da48-bf93-4a4b-8418-61163df982e1"
     },
     {
       "text": "Graficul unei funcții este G={(1, 5); (2, 5); (3, 7)}. Care sunt domeniul D și cel mai mic codomeniu posibil C?",
@@ -684,19 +789,23 @@
       "options": [
         {
           "text": "D={5;7}, C={1;2;3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "29f301fa-c443-4808-accc-226f96c3063f"
         },
         {
           "text": "D={1;2;3}, C={5;7}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c37d5b38-6886-4e8f-a147-b5ff2c0cf659"
         },
         {
           "text": "D={1;2;3}, C={5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3a24ac06-289d-4c56-aeb8-e9307791df76"
         },
         {
           "text": "D={1;2}, C={5;7}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7dcb363a-57b6-4b3b-9ba7-7153afdfdcbc"
         }
       ],
       "catalog": {
@@ -705,7 +814,8 @@
         "type_name": "Reconstrucția funcției din grafic finit",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "68f9d7d6-272b-43a7-8976-e86ab2d102c8"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=6x+5. Pentru ce m punctul (m, 47) aparține lui G_f?",
@@ -716,19 +826,23 @@
       "options": [
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "55e0a98c-7590-42d3-b716-b42c71633158"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "84f01029-63eb-49f6-87d8-2d8e5228ca04"
         },
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "452d1169-2967-40c9-be09-5d24f8d4126a"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f3a16831-b1f3-401e-989c-5770a76292b7"
         }
       ],
       "catalog": {
@@ -737,7 +851,8 @@
         "type_name": "Apartenența unui punct la grafic",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5778317b-b47c-4254-ac99-45f191bdb59c"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=x²+5. Care este graficul restricției lui f la A={1;3;5}?",
@@ -748,19 +863,23 @@
       "options": [
         {
           "text": "{(1, 6); (3, 8); (5, 10)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7bf11530-4fe6-42ea-b74f-80e7f848bed9"
         },
         {
           "text": "{(0, 5); (1, 6); (2, 9)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f416f8a9-19b2-4af7-9974-9c2f9478d16b"
         },
         {
           "text": "{(6, 1); (14, 3); (30, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9f46f8f-465b-4295-bfd6-8b84eef8f7fa"
         },
         {
           "text": "{(1, 6); (3, 14); (5, 30)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e53236e1-40bd-4d0f-b05f-5eac43f5e2c5"
         }
       ],
       "catalog": {
@@ -769,7 +888,8 @@
         "type_name": "Restricția unei funcții",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e6cf480b-9d70-4f29-8f26-53a9964c7075"
     },
     {
       "text": "Fie f:[0,5]→ℝ, f(x)=x+5. Care funcție g:ℝ→ℝ este o prelungire a lui f?",
@@ -780,19 +900,23 @@
       "options": [
         {
           "text": "\\(g(x)=\\begin{cases}x+5,&x\\ge0\\\\x^2,&x<0\\end{cases}\\)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b2813dba-02d1-4aa9-8a65-36e66f274de5"
         },
         {
           "text": "g(x)=x+6 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e6f9361e-94b4-4a30-8641-55db53c199fd"
         },
         {
           "text": "g(x)=−x+5 pentru orice x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "67c0fb88-1293-4a15-822d-874ff83c223e"
         },
         {
           "text": "g(x)=x+5 dacă x<0 și g(x)=x+6 dacă x≥0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f2e7488-c918-4c1f-8dab-47cb0c163996"
         }
       ],
       "catalog": {
@@ -801,7 +925,8 @@
         "type_name": "Extensia unei funcții",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6ab928b9-d8d6-4058-96ae-9a3c644ea141"
     },
     {
       "text": "Fie f:[−1,3)→ℝ, f(x)=2. Care este graficul său?",
@@ -812,19 +937,23 @@
       "options": [
         {
           "text": "Segment orizontal y=2, −1≤x<3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ec5f7a6a-582c-40e3-a0e9-f273158c26dc"
         },
         {
           "text": "Dreapta orizontală y=2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d6f7c26d-798c-4651-84f6-cf2a1a1daa11"
         },
         {
           "text": "Segment vertical x=2, −1≤y<3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb5bb361-545e-4c03-a4be-68b9a90730f1"
         },
         {
           "text": "Segment orizontal y=2, −1<x≤3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4e34360e-2f50-433e-aeb4-f4af16af6b68"
         }
       ],
       "catalog": {
@@ -833,7 +962,8 @@
         "type_name": "Grafic de funcție constantă",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "520411fc-8971-43e4-afcc-a6ed600b67eb"
     },
     {
       "text": "Funcția f:ℝ→ℝ este definită prin \\(f(x)=\\begin{cases}-1,&x<0\\\\2,&0\\le x<2\\\\0,&x\\ge2\\end{cases}\\). Care mulțime reprezintă graficul ei?",
@@ -844,19 +974,23 @@
       "options": [
         {
           "text": "{(x,−1) | x≤0} ∪ {(x,2) | 0<x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8e25ae8a-7bb2-4a9a-a9f9-c9a12ba600bc"
         },
         {
           "text": "{(x,−1) | x<0} ∪ {(x,2) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "54fd180f-e825-429b-9898-6239d18e2642"
         },
         {
           "text": "{(x,−1) | x<0} ∪ {(x,2) | 0≤x≤2} ∪ {(x,0) | x>2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6bd6ff1d-ab54-4f42-94d3-a5a817fd326f"
         },
         {
           "text": "{(x,1) | x<0} ∪ {(x,2) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c1498af1-1285-40da-a0e8-e79a0107c800"
         }
       ],
       "catalog": {
@@ -865,7 +999,8 @@
         "type_name": "Grafic constant pe ramuri",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7f280223-889c-48b8-84fb-fd427388f277"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−2x+6. Care sunt intersecțiile graficului cu Ox, respectiv Oy?",
@@ -876,19 +1011,23 @@
       "options": [
         {
           "text": "(0, 3), (6, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "db3fefe1-6171-4ea6-a7b4-2ee040d33ae1"
         },
         {
           "text": "(-3, 0), (0, 6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d8f4ed3-7cae-4d27-8761-4235ccb1712c"
         },
         {
           "text": "(3, 0), (0, 6)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7e4fcdf9-96fb-47ea-a797-584f9516fcba"
         },
         {
           "text": "(3, 0), (0, -6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fbe15578-dbc3-4068-8fcb-c1b0dce28f4a"
         }
       ],
       "catalog": {
@@ -897,7 +1036,8 @@
         "type_name": "Intersecții cu axele",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e560bcfb-6e79-4a44-a90c-21093e97ad33"
     },
     {
       "text": "Graficul funcției afine f:ℝ→ℝ intersectează Ox în (3,0) și Oy în (0,6). Aflați (a;b) pentru f(x)=ax+b.",
@@ -908,19 +1048,23 @@
       "options": [
         {
           "text": "(2;6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "32e1ab03-a74c-4288-a234-f79f49da4d3e"
         },
         {
           "text": "(-2;-6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "071c96cf-0357-433f-af7d-b73b3763056f"
         },
         {
           "text": "(-3;6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f5d33f28-5d18-4e19-9331-ff2e22eca1f5"
         },
         {
           "text": "(-2;6)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1dfc890b-f589-4694-beb7-353c1cf8860d"
         }
       ],
       "catalog": {
@@ -929,7 +1073,8 @@
         "type_name": "Funcție afină din interceptări",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "089e7ee8-6cdb-415f-9ad9-5d978ca9debc"
     },
     {
       "text": "Fie f_m:ℝ→ℝ, f_m(x)=(m−1)x+2. Graficul trece prin (0,2) și intersectează Ox în (−1,0). Aflați m.",
@@ -940,19 +1085,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fe9a2ded-282f-435d-a9e4-eda6341928e2"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "211e773f-82de-4f9a-8439-174c253c8e19"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "83ff4657-1c77-4a00-891b-8d7829154fe9"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0faf112d-3193-434f-96e3-10838cb9d5a0"
         }
       ],
       "catalog": {
@@ -961,7 +1110,8 @@
         "type_name": "Funcție parametrizată din interceptări",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "916261ba-9e7a-4eb4-901b-ea6acc138eac"
     },
     {
       "text": "Pentru ce valori reale ale lui m graficul lui f_m(x)=(m−1)x²+2x+1, x∈ℝ, intersectează Ox în exact un punct?",
@@ -972,19 +1122,23 @@
       "options": [
         {
           "text": "{1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a4631f1-48c2-4ba2-a7b9-f851196c51e5"
         },
         {
           "text": "{1; 2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f7954839-91b7-4088-b4cd-96ce79bc0bc6"
         },
         {
           "text": "{2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9cacf232-41ff-4453-b51f-c976af079495"
         },
         {
           "text": "{0; 1}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "91e40b58-d10d-4aeb-b5f1-358db89361f1"
         }
       ],
       "catalog": {
@@ -993,7 +1147,8 @@
         "type_name": "Numărul intersecțiilor cu Ox",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "753cb682-b488-4e96-abe3-275fac15e8ee"
     },
     {
       "text": "Fie f:[−2,4)→ℝ, f(x)=3. Care este graficul său?",
@@ -1004,19 +1159,23 @@
       "options": [
         {
           "text": "Dreapta orizontală y=3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a656390e-ab58-4bde-9de9-765450e187de"
         },
         {
           "text": "Segment vertical x=3, −2≤y<4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "04603d58-0074-4606-8abd-fb240de8872f"
         },
         {
           "text": "Segment orizontal y=3, −2≤x<4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "24448acf-e283-4b3f-a3e8-81e0019aac40"
         },
         {
           "text": "Segment orizontal y=3, −2<x≤4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6d7a5ab0-388c-4a32-a47d-909ebd78daa1"
         }
       ],
       "catalog": {
@@ -1025,7 +1184,8 @@
         "type_name": "Grafic de funcție constantă",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "95b0107b-62d2-4fc4-9534-14c74c667a49"
     },
     {
       "text": "Funcția f:ℝ→ℝ este definită prin \\(f(x)=\\begin{cases}-2,&x<0\\\\3,&0\\le x<2\\\\0,&x\\ge2\\end{cases}\\). Care mulțime reprezintă graficul ei?",
@@ -1036,19 +1196,23 @@
       "options": [
         {
           "text": "{(x,−2) | x≤0} ∪ {(x,3) | 0<x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "056a134f-e71c-42db-8d76-eb1a3417e2e3"
         },
         {
           "text": "{(x,−2) | x<0} ∪ {(x,3) | 0≤x≤2} ∪ {(x,0) | x>2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1610e2b3-8803-468c-bd95-a1790495ef91"
         },
         {
           "text": "{(x,2) | x<0} ∪ {(x,3) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "756513f2-3bed-4f16-870f-a638c5654afc"
         },
         {
           "text": "{(x,−2) | x<0} ∪ {(x,3) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "06e0f760-2928-4a15-8fef-a4299a986fb4"
         }
       ],
       "catalog": {
@@ -1057,7 +1221,8 @@
         "type_name": "Grafic constant pe ramuri",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "849f8ea4-b63a-46df-9619-3dc385726c51"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−3x+12. Care sunt intersecțiile graficului cu Ox, respectiv Oy?",
@@ -1068,19 +1233,23 @@
       "options": [
         {
           "text": "(4, 0), (0, 12)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cd13ea9e-a8de-4215-8dcf-0cec4786d4c1"
         },
         {
           "text": "(0, 4), (12, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a0f60536-d617-4f6a-9ecd-89626f8e1760"
         },
         {
           "text": "(-4, 0), (0, 12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e95db107-abe0-42c8-9b9d-faa866c1d6ad"
         },
         {
           "text": "(4, 0), (0, -12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aad5a64d-e8a1-4b6b-88ad-5275cce8f711"
         }
       ],
       "catalog": {
@@ -1089,7 +1258,8 @@
         "type_name": "Intersecții cu axele",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a19411c4-12a5-40f1-85b5-efa6a3c39ec3"
     },
     {
       "text": "Graficul funcției afine f:ℝ→ℝ intersectează Ox în (4,0) și Oy în (0,12). Aflați (a;b) pentru f(x)=ax+b.",
@@ -1100,19 +1270,23 @@
       "options": [
         {
           "text": "(3;12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "36c337df-dff1-4af1-9aad-6a08e41500ae"
         },
         {
           "text": "(-3;12)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "be93fd64-9173-473c-b884-4c9f9c7809eb"
         },
         {
           "text": "(-3;-12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7cad4a69-941b-425d-a6d3-7edf490de6f2"
         },
         {
           "text": "(-4;12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0d9d9204-0721-446b-b09a-c604ab27ec3b"
         }
       ],
       "catalog": {
@@ -1121,7 +1295,8 @@
         "type_name": "Funcție afină din interceptări",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "bcb94d6f-2e44-4ada-8414-a20f0407bfdf"
     },
     {
       "text": "Fie f_m:ℝ→ℝ, f_m(x)=(m−1)x+3. Graficul trece prin (0,3) și intersectează Ox în (−1,0). Aflați m.",
@@ -1132,19 +1307,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "49701061-9d68-40d4-bdf8-18a1009cd3bf"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e2c91a74-abbf-458b-84e4-a9e18833595e"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3dd474fd-e91f-4e91-814a-eaecfd7c9e83"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "12f8367c-01fa-4b63-8084-d490765f33b7"
         }
       ],
       "catalog": {
@@ -1153,7 +1332,8 @@
         "type_name": "Funcție parametrizată din interceptări",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "db17a148-64b1-4ef1-98a8-a27ffbbce31b"
     },
     {
       "text": "Pentru ce valori reale ale lui m graficul lui f_m(x)=(m−2)x²+2x+1, x∈ℝ, intersectează Ox în exact un punct?",
@@ -1164,19 +1344,23 @@
       "options": [
         {
           "text": "{2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "016b016e-6268-4311-b902-300b6beab36d"
         },
         {
           "text": "{3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "af7c928f-6f27-435b-ab72-e057777c38c6"
         },
         {
           "text": "{1; 2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ebfb1a98-31a4-4433-858f-0c7eb6bdd2dc"
         },
         {
           "text": "{2; 3}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dee66efb-7ed6-4331-ab50-1cff485c282c"
         }
       ],
       "catalog": {
@@ -1185,7 +1369,8 @@
         "type_name": "Numărul intersecțiilor cu Ox",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "9ffa98ca-db28-43d7-9572-2eca8b4e9dd8"
     },
     {
       "text": "Fie f:[−3,5)→ℝ, f(x)=4. Care este graficul său?",
@@ -1196,19 +1381,23 @@
       "options": [
         {
           "text": "Segment orizontal y=4, −3≤x<5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0d0bb240-b4fb-4475-90b7-7b770095257f"
         },
         {
           "text": "Dreapta orizontală y=4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e119d3ae-6114-4c60-bbfd-1eb8bee1ef61"
         },
         {
           "text": "Segment vertical x=4, −3≤y<5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f8755eea-f32b-4d9c-ab77-43768b5514e8"
         },
         {
           "text": "Segment orizontal y=4, −3<x≤5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5d9586a7-80ef-4dcf-a900-a89ddf65a035"
         }
       ],
       "catalog": {
@@ -1217,7 +1406,8 @@
         "type_name": "Grafic de funcție constantă",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "aa9385ce-4b02-4109-bfe5-d24fc66bbc97"
     },
     {
       "text": "Funcția f:ℝ→ℝ este definită prin \\(f(x)=\\begin{cases}-3,&x<0\\\\4,&0\\le x<2\\\\0,&x\\ge2\\end{cases}\\). Care mulțime reprezintă graficul ei?",
@@ -1228,19 +1418,23 @@
       "options": [
         {
           "text": "{(x,−3) | x≤0} ∪ {(x,4) | 0<x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6e7e7bb0-3787-42c9-b793-557128f7ee04"
         },
         {
           "text": "{(x,−3) | x<0} ∪ {(x,4) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c457bae1-8d91-44ba-bf90-18eb5ae52570"
         },
         {
           "text": "{(x,−3) | x<0} ∪ {(x,4) | 0≤x≤2} ∪ {(x,0) | x>2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4e2916f1-ea4a-45f5-950d-0309afaece72"
         },
         {
           "text": "{(x,3) | x<0} ∪ {(x,4) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4d2c6e47-8ad9-4d95-8a34-06ad63e62af6"
         }
       ],
       "catalog": {
@@ -1249,7 +1443,8 @@
         "type_name": "Grafic constant pe ramuri",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fbe598e6-0570-4cb4-8de8-b10aee12334e"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−4x+20. Care sunt intersecțiile graficului cu Ox, respectiv Oy?",
@@ -1260,19 +1455,23 @@
       "options": [
         {
           "text": "(0, 5), (20, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5b7f4d88-92e5-40dc-9c93-d93883fae72e"
         },
         {
           "text": "(-5, 0), (0, 20)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cd064a05-9c50-4388-8494-9af1c77ebe76"
         },
         {
           "text": "(5, 0), (0, 20)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2a870553-1a0d-473b-b2fa-010ade293ae3"
         },
         {
           "text": "(5, 0), (0, -20)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7c13a8dd-817a-474b-8ebd-8c0294c5e0f3"
         }
       ],
       "catalog": {
@@ -1281,7 +1480,8 @@
         "type_name": "Intersecții cu axele",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "89eb31d2-ddf8-4200-8551-89c0194b02ce"
     },
     {
       "text": "Graficul funcției afine f:ℝ→ℝ intersectează Ox în (5,0) și Oy în (0,20). Aflați (a;b) pentru f(x)=ax+b.",
@@ -1292,19 +1492,23 @@
       "options": [
         {
           "text": "(4;20)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7ee2c583-c34e-49a8-ad14-2f3397c08aef"
         },
         {
           "text": "(-4;-20)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "98d69f5d-d630-4e19-b2dd-4fc6d9aa81f1"
         },
         {
           "text": "(-5;20)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "67e7d1e5-744a-4939-993c-ec0293b15edf"
         },
         {
           "text": "(-4;20)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e4bbe80f-6e75-4323-9cbe-c468d1c89817"
         }
       ],
       "catalog": {
@@ -1313,7 +1517,8 @@
         "type_name": "Funcție afină din interceptări",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a4cd4338-b958-4b80-9a59-df9ea92baa0e"
     },
     {
       "text": "Fie f_m:ℝ→ℝ, f_m(x)=(m−1)x+4. Graficul trece prin (0,4) și intersectează Ox în (−1,0). Aflați m.",
@@ -1324,19 +1529,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "372853c1-d8de-4522-8940-aa469c6663db"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf0dc600-be58-4c79-8048-44f88564c0ee"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7727ca15-0301-4e89-b4d0-6bc317014952"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "abbe3a9b-7ae0-4a72-8574-d2f2eb8ebd18"
         }
       ],
       "catalog": {
@@ -1345,7 +1554,8 @@
         "type_name": "Funcție parametrizată din interceptări",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c58e77cb-2441-4b1f-8605-4ac1c781340d"
     },
     {
       "text": "Pentru ce valori reale ale lui m graficul lui f_m(x)=(m−3)x²+2x+1, x∈ℝ, intersectează Ox în exact un punct?",
@@ -1356,19 +1566,23 @@
       "options": [
         {
           "text": "{3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "08d250fd-f098-48a8-81e6-2b6ca4c96ad9"
         },
         {
           "text": "{3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "013eb98f-976a-4278-a29a-67fd017efc06"
         },
         {
           "text": "{4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ff9abc60-1465-46d3-8f99-b0bc9ee4948c"
         },
         {
           "text": "{2; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5eefb898-6982-4e81-a7e8-de9787fb59b9"
         }
       ],
       "catalog": {
@@ -1377,7 +1591,8 @@
         "type_name": "Numărul intersecțiilor cu Ox",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "110263fb-289a-495a-a62d-b5070896c0c8"
     },
     {
       "text": "Fie f:[−4,6)→ℝ, f(x)=5. Care este graficul său?",
@@ -1388,19 +1603,23 @@
       "options": [
         {
           "text": "Dreapta orizontală y=5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d4b30bad-60ae-4b5e-a4da-3e3150a62b6e"
         },
         {
           "text": "Segment vertical x=5, −4≤y<6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1f40fe8c-1e6b-4e9c-b7d0-a44aba2aab39"
         },
         {
           "text": "Segment orizontal y=5, −4≤x<6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c73051b2-86af-4d83-8984-daecb4ea299f"
         },
         {
           "text": "Segment orizontal y=5, −4<x≤6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5917203f-ee07-4b27-9c2e-669a13a87e7f"
         }
       ],
       "catalog": {
@@ -1409,7 +1628,8 @@
         "type_name": "Grafic de funcție constantă",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e8853b67-a0f8-44e8-94e9-1808ec0d1827"
     },
     {
       "text": "Funcția f:ℝ→ℝ este definită prin \\(f(x)=\\begin{cases}-4,&x<0\\\\5,&0\\le x<2\\\\0,&x\\ge2\\end{cases}\\). Care mulțime reprezintă graficul ei?",
@@ -1420,19 +1640,23 @@
       "options": [
         {
           "text": "{(x,−4) | x≤0} ∪ {(x,5) | 0<x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "633e5db3-1bfd-458f-9ca2-1a1f69c8c424"
         },
         {
           "text": "{(x,−4) | x<0} ∪ {(x,5) | 0≤x≤2} ∪ {(x,0) | x>2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7fb6b05a-296b-4e48-87f6-b344510e767e"
         },
         {
           "text": "{(x,4) | x<0} ∪ {(x,5) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "339a9585-fa50-4510-816f-88559308aca9"
         },
         {
           "text": "{(x,−4) | x<0} ∪ {(x,5) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f19f96af-c44e-4659-b3e1-fcb98064c8ba"
         }
       ],
       "catalog": {
@@ -1441,7 +1665,8 @@
         "type_name": "Grafic constant pe ramuri",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "1324cb29-98a5-4168-8e78-51a28363f2f3"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−5x+30. Care sunt intersecțiile graficului cu Ox, respectiv Oy?",
@@ -1452,19 +1677,23 @@
       "options": [
         {
           "text": "(6, 0), (0, 30)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6228cdd5-1d1a-4a80-9596-3e888990b5a3"
         },
         {
           "text": "(0, 6), (30, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2c080c2e-2e90-43aa-811c-2cdb5cdf94ca"
         },
         {
           "text": "(-6, 0), (0, 30)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4e1885de-10a4-4525-bdcf-c8c0d2a9da52"
         },
         {
           "text": "(6, 0), (0, -30)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "669621c6-e386-4f7a-929a-76b11a0bfbbe"
         }
       ],
       "catalog": {
@@ -1473,7 +1702,8 @@
         "type_name": "Intersecții cu axele",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a3006e52-d89f-4d46-b45c-e09420e9a21b"
     },
     {
       "text": "Graficul funcției afine f:ℝ→ℝ intersectează Ox în (6,0) și Oy în (0,30). Aflați (a;b) pentru f(x)=ax+b.",
@@ -1484,19 +1714,23 @@
       "options": [
         {
           "text": "(5;30)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "97697934-0175-4e60-8b1a-dda3c3685c1f"
         },
         {
           "text": "(-5;30)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "869b8ca5-3661-4094-99f0-d48070fe629c"
         },
         {
           "text": "(-5;-30)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "73304146-0052-4696-a22d-85f34d16397a"
         },
         {
           "text": "(-6;30)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a79b873-fe87-42da-9db7-c4d57fd94e4c"
         }
       ],
       "catalog": {
@@ -1505,7 +1739,8 @@
         "type_name": "Funcție afină din interceptări",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "85a96a45-aba9-48a7-bb8c-af6a415787f9"
     },
     {
       "text": "Fie f_m:ℝ→ℝ, f_m(x)=(m−1)x+5. Graficul trece prin (0,5) și intersectează Ox în (−1,0). Aflați m.",
@@ -1516,19 +1751,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "915b1319-f2d6-4d7a-9c61-0fa046155139"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c335eea5-878d-4e8e-bca9-343d1e2806e1"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b03d2485-3984-44ae-9d77-8e1f758c9f6b"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d7d0a84-1799-46f9-ba7e-7eda868dee02"
         }
       ],
       "catalog": {
@@ -1537,7 +1776,8 @@
         "type_name": "Funcție parametrizată din interceptări",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "02b63fee-5a4f-4d56-b2f7-1bf46ab2be8f"
     },
     {
       "text": "Pentru ce valori reale ale lui m graficul lui f_m(x)=(m−4)x²+2x+1, x∈ℝ, intersectează Ox în exact un punct?",
@@ -1548,19 +1788,23 @@
       "options": [
         {
           "text": "{4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "064fdd92-125e-47a7-8bf2-8a58fe5b846a"
         },
         {
           "text": "{5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b2ad863c-7544-4e50-b82b-de18877ef6e3"
         },
         {
           "text": "{3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a544c396-9675-4234-89e2-fdcca03a3cbc"
         },
         {
           "text": "{4; 5}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "98cfacd1-1b5c-4cf1-bed7-5f5bb4ccded6"
         }
       ],
       "catalog": {
@@ -1569,7 +1813,8 @@
         "type_name": "Numărul intersecțiilor cu Ox",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6fab970e-780b-462d-8dee-5ab18a884f7c"
     },
     {
       "text": "Fie f:[−5,7)→ℝ, f(x)=6. Care este graficul său?",
@@ -1580,19 +1825,23 @@
       "options": [
         {
           "text": "Segment orizontal y=6, −5≤x<7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3154b847-e970-428e-a72a-3138375e02ce"
         },
         {
           "text": "Dreapta orizontală y=6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c0ad010-783a-4962-ab0e-99cb01598d3d"
         },
         {
           "text": "Segment vertical x=6, −5≤y<7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "99ff9883-1901-4354-8844-3ff762d2aeae"
         },
         {
           "text": "Segment orizontal y=6, −5<x≤7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "73d1cc81-ad8b-43c4-b94d-1aac26468adb"
         }
       ],
       "catalog": {
@@ -1601,7 +1850,8 @@
         "type_name": "Grafic de funcție constantă",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "057e20b1-9283-433c-a9b4-541356b9c3d1"
     },
     {
       "text": "Funcția f:ℝ→ℝ este definită prin \\(f(x)=\\begin{cases}-5,&x<0\\\\6,&0\\le x<2\\\\0,&x\\ge2\\end{cases}\\). Care mulțime reprezintă graficul ei?",
@@ -1612,19 +1862,23 @@
       "options": [
         {
           "text": "{(x,−5) | x≤0} ∪ {(x,6) | 0<x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2bbfc690-75fe-4e1a-9c4b-5facdeed96a8"
         },
         {
           "text": "{(x,−5) | x<0} ∪ {(x,6) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ec6415cf-f9e7-4018-9de9-668c2936d0e8"
         },
         {
           "text": "{(x,−5) | x<0} ∪ {(x,6) | 0≤x≤2} ∪ {(x,0) | x>2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "773e6b6f-c623-4621-9850-2e42b74533da"
         },
         {
           "text": "{(x,5) | x<0} ∪ {(x,6) | 0≤x<2} ∪ {(x,0) | x≥2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b23d88b7-0daa-4065-9ade-b6f596dc97eb"
         }
       ],
       "catalog": {
@@ -1633,7 +1887,8 @@
         "type_name": "Grafic constant pe ramuri",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8653217a-0938-4532-85bc-9d765b358ee6"
     },
     {
       "text": "Fie f:ℝ→ℝ, f(x)=−6x+42. Care sunt intersecțiile graficului cu Ox, respectiv Oy?",
@@ -1644,19 +1899,23 @@
       "options": [
         {
           "text": "(0, 7), (42, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c0ce28f0-da70-4160-bff7-3c8ca1429dc4"
         },
         {
           "text": "(-7, 0), (0, 42)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "204c687f-e3ea-4b9f-bb7f-2c1f53be5cd2"
         },
         {
           "text": "(7, 0), (0, 42)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b6239ca6-31ca-457b-b558-e44567ec65d5"
         },
         {
           "text": "(7, 0), (0, -42)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "00093cfc-66a5-42ac-bde0-c6e3d8c3730c"
         }
       ],
       "catalog": {
@@ -1665,7 +1924,8 @@
         "type_name": "Intersecții cu axele",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2d688a80-dccd-420d-b7a1-8c200a14a765"
     },
     {
       "text": "Graficul funcției afine f:ℝ→ℝ intersectează Ox în (7,0) și Oy în (0,42). Aflați (a;b) pentru f(x)=ax+b.",
@@ -1676,19 +1936,23 @@
       "options": [
         {
           "text": "(6;42)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e91da025-90a1-472b-9f52-f45c091a25d8"
         },
         {
           "text": "(-6;-42)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ea9901ca-0cdd-4f2b-b7bb-54cb65112888"
         },
         {
           "text": "(-7;42)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "afb28104-5b65-43aa-9ebe-700ab33c3529"
         },
         {
           "text": "(-6;42)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c53a582c-7443-45e2-8f35-1cdd2e6aaa9c"
         }
       ],
       "catalog": {
@@ -1697,7 +1961,8 @@
         "type_name": "Funcție afină din interceptări",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8f097fdc-3e46-424d-a9fe-ece68cbeddab"
     },
     {
       "text": "Fie f_m:ℝ→ℝ, f_m(x)=(m−1)x+6. Graficul trece prin (0,6) și intersectează Ox în (−1,0). Aflați m.",
@@ -1708,19 +1973,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f5584a73-3d34-4312-b4fc-1532d8bd6eaf"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "58582af2-352f-4167-b434-9a5450d7712c"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2932454c-d868-4e4d-a49d-de08db47c237"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bebc3b00-b2a2-4c1e-bfac-4e3f411a2042"
         }
       ],
       "catalog": {
@@ -1729,7 +1998,8 @@
         "type_name": "Funcție parametrizată din interceptări",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f966fee3-0b76-4b34-b985-35d31f28a792"
     },
     {
       "text": "Pentru ce valori reale ale lui m graficul lui f_m(x)=(m−5)x²+2x+1, x∈ℝ, intersectează Ox în exact un punct?",
@@ -1740,19 +2010,23 @@
       "options": [
         {
           "text": "{5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "17a618ad-844b-4b71-ab1c-ad2b701f5dea"
         },
         {
           "text": "{5; 6}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "606490da-1165-4b8f-8359-f98d3300abe2"
         },
         {
           "text": "{6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "26a99325-3567-4a45-8091-5610ead3fe54"
         },
         {
           "text": "{4; 5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "96ca253f-6f8e-4768-b8e1-4439089ee794"
         }
       ],
       "catalog": {
@@ -1761,7 +2035,9 @@
         "type_name": "Numărul intersecțiilor cu Ox",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7c1bcf90-d0f6-4b27-ade1-b5bc24bc1eeb"
     }
-  ]
+  ],
+  "id": "76420741-5b9f-4101-ae8c-2c1f938bbe1f"
 }

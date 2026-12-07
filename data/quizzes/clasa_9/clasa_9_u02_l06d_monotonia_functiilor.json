@@ -11,19 +11,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8d22992f-8746-40a5-aabf-c93923084a76"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "24bdd109-93ee-4837-ba2a-3f4006f51f48"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "db75eb7c-a36f-4aa5-a323-c7ec9968e9e9"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5db9d85b-440c-4167-8346-873c6a930b6a"
         }
       ],
       "catalog": {
@@ -32,7 +36,8 @@
         "type_name": "Monotonie prin comparația a două valori",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5819e41b-188a-4744-a552-10f6b5e897f5"
     },
     {
       "text": "Clasificați f(n)=4n+cmmdc(n,n+2), n∈ℕ*.",
@@ -43,19 +48,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "89db7b0a-49c7-4e44-8cff-893e26c82529"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f293b522-aee9-4bae-8879-01c25ab7f180"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d2a5046f-b44a-4a14-b153-83212969e444"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "780e812d-9d61-47a0-a416-103d60c6f2be"
         }
       ],
       "catalog": {
@@ -64,7 +73,8 @@
         "type_name": "Monotonie a funcțiilor aritmetice",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b87229e8-d7f0-47aa-b37c-97c3fcf1b493"
     },
     {
       "text": "Care sunt intervalele maximale de monotonie ale lui f(x)=(x−1)², x∈ℝ?",
@@ -75,19 +85,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5cd4364e-ba0b-48ce-a98b-9fc262e4f6e4"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0dc72f68-36bf-47ac-b132-d1a24b95b59e"
         },
         {
           "text": "Strict descrescătoare pe (−∞,1], strict crescătoare pe [1,+∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7b530114-0da9-470c-b981-79793d5706c0"
         },
         {
           "text": "Constantă pe [−1,1]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9d6cf6c3-df1a-4be5-a350-ad2f69e12d4b"
         }
       ],
       "catalog": {
@@ -96,7 +110,8 @@
         "type_name": "Intervale de monotonie pentru pătrate",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "aa08226d-ec19-473d-aa42-0466b4ae082a"
     },
     {
       "text": "Pentru f(x)=|x−2|−|x−1|, x∈ℝ, care descriere este corectă?",
@@ -107,19 +122,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7cfa800f-62a9-4f51-be64-a7a7ca666549"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "91cddae5-7d53-456e-a88b-21645ae0803f"
         },
         {
           "text": "Constantă pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ea8e50ea-cca1-45fb-bb32-15e176a0dead"
         },
         {
           "text": "Constantă pe (−∞,1] și [2,+∞); strict descrescătoare pe [1,2]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9dc3b9af-aa7e-4b4c-9c68-833830338b0e"
         }
       ],
       "catalog": {
@@ -128,7 +147,8 @@
         "type_name": "Monotonie cu valori absolute",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "79165fa9-db57-4caa-a08d-d700e9ba18e0"
     },
     {
       "text": "Fie f(x)=(x−1)/(x−2), x≠2. Care afirmație este corectă?",
@@ -139,19 +159,23 @@
       "options": [
         {
           "text": "Strict descrescătoare pe fiecare componentă a domeniului",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1fb88159-7a64-4833-8905-774687cc0f67"
         },
         {
           "text": "Strict crescătoare pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c5f53077-39c1-4d0c-99d4-972cbfe06c59"
         },
         {
           "text": "Strict descrescătoare pe întregul domeniu",
-          "is_correct": false
+          "is_correct": false,
+          "id": "04971c23-5ee8-425d-8705-72a8c849999b"
         },
         {
           "text": "Constantă pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dbe34a7e-04d7-4ef2-9a90-283bfd6fafdc"
         }
       ],
       "catalog": {
@@ -160,7 +184,8 @@
         "type_name": "Funcții omografice",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c1f14b2b-a6e1-462f-aa2e-471066f3057a"
     },
     {
       "text": "Clasificați f(x)=1x/(1+x²) pe intervalul [0,1].",
@@ -171,19 +196,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "24aa731c-d624-49f0-a236-e7594c61ea0f"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0357a80d-bb9c-41f1-b43e-f2dff1b5631c"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ac916d39-b9bf-43ea-8cee-60e34d59b87e"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "993ff1ef-ea38-4ea2-9b76-dfb31ef3bd49"
         }
       ],
       "catalog": {
@@ -192,7 +221,8 @@
         "type_name": "Funcții raționale cu numitor pătratic",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "dfe8a7ca-cc92-4a07-bb16-6e60ec9a6a82"
     },
     {
       "text": "Clasificați f(x)=2ˣ+3ˣ, x∈ℝ.",
@@ -203,19 +233,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "815f0e3f-bae8-4768-a628-39fa6f22f100"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "738c5d63-1b6c-40b5-be11-5c53cfa8fd0c"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fc96ea32-e5ae-4b81-bf45-c846439b73a5"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a377519f-fd0c-4b98-9cf3-8542577cb00d"
         }
       ],
       "catalog": {
@@ -224,7 +258,8 @@
         "type_name": "Monotonie exponențială",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f6388a59-13cd-48a4-9911-bd27dc8801df"
     },
     {
       "text": "Care este cel mai mic m∈ℝ pentru care f_m(x)=x²+2mx+1 este crescătoare pe [2m+3,+∞)?",
@@ -235,19 +270,23 @@
       "options": [
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8ef38fc1-3bad-4566-99d0-38a03aae3d24"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b25c4a26-0fc6-46d2-978d-d0f308bf6ac4"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cc4a68d2-3ded-4d5c-8a2b-e784dacfcf79"
         },
         {
           "text": "-1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4f3865d3-6c03-4e29-88a6-4e9831629ef1"
         }
       ],
       "catalog": {
@@ -256,7 +295,8 @@
         "type_name": "Parametru și interval mobil",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fdd367c5-c545-46d4-8ed3-4d6da02f521e"
     },
     {
       "text": "Clasificați f(x)=x+1⌊x⌋, x∈ℝ.",
@@ -267,19 +307,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "686d50d6-60b5-4ae1-9afa-0a3c68bcc4f3"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2039c064-4307-4ce5-9c92-4d9cceb714e4"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "de035a5b-bab8-4654-b3f4-99c8d2bbdf68"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b644552c-daa7-4049-8fa9-207f246eb979"
         }
       ],
       "catalog": {
@@ -288,7 +332,8 @@
         "type_name": "Strictă monotonie și trepte",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fd1cb67c-395e-4c36-a847-720567838485"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, cum este g(x)=x³+1f(x)?",
@@ -299,19 +344,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "91365b70-8829-4c31-a548-479878bfb768"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "39c59ac2-5466-4101-80bd-f4065e4b853d"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a1105f32-e44a-41c3-9d36-51afa117ad68"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2d9d1eb3-372e-4765-bd42-5c0dbc2bcb78"
         }
       ],
       "catalog": {
@@ -320,7 +369,8 @@
         "type_name": "Transformări ale unei funcții strict monotone",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c5c2dd6b-55df-41ac-8e31-ba683ac1aa13"
     },
     {
       "text": "Funcția f:ℝ→ℝ este strict crescătoare, iar g este ne-descrescătoare. Cum este h(x)=f(x)+1g(x)?",
@@ -331,19 +381,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "377986b0-7062-4d78-8428-e391784fd9fa"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fffc5e16-65d5-4f8a-9f8b-98ae989b3da3"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "de181aa7-a8ae-425a-81a7-443226d66e38"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5ecb68a-685d-4674-a48d-080a2bf02c7b"
         }
       ],
       "catalog": {
@@ -352,7 +406,8 @@
         "type_name": "Suma funcțiilor monotone",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "9f0cb734-2b31-40ea-89fc-d42e81296832"
     },
     {
       "text": "Funcțiile f,g:ℝ→(0,+∞) sunt strict crescătoare. Cum este h(x)=1f(x)g(x)?",
@@ -363,19 +418,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a61ef39c-ac6f-4fa3-a754-d4a84cc694dc"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb7d9204-445e-427d-82de-b0c0c844de7f"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c8226391-1f6c-4737-8d54-c9e906d5525f"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "10630158-ac60-4f69-8d84-1bbf8b01c5ed"
         }
       ],
       "catalog": {
@@ -384,7 +443,8 @@
         "type_name": "Produsul funcțiilor pozitive monotone",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "176ff121-e145-4884-a4f2-3f3d20e21771"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, clasificați g(x)=f(−2x+1).",
@@ -395,19 +455,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7e9d33c7-c5ef-4f2f-a6d9-09b64f4c5263"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1f70d787-a022-4128-850a-3a872fff1665"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d4f25021-2a42-4503-b074-8fa38c75215b"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "40ee8fc1-39e0-4f71-983d-3bedc13a9231"
         }
       ],
       "catalog": {
@@ -416,7 +480,8 @@
         "type_name": "Schimbarea semnului argumentului",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "1ba01d6b-6fe0-4b2d-ab8d-64d4a14cb896"
     },
     {
       "text": "Dacă f:ℝ→(0,+∞) este strict crescătoare, clasificați g(x)=1/f(x).",
@@ -427,19 +492,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "80475169-af0a-43ba-8f72-819a70855ac5"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b1ad4f19-249e-41e1-9596-35328cb68707"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6a4aab66-6a99-4e6b-9610-428ee38b309a"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3bab4b53-d8f1-4a5e-a5fa-4d0f730554d0"
         }
       ],
       "catalog": {
@@ -448,7 +517,8 @@
         "type_name": "Inversa multiplicativă a valorii",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b004091c-31e8-4b0e-9fbd-795418787862"
     },
     {
       "text": "O funcție f:ℝ→ℝ este ne-descrescătoare și periodică cu perioada 2>0. Ce concluzie este obligatorie?",
@@ -459,19 +529,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bb799ff0-4eb2-4fad-9e8c-c56e7dfa7ed9"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "19a5c4d0-dda8-4575-a210-1f5c57c7e904"
         },
         {
           "text": "Constantă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8b160b56-d039-42e2-8a5b-724e71642a3a"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1124e186-4ff0-4bc1-b551-2b06ef3f7902"
         }
       ],
       "catalog": {
@@ -480,7 +554,8 @@
         "type_name": "Funcție monotonă și periodică",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "9a63c03a-2947-49de-bda0-97409c3e2518"
     },
     {
       "text": "Pentru ce a∈ℝ funcția \\(f(x)=\\begin{cases}x+1,&x<0\\\\2x+a,&x\\ge0\\end{cases}\\) este ne-descrescătoare pe ℝ?",
@@ -491,19 +566,23 @@
       "options": [
         {
           "text": "a<1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2cd29a8e-89f7-4a4c-adf9-69723494c90b"
         },
         {
           "text": "a≤1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c85be0c7-ca4d-45d2-92ea-21d6699f8fac"
         },
         {
           "text": "a>2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0840a69d-ba7f-4343-b394-98cf0894f424"
         },
         {
           "text": "a≥1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9cf28a9b-84d2-41d0-baeb-9563b80bb1c9"
         }
       ],
       "catalog": {
@@ -512,7 +591,8 @@
         "type_name": "Monotonie globală cu parametri pe ramuri",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7454b0a1-31b2-4ecf-8994-f090046c80b7"
     },
     {
       "text": "Funcția f:ℝ→ℝ satisface f(x)+f(−x)=2x² și f(x)−f(−x)=2x, pentru orice x. Cum este g(x)=f(x)−x²?",
@@ -523,19 +603,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "03dbb82e-7d35-40df-beaf-e670b13c4627"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c879d69e-7f42-4a07-a74e-ff94aa2df158"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "496ba966-6212-40fd-a111-6f2a5ff76b50"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b6ae2ccf-514b-4622-9efb-b517a691bcfc"
         }
       ],
       "catalog": {
@@ -544,7 +628,8 @@
         "type_name": "Monotonie din ecuație funcțională",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "07f40d3d-eae1-4e9f-a28b-44ca42c3b91f"
     },
     {
       "text": "Fie f(x)=1 dacă x∈ℚ și f(x)=0 dacă x∉ℚ. Pe ce intervale cu lungime pozitivă este f monotonă?",
@@ -555,19 +640,23 @@
       "options": [
         {
           "text": "Pe toate intervalele",
-          "is_correct": false
+          "is_correct": false,
+          "id": "49384f01-accf-42e0-a7f2-7c7ab376966d"
         },
         {
           "text": "Pe niciun interval cu lungime pozitivă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9fd74689-ec7b-4bfa-94dd-fc41600a3503"
         },
         {
           "text": "Numai pe intervale cu capete raționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bcfe95ce-5a75-4b69-9542-b7c9afac1b30"
         },
         {
           "text": "Numai pe intervale cu capete iraționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1ba3e723-fca3-40c4-a34e-c009d572c2e2"
         }
       ],
       "catalog": {
@@ -576,7 +665,8 @@
         "type_name": "Funcții discontinue nemonotone pe orice interval",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5bb9a207-c9c2-4133-b92c-b8361becd411"
     },
     {
       "text": "Câte funcții strict crescătoare f:{1;2;3}→{1;2;…;4} există?",
@@ -587,19 +677,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "79c67d34-c46d-478d-a591-e79adfca7fd5"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ac619644-d64c-426d-ad59-3b9931d65854"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e0b980b8-3268-4baf-891e-53ccf46cdbd1"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "af4dba8d-bbca-4988-ad2e-87883e419cf8"
         }
       ],
       "catalog": {
@@ -608,7 +702,8 @@
         "type_name": "Funcții strict monotone pe mulțime finită",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "85308fb4-dacc-45d5-9f6c-90ce4c47c221"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(0)=1. Care descompunere f=g+h garantează că g este strict crescătoare și h strict descrescătoare?",
@@ -619,19 +714,23 @@
       "options": [
         {
           "text": "g(x)=f(x)−1x, h(x)=1x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "303d13f8-2d1a-4294-b504-f65cda1ed2db"
         },
         {
           "text": "g(x)=f(x), h(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ce09e968-1484-4904-a05e-b172ace67d86"
         },
         {
           "text": "g(x)=f(x)+1, h(x)=−1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ba16f06b-c6e3-4109-a305-9c1e46f8ed91"
         },
         {
           "text": "g(x)=f(x)+1x, h(x)=−1x",
-          "is_correct": true
+          "is_correct": true,
+          "id": "22ae1132-46c5-4943-a11a-ce657cb0f19c"
         }
       ],
       "catalog": {
@@ -640,7 +739,8 @@
         "type_name": "Descompunere în funcții strict monotone",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e5ee68fc-575d-42ff-b506-a67d08db0c8d"
     },
     {
       "text": "Fie A={1;…;4} și f:A→A strict crescătoare. Calculați f(2).",
@@ -651,19 +751,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9c4a7cd0-b18f-4d22-9498-ac885994bafd"
         },
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "843092b3-f560-499c-b27a-5e25d2be7778"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5686abc6-ee22-40cf-964f-72bb805bd855"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "db003f77-2778-4f44-9135-f88765bdf4e9"
         }
       ],
       "catalog": {
@@ -672,7 +776,8 @@
         "type_name": "Aplicații monotone injective pe mulțimi finite",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fa0bc7c6-ffa3-4390-83fd-ba000e8d67ce"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(r)=r pentru orice r∈ℚ. Calculați f(1+√2)−√2.",
@@ -683,19 +788,23 @@
       "options": [
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ac316504-5f10-44a0-8f87-13a4e451d202"
         },
         {
           "text": "1",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dffc52ad-e11c-40e0-b75e-f1fc2b7bdcc6"
         },
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ac333ec5-bdb8-41a8-ae54-20e7d93d0295"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dab627ed-f63d-4208-b08b-1b66562f9783"
         }
       ],
       "catalog": {
@@ -704,7 +813,8 @@
         "type_name": "Identitate impusă pe ℚ",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "25bbe09e-69ca-44f0-aaf8-f5b682b4828e"
     },
     {
       "text": "Clasificați monotonia lui f(x)=3x+2, x∈ℝ.",
@@ -715,19 +825,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3cdc134e-a76a-42df-8031-0401f8c4bb42"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2512ccba-3091-45fe-8ffe-419809c47736"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "50ce2c50-f8de-4e18-8a53-58107feb9891"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9ba84c9-ff98-4b6d-b304-186dd3f60980"
         }
       ],
       "catalog": {
@@ -736,7 +850,8 @@
         "type_name": "Monotonie prin comparația a două valori",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c9edbced-df8a-4a48-a033-b76954054750"
     },
     {
       "text": "Clasificați f(n)=5n+cmmdc(n,n+2), n∈ℕ*.",
@@ -747,19 +862,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6a3bf6a6-7049-401b-a645-7f3c5887f4c2"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b555cac4-1c1f-4647-abbc-38e67ac9dcd4"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f5d578f0-b811-4e55-9c82-4d4745501398"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4433bbe9-7aa1-4989-84ac-0e463d75accf"
         }
       ],
       "catalog": {
@@ -768,7 +887,8 @@
         "type_name": "Monotonie a funcțiilor aritmetice",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7ef22421-a293-4dfd-b7bf-d6624ba0284d"
     },
     {
       "text": "Care sunt intervalele maximale de monotonie ale lui f(x)=(x−2)², x∈ℝ?",
@@ -779,19 +899,23 @@
       "options": [
         {
           "text": "Strict descrescătoare pe (−∞,2], strict crescătoare pe [2,+∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "304b6c57-9b39-42d5-94fc-b794dcdb9de4"
         },
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ea28c571-37fb-4c46-92c8-d74a7d1dfc13"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "86ac4ec9-7bb0-4cbc-bdcb-5b27e3dd4579"
         },
         {
           "text": "Constantă pe [−2,2]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "047d9ed3-dc4c-4890-8554-4b0b0211b694"
         }
       ],
       "catalog": {
@@ -800,7 +924,8 @@
         "type_name": "Intervale de monotonie pentru pătrate",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "197d8c51-0501-4d1e-96a4-e04d9ff3709b"
     },
     {
       "text": "Pentru f(x)=|x−3|−|x−2|, x∈ℝ, care descriere este corectă?",
@@ -811,19 +936,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ff2b5cd9-a276-4a84-bce3-8473997fba39"
         },
         {
           "text": "Constantă pe (−∞,2] și [3,+∞); strict descrescătoare pe [2,3]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c02af03e-12f0-413a-ace7-4bdabdb15f02"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "325da82c-ee07-4698-948c-12ba1b294e38"
         },
         {
           "text": "Constantă pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2cc65614-2c64-4dd0-916e-3e242e1a3ba9"
         }
       ],
       "catalog": {
@@ -832,7 +961,8 @@
         "type_name": "Monotonie cu valori absolute",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c69de94c-ea3a-4a46-8d6d-502fe4f2f534"
     },
     {
       "text": "Fie f(x)=(x−2)/(x−3), x≠3. Care afirmație este corectă?",
@@ -843,19 +973,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7add23e4-9162-4fb0-9eac-7cf80a73ba36"
         },
         {
           "text": "Strict descrescătoare pe întregul domeniu",
-          "is_correct": false
+          "is_correct": false,
+          "id": "52c27af7-8546-46fb-b4a7-a4a129f97454"
         },
         {
           "text": "Strict descrescătoare pe fiecare componentă a domeniului",
-          "is_correct": true
+          "is_correct": true,
+          "id": "576f1a3e-f856-409b-b5cd-8a584173c64f"
         },
         {
           "text": "Constantă pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d6382687-9a6b-43b5-8604-9cd2dfbf2f97"
         }
       ],
       "catalog": {
@@ -864,7 +998,8 @@
         "type_name": "Funcții omografice",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "acb6bfb7-a95f-4695-818b-519eb4b93521"
     },
     {
       "text": "Clasificați f(x)=2x/(1+x²) pe intervalul [0,1].",
@@ -875,19 +1010,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a9873d7c-9db1-4233-84c3-b63d37bd0716"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "46183e71-3c03-489a-bc1c-c7f65a7a599e"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "69515ba7-811f-44e0-b205-1171b6431aca"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "97e039b3-f625-4a43-9405-31f01e13ff6f"
         }
       ],
       "catalog": {
@@ -896,7 +1035,8 @@
         "type_name": "Funcții raționale cu numitor pătratic",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "56436898-9e80-47df-92ea-9ee628412a7b"
     },
     {
       "text": "Clasificați f(x)=3ˣ+4ˣ, x∈ℝ.",
@@ -907,19 +1047,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "adf3f192-1638-4fa3-b0ca-d518182a8ec9"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aeacea5a-d695-4aab-abed-e0e9f7e47b03"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4658e9af-a99f-4a7a-93bd-58a81e8577bd"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "30cdc9a6-3029-4456-b2e8-fbebd9330cb6"
         }
       ],
       "catalog": {
@@ -928,7 +1072,8 @@
         "type_name": "Monotonie exponențială",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a58a6df5-69ac-47ed-9fd5-c0a6f72941e2"
     },
     {
       "text": "Care este cel mai mic m∈ℝ pentru care f_m(x)=x²+2mx+2 este crescătoare pe [2m+6,+∞)?",
@@ -939,19 +1084,23 @@
       "options": [
         {
           "text": "-3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "65fd12f4-00f3-493f-a350-5d235d684775"
         },
         {
           "text": "-2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fa1537d4-5de5-4467-8b84-09f17b9437ac"
         },
         {
           "text": "-1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "244da6ed-a142-4b64-a9ab-50ebb0295cb7"
         },
         {
           "text": "0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "620b135d-2407-4c08-9c2d-a4a343e5987c"
         }
       ],
       "catalog": {
@@ -960,7 +1109,8 @@
         "type_name": "Parametru și interval mobil",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5941a4d9-7acb-436a-82ab-4e8ad3067554"
     },
     {
       "text": "Clasificați f(x)=x+2⌊x⌋, x∈ℝ.",
@@ -971,19 +1121,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fbac67f6-3379-42cb-836c-17a1e6b318cc"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c95e2268-89d2-4bac-9e9b-101bf302430d"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "64c31144-4f62-411f-8473-34563292ad64"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3b48477d-26d2-45ab-bf7b-9e2644f46e99"
         }
       ],
       "catalog": {
@@ -992,7 +1146,8 @@
         "type_name": "Strictă monotonie și trepte",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "43cc59dd-b476-450e-8ade-067eabfac18d"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, cum este g(x)=x³+2f(x)?",
@@ -1003,19 +1158,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "406bcdf5-261e-4374-a882-a3f2429a7a17"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bff2447e-ef9d-45b7-b5b7-f6cb335fff7a"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bfdfe697-f5b0-4f43-8b81-d6e04b0f8d5f"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1b771cd4-0d24-4b0e-b116-d8dfadc46b62"
         }
       ],
       "catalog": {
@@ -1024,7 +1183,8 @@
         "type_name": "Transformări ale unei funcții strict monotone",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "40f89df4-caa6-458f-918e-c9ec4a060f64"
     },
     {
       "text": "Funcția f:ℝ→ℝ este strict crescătoare, iar g este ne-descrescătoare. Cum este h(x)=f(x)+2g(x)?",
@@ -1035,19 +1195,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fb926f17-806f-4ad7-bd5f-26ba7e659891"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8affc2ec-ce07-4bde-9d33-6cc8f93d411b"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fd82bd88-68a7-4294-b9b1-69a26eeba4a7"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "73884937-d221-4db3-b9eb-80e610ac29c3"
         }
       ],
       "catalog": {
@@ -1056,7 +1220,8 @@
         "type_name": "Suma funcțiilor monotone",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a9be7bbc-2551-48b7-8e28-d89f1bf8b837"
     },
     {
       "text": "Funcțiile f,g:ℝ→(0,+∞) sunt strict crescătoare. Cum este h(x)=2f(x)g(x)?",
@@ -1067,19 +1232,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b51ef088-df18-4c24-bd7b-b450837a003a"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ab238d85-d198-4cf4-bdee-eb358ad4ec42"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a8a07a46-cb93-4d10-a273-3ab485336e64"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a785b479-bd87-41fa-85b7-fe7003ffb33c"
         }
       ],
       "catalog": {
@@ -1088,7 +1257,8 @@
         "type_name": "Produsul funcțiilor pozitive monotone",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4ab3e276-5afa-49a4-bb8a-f6175dff4ff4"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, clasificați g(x)=f(−3x+2).",
@@ -1099,19 +1269,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d267206e-8b99-4b31-9034-d4fd0f54b759"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d153faf5-3565-4ced-bcd5-d28ce8ec88d5"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ef6198eb-90f5-4c13-8fb1-c556dc6c6352"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bc9c6b11-1916-4e57-8dc0-fec9df10ce35"
         }
       ],
       "catalog": {
@@ -1120,7 +1294,8 @@
         "type_name": "Schimbarea semnului argumentului",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6bf582c3-b85b-4bde-a736-a8c9de24533e"
     },
     {
       "text": "Dacă f:ℝ→(0,+∞) este strict crescătoare, clasificați g(x)=2/f(x).",
@@ -1131,19 +1306,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4704486d-ce5e-439b-a4c0-cf93302522ae"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b50a3ce3-7f69-405a-8b03-250b4e7a62f3"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ac537d6-4297-46d3-9554-e730cbe50cbf"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1ce829f6-66b1-409f-9800-2d40faaceb7d"
         }
       ],
       "catalog": {
@@ -1152,7 +1331,8 @@
         "type_name": "Inversa multiplicativă a valorii",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d63cf3e3-2bee-4d4e-a903-18d41acf6844"
     },
     {
       "text": "O funcție f:ℝ→ℝ este ne-descrescătoare și periodică cu perioada 3>0. Ce concluzie este obligatorie?",
@@ -1163,19 +1343,23 @@
       "options": [
         {
           "text": "Constantă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "138c977e-4724-4c4d-b546-26e85d60df0f"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "abbdb5b3-e4ab-42dd-8c9b-258413c5f318"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e94e914e-daa7-4ceb-adb3-e41460800ae1"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cfaa23bd-c3dc-4c1b-aac6-2f052928fa19"
         }
       ],
       "catalog": {
@@ -1184,7 +1368,8 @@
         "type_name": "Funcție monotonă și periodică",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "30d6e046-35a5-47d8-8f97-5297e76c9346"
     },
     {
       "text": "Pentru ce a∈ℝ funcția \\(f(x)=\\begin{cases}x+2,&x<0\\\\2x+a,&x\\ge0\\end{cases}\\) este ne-descrescătoare pe ℝ?",
@@ -1195,19 +1380,23 @@
       "options": [
         {
           "text": "a<2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1a4a3bac-9031-433f-b8a6-979798585ad0"
         },
         {
           "text": "a≥2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7a0e60bc-e68f-4564-9cfa-05b9a93e4d1c"
         },
         {
           "text": "a≤2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "29fd778b-6702-4e16-8bd2-fe244b720061"
         },
         {
           "text": "a>3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c9a15fc-66ae-4542-9693-5adfef65172e"
         }
       ],
       "catalog": {
@@ -1216,7 +1405,8 @@
         "type_name": "Monotonie globală cu parametri pe ramuri",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b40d0c24-9230-49c6-839f-22fc2284dd52"
     },
     {
       "text": "Funcția f:ℝ→ℝ satisface f(x)+f(−x)=2x² și f(x)−f(−x)=4x, pentru orice x. Cum este g(x)=f(x)−x²?",
@@ -1227,19 +1417,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2ba1bf06-0098-4e7a-90ad-36bd66ee6d62"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d487a414-2fe8-413c-9fcc-7d3192d6623a"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "83b005bc-2b2c-4594-bc4a-9fd70c7344d2"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5e239e28-378a-414d-8eb8-d59f18a9d9c0"
         }
       ],
       "catalog": {
@@ -1248,7 +1442,8 @@
         "type_name": "Monotonie din ecuație funcțională",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3c4e262f-3e51-47fb-a8ac-a7b2aafbabea"
     },
     {
       "text": "Fie f(x)=2 dacă x∈ℚ și f(x)=0 dacă x∉ℚ. Pe ce intervale cu lungime pozitivă este f monotonă?",
@@ -1259,19 +1454,23 @@
       "options": [
         {
           "text": "Pe toate intervalele",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aead499f-31b4-4133-8f2c-67680e30bec5"
         },
         {
           "text": "Numai pe intervale cu capete raționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "03aafcbc-8b59-4734-9cf9-46e79b3ee63a"
         },
         {
           "text": "Numai pe intervale cu capete iraționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1985bd19-2b3d-4721-aced-53eb1cd18767"
         },
         {
           "text": "Pe niciun interval cu lungime pozitivă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9ef8990a-6cb5-4281-b075-172e7ddbf997"
         }
       ],
       "catalog": {
@@ -1280,7 +1479,8 @@
         "type_name": "Funcții discontinue nemonotone pe orice interval",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "9e24ca83-6d88-47ad-8602-0666514f55ab"
     },
     {
       "text": "Câte funcții strict crescătoare f:{1;2;3}→{1;2;…;5} există?",
@@ -1291,19 +1491,23 @@
       "options": [
         {
           "text": "10",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1bbe7cf9-ec07-409c-8ca0-da4f2df03fa2"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "220fb363-82e8-4680-83b4-23a37c6949ce"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "94c24b95-6583-47b1-b5b2-719c9e587542"
         },
         {
           "text": "12",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a7410426-a5ff-4e44-a6a7-b49991f2a61e"
         }
       ],
       "catalog": {
@@ -1312,7 +1516,8 @@
         "type_name": "Funcții strict monotone pe mulțime finită",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "56a8f9b7-7682-4ad7-90cb-aa3c634a7b08"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(0)=2. Care descompunere f=g+h garantează că g este strict crescătoare și h strict descrescătoare?",
@@ -1323,19 +1528,23 @@
       "options": [
         {
           "text": "g(x)=f(x)−2x, h(x)=2x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "db6cebad-0f62-49f9-8be3-fa628ad44538"
         },
         {
           "text": "g(x)=f(x)+2x, h(x)=−2x",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b7ad11f5-63b2-4dd0-a4fe-2b0ea2521415"
         },
         {
           "text": "g(x)=f(x), h(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9252be27-e737-44cd-ada2-b0fe6d1e75fd"
         },
         {
           "text": "g(x)=f(x)+2, h(x)=−2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "780e8f4a-b5f8-474b-8f57-a82593b9b719"
         }
       ],
       "catalog": {
@@ -1344,7 +1553,8 @@
         "type_name": "Descompunere în funcții strict monotone",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "1b043c91-b971-4176-90a5-601adfce1b01"
     },
     {
       "text": "Fie A={1;…;5} și f:A→A strict crescătoare. Calculați f(3).",
@@ -1355,19 +1565,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "58b1b801-aacb-4dca-8262-1e1494d777eb"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7c18e375-bf78-49ee-9511-3fa6a157b954"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "088f3cb7-bfaf-4f51-862b-28ceb371b6af"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a387e394-a21a-42b6-8329-62856407c671"
         }
       ],
       "catalog": {
@@ -1376,7 +1590,8 @@
         "type_name": "Aplicații monotone injective pe mulțimi finite",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "09ebde1d-ddf1-4cbd-9596-7b2387c8b61e"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(r)=r pentru orice r∈ℚ. Calculați f(2+√2)−√2.",
@@ -1387,19 +1602,23 @@
       "options": [
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "574e3335-eb6b-4cd2-ae5e-72c960b786be"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dd22ed8b-1ced-463a-a788-3c1984940186"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6faa44f6-9136-4f53-a988-543dcc67ef99"
         },
         {
           "text": "2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "73a79a4e-ca99-4013-abf7-32a47767363b"
         }
       ],
       "catalog": {
@@ -1408,7 +1627,8 @@
         "type_name": "Identitate impusă pe ℚ",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d6ccabdf-df56-4ad5-b707-5dea34ed7e4e"
     },
     {
       "text": "Clasificați monotonia lui f(x)=4x+3, x∈ℝ.",
@@ -1419,19 +1639,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a995b67e-760a-4f4d-977b-dd0e9b71d8aa"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dda888c3-1d96-4c79-aef1-fe204b4a59e3"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a48a747e-50f2-4f0a-981d-96c684d3c319"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eee62859-0888-443d-b2db-cb4af672af15"
         }
       ],
       "catalog": {
@@ -1440,7 +1664,8 @@
         "type_name": "Monotonie prin comparația a două valori",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4b477cf5-5637-4f59-9f80-a53a46093a81"
     },
     {
       "text": "Clasificați f(n)=6n+cmmdc(n,n+2), n∈ℕ*.",
@@ -1451,19 +1676,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a7e1fd1e-b798-4b8a-902d-cbcd186bc0da"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3c2f902c-293f-4564-828e-9ffe099b6b2f"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3de8dbe2-f968-4253-8f7d-a65a145097f3"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4aa8a3fa-5f0d-40db-bd7a-f2b17774f588"
         }
       ],
       "catalog": {
@@ -1472,7 +1701,8 @@
         "type_name": "Monotonie a funcțiilor aritmetice",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5606970c-dc0e-4668-8eeb-b54584ae3dc8"
     },
     {
       "text": "Care sunt intervalele maximale de monotonie ale lui f(x)=(x−3)², x∈ℝ?",
@@ -1483,19 +1713,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0e658439-7d53-4d26-8c61-0f16a3a06aed"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d5b217c7-4e35-4242-8658-3c04e29dc657"
         },
         {
           "text": "Strict descrescătoare pe (−∞,3], strict crescătoare pe [3,+∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3a96eab9-c5f0-4c9c-9db9-0fff450c6c5d"
         },
         {
           "text": "Constantă pe [−3,3]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2e982dbb-0bde-4510-bc84-8266e397afa0"
         }
       ],
       "catalog": {
@@ -1504,7 +1738,8 @@
         "type_name": "Intervale de monotonie pentru pătrate",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d094ac0a-0d01-4ecd-bd73-17608b14ac2c"
     },
     {
       "text": "Pentru f(x)=|x−4|−|x−3|, x∈ℝ, care descriere este corectă?",
@@ -1515,19 +1750,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "81bb4731-7f96-4e0b-9732-a3dfc1b64ed9"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6cb256b9-57c0-47cf-ae4c-2e339349614d"
         },
         {
           "text": "Constantă pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "41b7f121-8e4d-4160-93c7-822803fd1119"
         },
         {
           "text": "Constantă pe (−∞,3] și [4,+∞); strict descrescătoare pe [3,4]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "228fafd6-22a4-4a63-bf8d-cb69384fc9a4"
         }
       ],
       "catalog": {
@@ -1536,7 +1775,8 @@
         "type_name": "Monotonie cu valori absolute",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "82f3104e-b2d1-49ec-bad6-5c29d8462602"
     },
     {
       "text": "Fie f(x)=(x−3)/(x−4), x≠4. Care afirmație este corectă?",
@@ -1547,19 +1787,23 @@
       "options": [
         {
           "text": "Strict descrescătoare pe fiecare componentă a domeniului",
-          "is_correct": true
+          "is_correct": true,
+          "id": "3e2f5880-2ddc-4b0f-9499-6449e0bd5aec"
         },
         {
           "text": "Strict crescătoare pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4022c7ee-de5b-497a-8c38-896c52d60fc9"
         },
         {
           "text": "Strict descrescătoare pe întregul domeniu",
-          "is_correct": false
+          "is_correct": false,
+          "id": "69b70066-d576-4ef1-99b2-58298e278bfb"
         },
         {
           "text": "Constantă pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1d2b75fc-9868-4a66-b37d-7b10cbec2455"
         }
       ],
       "catalog": {
@@ -1568,7 +1812,8 @@
         "type_name": "Funcții omografice",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "49044ba4-c1bb-4bfb-8bd0-2e2b5c4a93ff"
     },
     {
       "text": "Clasificați f(x)=3x/(1+x²) pe intervalul [0,1].",
@@ -1579,19 +1824,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "99e14afa-47aa-4ddd-911a-82c1646f71e4"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a597fe5c-3079-421a-8af5-a9aefe222f7f"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a8d409db-7af6-4ee4-a8cb-19ae448453b7"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "416e7170-d309-4716-b7fa-c766881752bb"
         }
       ],
       "catalog": {
@@ -1600,7 +1849,8 @@
         "type_name": "Funcții raționale cu numitor pătratic",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5a5a30ce-c367-44d7-972a-d6fe179f17db"
     },
     {
       "text": "Clasificați f(x)=4ˣ+5ˣ, x∈ℝ.",
@@ -1611,19 +1861,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3283da20-e5fd-4956-be5c-f2acdf6315a9"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9ab2fd0a-ecb6-4eb9-9cb6-f342714aef7a"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ca69b2a9-101e-4f79-97f3-b2b5fae0a8c5"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8bbb98e2-addf-4dfd-b87d-86ceb60c1629"
         }
       ],
       "catalog": {
@@ -1632,7 +1886,8 @@
         "type_name": "Monotonie exponențială",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "36aa720c-604d-4e1b-abdd-d8771161cdb5"
     },
     {
       "text": "Care este cel mai mic m∈ℝ pentru care f_m(x)=x²+2mx+3 este crescătoare pe [2m+9,+∞)?",
@@ -1643,19 +1898,23 @@
       "options": [
         {
           "text": "-4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "155ffce7-d30a-434a-8afb-868c19fba141"
         },
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "964f0635-54ba-4e4a-a60b-4e8a9df6dbb3"
         },
         {
           "text": "-1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b3f1ff56-7361-4276-bacc-2cb48f51dece"
         },
         {
           "text": "-3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "92e77629-87e8-459a-86d7-0486c8c5e1d8"
         }
       ],
       "catalog": {
@@ -1664,7 +1923,8 @@
         "type_name": "Parametru și interval mobil",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d8ea3424-be20-43e6-bb39-f9e8852d774d"
     },
     {
       "text": "Clasificați f(x)=x+3⌊x⌋, x∈ℝ.",
@@ -1675,19 +1935,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9ea14596-b15f-43b5-ab28-61342655e263"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "29adf13f-e52b-4bb9-83c7-6f7eeb311f1c"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ec9a09d1-5764-430c-82a6-4e0bf0e5f6b2"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "995ff0f6-7909-4e2c-a43c-490430d710b1"
         }
       ],
       "catalog": {
@@ -1696,7 +1960,8 @@
         "type_name": "Strictă monotonie și trepte",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "560728ff-c847-44b7-8d95-0083d416f3bc"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, cum este g(x)=x³+3f(x)?",
@@ -1707,19 +1972,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ce89c6b9-b753-403d-a4c5-6f0848b532f5"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9d427c62-efbc-4421-a091-c0418e6bb8d4"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cf7d3e53-07ad-4349-aee8-30e083880b80"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e9ed2e75-627a-4c13-9648-ef4bc30486eb"
         }
       ],
       "catalog": {
@@ -1728,7 +1997,8 @@
         "type_name": "Transformări ale unei funcții strict monotone",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a18988be-8371-446b-9e42-c3ac4c98d4fb"
     },
     {
       "text": "Funcția f:ℝ→ℝ este strict crescătoare, iar g este ne-descrescătoare. Cum este h(x)=f(x)+3g(x)?",
@@ -1739,19 +2009,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1c1e83a1-9941-4533-840b-fdc9d491345b"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "252d9ce9-3c4d-4685-8c8a-7d1c533182ae"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "07480f84-e183-480f-8cc0-bb144488e645"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0868f3a6-ee8b-4730-9185-a4065b33c10b"
         }
       ],
       "catalog": {
@@ -1760,7 +2034,8 @@
         "type_name": "Suma funcțiilor monotone",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "37ffbbd3-1308-478c-8017-d632322a1aee"
     },
     {
       "text": "Funcțiile f,g:ℝ→(0,+∞) sunt strict crescătoare. Cum este h(x)=3f(x)g(x)?",
@@ -1771,19 +2046,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "75d1038d-3eff-40d3-8f6c-0b9486c30e59"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f2a217c-f280-469a-b216-1585525b2ab5"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ced7fa82-02ed-4c4d-8819-0220c1a30231"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b99a39f3-890f-43af-90eb-28d3956168dc"
         }
       ],
       "catalog": {
@@ -1792,7 +2071,8 @@
         "type_name": "Produsul funcțiilor pozitive monotone",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c5ccaab9-2e55-496b-ae66-059d8cc33d49"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, clasificați g(x)=f(−4x+3).",
@@ -1803,19 +2083,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "08e9785c-02be-4971-b992-c3927d8c3f69"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "de7f62de-c166-4786-a6b9-4c9979b8d085"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5ce3e4d7-5969-493f-8dad-1481d9923f7c"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3b1e3d1d-551c-4f75-bbda-7008e009be83"
         }
       ],
       "catalog": {
@@ -1824,7 +2108,8 @@
         "type_name": "Schimbarea semnului argumentului",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4e2b4aa6-dc8e-412f-ae9c-71b63e2baf53"
     },
     {
       "text": "Dacă f:ℝ→(0,+∞) este strict crescătoare, clasificați g(x)=3/f(x).",
@@ -1835,19 +2120,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "96ea0f81-92ff-4acf-8f82-43b72df2a236"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7e4accff-1863-4d71-b284-1ceb4f320ff6"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a68cb68-7b4f-49df-a3a2-35d00c440ccd"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "36e22a42-7165-49ec-adb7-9d09d059c802"
         }
       ],
       "catalog": {
@@ -1856,7 +2145,8 @@
         "type_name": "Inversa multiplicativă a valorii",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b2c009ab-ffda-4b37-9493-ee1092af455e"
     },
     {
       "text": "O funcție f:ℝ→ℝ este ne-descrescătoare și periodică cu perioada 4>0. Ce concluzie este obligatorie?",
@@ -1867,19 +2157,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be797d5b-e6af-4f5f-8c7a-21bbf7072d61"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3104cb57-cfd7-4295-87d1-e5bb628be742"
         },
         {
           "text": "Constantă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8ebadca9-fd7e-4664-b579-e993cb8a1c9b"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f4c893fe-8996-4aa2-bcfc-f7e907d1a256"
         }
       ],
       "catalog": {
@@ -1888,7 +2182,8 @@
         "type_name": "Funcție monotonă și periodică",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "18da4bfa-0eba-42f7-a7eb-ea14d58bc0bf"
     },
     {
       "text": "Pentru ce a∈ℝ funcția \\(f(x)=\\begin{cases}x+3,&x<0\\\\2x+a,&x\\ge0\\end{cases}\\) este ne-descrescătoare pe ℝ?",
@@ -1899,19 +2194,23 @@
       "options": [
         {
           "text": "a<3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c7c694ca-f1ea-4591-9b14-617133b13421"
         },
         {
           "text": "a≤3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "481e0628-9739-4d95-b8e8-1712cd2d1179"
         },
         {
           "text": "a>4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ccb8c41c-5e8d-4d72-9b0c-0202e73284d3"
         },
         {
           "text": "a≥3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d6d31a74-652f-4045-b4ee-fe15e2a66226"
         }
       ],
       "catalog": {
@@ -1920,7 +2219,8 @@
         "type_name": "Monotonie globală cu parametri pe ramuri",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b30bd2f7-5bc5-4bea-a4b2-1dda9ab131c5"
     },
     {
       "text": "Funcția f:ℝ→ℝ satisface f(x)+f(−x)=2x² și f(x)−f(−x)=6x, pentru orice x. Cum este g(x)=f(x)−x²?",
@@ -1931,19 +2231,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "987c7172-07ff-4630-806f-c4db62768170"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "62940beb-ff7f-4c59-931c-9a7399cf4fe7"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "330c5cdd-afce-4e81-96b0-15be7abcbef4"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5cded161-ff38-472b-86b3-c9a19d91793e"
         }
       ],
       "catalog": {
@@ -1952,7 +2256,8 @@
         "type_name": "Monotonie din ecuație funcțională",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "89312b8d-1495-4365-a957-34ad02f82562"
     },
     {
       "text": "Fie f(x)=3 dacă x∈ℚ și f(x)=0 dacă x∉ℚ. Pe ce intervale cu lungime pozitivă este f monotonă?",
@@ -1963,19 +2268,23 @@
       "options": [
         {
           "text": "Pe toate intervalele",
-          "is_correct": false
+          "is_correct": false,
+          "id": "04616701-4574-4c50-9498-e0d52d8c868b"
         },
         {
           "text": "Pe niciun interval cu lungime pozitivă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0a4c9b48-e487-429c-b00e-d44848da03a1"
         },
         {
           "text": "Numai pe intervale cu capete raționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3d092321-4ec5-43bc-8423-2f22e3d9b2f2"
         },
         {
           "text": "Numai pe intervale cu capete iraționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "700f7810-1cd6-426c-8637-3964e965ee8f"
         }
       ],
       "catalog": {
@@ -1984,7 +2293,8 @@
         "type_name": "Funcții discontinue nemonotone pe orice interval",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4e3fd7cf-14da-40cf-b839-94ab1ac3c7d1"
     },
     {
       "text": "Câte funcții strict crescătoare f:{1;2;3}→{1;2;…;6} există?",
@@ -1995,19 +2305,23 @@
       "options": [
         {
           "text": "19",
-          "is_correct": false
+          "is_correct": false,
+          "id": "287e70c2-81af-49cf-a603-1cadecb3aaaa"
         },
         {
           "text": "21",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e7ce7fb3-e428-495e-91ef-e828d7ce749a"
         },
         {
           "text": "20",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c5896895-892d-4e27-b68b-dfa015db6e47"
         },
         {
           "text": "22",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cb9928e8-71d7-4c29-8064-7089c3131154"
         }
       ],
       "catalog": {
@@ -2016,7 +2330,8 @@
         "type_name": "Funcții strict monotone pe mulțime finită",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "cad3076c-9805-494d-b85e-ba241c467733"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(0)=3. Care descompunere f=g+h garantează că g este strict crescătoare și h strict descrescătoare?",
@@ -2027,19 +2342,23 @@
       "options": [
         {
           "text": "g(x)=f(x)−3x, h(x)=3x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "64bd301c-2253-45a0-8d6f-5b6e04835f7f"
         },
         {
           "text": "g(x)=f(x), h(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "92f8bb78-dbf9-4377-b970-5abec8c7e65a"
         },
         {
           "text": "g(x)=f(x)+3, h(x)=−3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4e532b53-dbda-4f75-8232-f2eb616ff196"
         },
         {
           "text": "g(x)=f(x)+3x, h(x)=−3x",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b74393c0-a126-4ea0-a4c3-b3e0413955da"
         }
       ],
       "catalog": {
@@ -2048,7 +2367,8 @@
         "type_name": "Descompunere în funcții strict monotone",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6472eed4-d9d5-4dc4-9156-75cb1adc26c4"
     },
     {
       "text": "Fie A={1;…;6} și f:A→A strict crescătoare. Calculați f(4).",
@@ -2059,19 +2379,23 @@
       "options": [
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2787a1db-1161-499f-8373-62e03300a29e"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "357c721a-f482-44e4-810a-9786e0205089"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "076e3e01-7a4c-4397-85f3-6877efe160ca"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4f035913-b103-41c4-828a-3af2a682ad36"
         }
       ],
       "catalog": {
@@ -2080,7 +2404,8 @@
         "type_name": "Aplicații monotone injective pe mulțimi finite",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "56973e29-6675-47ef-bc38-f2a62bdefd1b"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(r)=r pentru orice r∈ℚ. Calculați f(3+√2)−√2.",
@@ -2091,19 +2416,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "97fc4be4-6918-4127-811e-22e7a9779121"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7d153b36-66d1-43df-874c-5ec6f94a4cb0"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9d97000f-f85e-42bd-980f-1b7160d6865a"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d0fb3ffb-f937-4de5-be0c-183c36cf5c1b"
         }
       ],
       "catalog": {
@@ -2112,7 +2441,8 @@
         "type_name": "Identitate impusă pe ℚ",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "01955f78-51ee-402c-9c1c-152eec4bd7d9"
     },
     {
       "text": "Clasificați monotonia lui f(x)=5x+4, x∈ℝ.",
@@ -2123,19 +2453,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "35de2738-9e78-43f4-9274-bd75e9d285a3"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cc9c7dde-d116-4e5b-9235-2a8ffc5694d3"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8cec012f-fd80-4a70-80f9-72ae095be123"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "350c5c4f-4213-4059-9d5d-f0a5a41024cc"
         }
       ],
       "catalog": {
@@ -2144,7 +2478,8 @@
         "type_name": "Monotonie prin comparația a două valori",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fe657810-6e9f-42c3-a44a-c6bc776249dd"
     },
     {
       "text": "Clasificați f(n)=7n+cmmdc(n,n+2), n∈ℕ*.",
@@ -2155,19 +2490,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cdaaaf43-3e8f-4741-930d-f757f24e5e59"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6caeab56-ebd8-4f82-8d2d-e9092a161988"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e5591fa9-113e-498e-9efb-c4271e356a6b"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7dd16064-4618-4b2a-8215-fb8498b4a6f2"
         }
       ],
       "catalog": {
@@ -2176,7 +2515,8 @@
         "type_name": "Monotonie a funcțiilor aritmetice",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "989b6c08-3d2a-42c9-b791-4fada4248975"
     },
     {
       "text": "Care sunt intervalele maximale de monotonie ale lui f(x)=(x−4)², x∈ℝ?",
@@ -2187,19 +2527,23 @@
       "options": [
         {
           "text": "Strict descrescătoare pe (−∞,4], strict crescătoare pe [4,+∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "31f75bee-bdd7-4472-b06b-fcedc9f65e4b"
         },
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d6b1449d-a4d8-4c2c-9c55-176c9cd01c12"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0d2b2d39-3440-4b6c-a59e-014489325810"
         },
         {
           "text": "Constantă pe [−4,4]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ca3a8881-4309-4462-b44f-4960e175adbf"
         }
       ],
       "catalog": {
@@ -2208,7 +2552,8 @@
         "type_name": "Intervale de monotonie pentru pătrate",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b07dafe6-9d67-42c1-a8f9-eb4b0064ff0e"
     },
     {
       "text": "Pentru f(x)=|x−5|−|x−4|, x∈ℝ, care descriere este corectă?",
@@ -2219,19 +2564,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0544dc4a-2d60-4a5d-9d4a-5f426dafcbd1"
         },
         {
           "text": "Constantă pe (−∞,4] și [5,+∞); strict descrescătoare pe [4,5]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d383f7ae-37ab-4da5-a7a2-bdd884bc12f6"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9dbef46c-401d-4968-91de-9fe2f7fa8204"
         },
         {
           "text": "Constantă pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6dd4c16c-4d2a-4b70-8b99-b407fe76f799"
         }
       ],
       "catalog": {
@@ -2240,7 +2589,8 @@
         "type_name": "Monotonie cu valori absolute",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "88eb856c-42fe-4df5-9896-8f57dfbc4a47"
     },
     {
       "text": "Fie f(x)=(x−4)/(x−5), x≠5. Care afirmație este corectă?",
@@ -2251,19 +2601,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9877b2dd-7604-4d18-8e03-fb58f8d88925"
         },
         {
           "text": "Strict descrescătoare pe întregul domeniu",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f51c0876-30ad-4866-8736-7c20211f96a1"
         },
         {
           "text": "Strict descrescătoare pe fiecare componentă a domeniului",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c6924171-e760-4739-b500-e59c10c0c3c9"
         },
         {
           "text": "Constantă pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a7e33220-c81f-44bb-8fd6-738e44453e1d"
         }
       ],
       "catalog": {
@@ -2272,7 +2626,8 @@
         "type_name": "Funcții omografice",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d18fb8b7-f7bd-42a4-bfa0-086c11ddf6f8"
     },
     {
       "text": "Clasificați f(x)=4x/(1+x²) pe intervalul [0,1].",
@@ -2283,19 +2638,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b634ae98-cfc5-40d1-942a-8c0425da7424"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c99a1ef-fc35-4fbf-b30e-e39f30a8ea7f"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ac11d6de-b29c-49ad-8528-f05391236651"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "ddf58c49-00f9-455b-bfd2-39450d7b466e"
         }
       ],
       "catalog": {
@@ -2304,7 +2663,8 @@
         "type_name": "Funcții raționale cu numitor pătratic",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "41f4734b-0490-4e04-b9ba-bbe0b02200d8"
     },
     {
       "text": "Clasificați f(x)=5ˣ+6ˣ, x∈ℝ.",
@@ -2315,19 +2675,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "25bdb5aa-9ec8-49f0-bb0d-7e7bc54ba8e6"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7ff62776-613d-4635-ace4-d707c0f951ba"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "105f1247-2773-4ba4-9d50-714eb76eec95"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "df598130-d562-4ecf-800a-538c56c97d19"
         }
       ],
       "catalog": {
@@ -2336,7 +2700,8 @@
         "type_name": "Monotonie exponențială",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "faa7243e-c28e-4bd6-9b4f-c8121f7dd793"
     },
     {
       "text": "Care este cel mai mic m∈ℝ pentru care f_m(x)=x²+2mx+4 este crescătoare pe [2m+12,+∞)?",
@@ -2347,19 +2712,23 @@
       "options": [
         {
           "text": "-5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b976ea3-f1d3-46f6-9610-601ca85275f4"
         },
         {
           "text": "-4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cd20d00b-aa45-495b-9ebb-43252520a264"
         },
         {
           "text": "-3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d69677ae-227d-4760-a29d-80a10537533f"
         },
         {
           "text": "-2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c45747bb-eca9-4a2a-b681-51c7f336591f"
         }
       ],
       "catalog": {
@@ -2368,7 +2737,8 @@
         "type_name": "Parametru și interval mobil",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "23dc27f5-df4d-4980-8949-0fb1f5762759"
     },
     {
       "text": "Clasificați f(x)=x+4⌊x⌋, x∈ℝ.",
@@ -2379,19 +2749,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c6f3a1d8-eaad-4b71-b65f-02178ccbca9e"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "22ba001c-69bc-482e-a79b-7d4ab2e30a20"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5d66aa0a-227f-4147-b8a5-322808775244"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9af480d1-0b49-430b-81ca-f10fa38c1038"
         }
       ],
       "catalog": {
@@ -2400,7 +2774,8 @@
         "type_name": "Strictă monotonie și trepte",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "aa742f7c-717c-4fed-8199-504c3960a958"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, cum este g(x)=x³+4f(x)?",
@@ -2411,19 +2786,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "652cba24-af6c-4a81-b3cd-9285888f96e5"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3e661e77-c241-4d7b-a821-b10c37a7bfd0"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "79375e8d-65ef-46b6-95a7-0359d6eb71e2"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bef88a05-0535-412a-b94a-7d31e96b42eb"
         }
       ],
       "catalog": {
@@ -2432,7 +2811,8 @@
         "type_name": "Transformări ale unei funcții strict monotone",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a4f36d85-319a-45ab-9a3f-5daf265d5adc"
     },
     {
       "text": "Funcția f:ℝ→ℝ este strict crescătoare, iar g este ne-descrescătoare. Cum este h(x)=f(x)+4g(x)?",
@@ -2443,19 +2823,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0bbd3f63-fc4f-4122-adec-63b0077c68ff"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8cd81d2e-7587-4a53-9348-d7b18cfc4560"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b0366ba4-4cc6-4b6e-ab8f-190dc04df2ec"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a4788069-a0f9-45e1-9dcb-8d52a738132a"
         }
       ],
       "catalog": {
@@ -2464,7 +2848,8 @@
         "type_name": "Suma funcțiilor monotone",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c2feb415-4697-40b7-b788-8de3e334a047"
     },
     {
       "text": "Funcțiile f,g:ℝ→(0,+∞) sunt strict crescătoare. Cum este h(x)=4f(x)g(x)?",
@@ -2475,19 +2860,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1faeb7c-1c45-4424-bce4-361f16d17d1a"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7ac73fb7-46e3-4b3b-9e45-b1dfd0e276af"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "09e8d1c4-4484-4cf9-9816-97c33ebdb643"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9a73b1f7-e9d4-4aea-a685-a2844c97e71e"
         }
       ],
       "catalog": {
@@ -2496,7 +2885,8 @@
         "type_name": "Produsul funcțiilor pozitive monotone",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "9df1d7ed-dbb6-4df2-b474-8dca51ec453b"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, clasificați g(x)=f(−5x+4).",
@@ -2507,19 +2897,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3db306d2-6624-4ee1-a5ec-50e4b4317558"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d8fc3c91-4c69-4d6d-a55a-392fc08c51b8"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d2872ae2-75b7-449f-aa29-06ea0cc3038c"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "89b963ef-f878-49a0-bba8-bebf2cc08eb0"
         }
       ],
       "catalog": {
@@ -2528,7 +2922,8 @@
         "type_name": "Schimbarea semnului argumentului",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b1cec7eb-1359-42d2-a189-865fa4379b26"
     },
     {
       "text": "Dacă f:ℝ→(0,+∞) este strict crescătoare, clasificați g(x)=4/f(x).",
@@ -2539,19 +2934,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "13f4962a-d1e1-4cff-a97c-6d2e700419d5"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "633f981b-5237-4313-9e7b-53f70c784543"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ad83ae80-624d-4aeb-b533-7b0d57cc5da1"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dd184e1c-6108-4ac2-9f41-4f2d205e89cd"
         }
       ],
       "catalog": {
@@ -2560,7 +2959,8 @@
         "type_name": "Inversa multiplicativă a valorii",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2d6f81b0-705c-433c-b727-bd3cd8514e3b"
     },
     {
       "text": "O funcție f:ℝ→ℝ este ne-descrescătoare și periodică cu perioada 5>0. Ce concluzie este obligatorie?",
@@ -2571,19 +2971,23 @@
       "options": [
         {
           "text": "Constantă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "38b8ff88-650b-40bf-9bd9-b20f988703b2"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c0351938-7238-4a13-8217-de70eeec550e"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "16937357-b896-40fb-816e-fd18efb9a6c2"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ff47c35f-e1f2-4631-afdc-8643a21fb8e6"
         }
       ],
       "catalog": {
@@ -2592,7 +2996,8 @@
         "type_name": "Funcție monotonă și periodică",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d3221365-d75e-491a-b814-62883a46b558"
     },
     {
       "text": "Pentru ce a∈ℝ funcția \\(f(x)=\\begin{cases}x+4,&x<0\\\\2x+a,&x\\ge0\\end{cases}\\) este ne-descrescătoare pe ℝ?",
@@ -2603,19 +3008,23 @@
       "options": [
         {
           "text": "a<4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9d383ee7-bbf4-4b22-b699-58d693a41da9"
         },
         {
           "text": "a≥4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d33e43ed-15b6-4dfe-a235-88b431890f25"
         },
         {
           "text": "a≤4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0a88e13c-eded-4bb0-add1-38a7cb471f47"
         },
         {
           "text": "a>5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "aa21280c-d8a6-4839-9868-0b5ab44535e3"
         }
       ],
       "catalog": {
@@ -2624,7 +3033,8 @@
         "type_name": "Monotonie globală cu parametri pe ramuri",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4b5dad62-f628-4497-921d-74c4a789d1a4"
     },
     {
       "text": "Funcția f:ℝ→ℝ satisface f(x)+f(−x)=2x² și f(x)−f(−x)=8x, pentru orice x. Cum este g(x)=f(x)−x²?",
@@ -2635,19 +3045,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a8b8fd68-07a7-4240-af6c-64896c70d0b5"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "73377f41-b95a-4bb4-9840-64d14df281e1"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "69c92336-7fc1-4709-9a48-4ea8065999fe"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "473b49f0-12dc-4f02-8a19-5e6edad94b25"
         }
       ],
       "catalog": {
@@ -2656,7 +3070,8 @@
         "type_name": "Monotonie din ecuație funcțională",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "cfb80ce7-c094-482e-8624-1deefb51d61c"
     },
     {
       "text": "Fie f(x)=4 dacă x∈ℚ și f(x)=0 dacă x∉ℚ. Pe ce intervale cu lungime pozitivă este f monotonă?",
@@ -2667,19 +3082,23 @@
       "options": [
         {
           "text": "Pe toate intervalele",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9b72c719-8dbe-4f71-a517-8204609decc6"
         },
         {
           "text": "Numai pe intervale cu capete raționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "313af7ce-31ca-4393-ac9d-5b701ff4bf3d"
         },
         {
           "text": "Numai pe intervale cu capete iraționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1eba5218-d388-4e75-94dd-3c828e81bcf2"
         },
         {
           "text": "Pe niciun interval cu lungime pozitivă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "82b107b6-faac-4c94-b38d-6af8a3cdfc1c"
         }
       ],
       "catalog": {
@@ -2688,7 +3107,8 @@
         "type_name": "Funcții discontinue nemonotone pe orice interval",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c7bfa8f5-92fa-4c06-99d4-47dd596831f4"
     },
     {
       "text": "Câte funcții strict crescătoare f:{1;2;3}→{1;2;…;7} există?",
@@ -2699,19 +3119,23 @@
       "options": [
         {
           "text": "35",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b04d50e2-d952-4cd6-a043-e0ef1c9c9faf"
         },
         {
           "text": "34",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e57ef172-e083-46ac-ac57-f25aa78842b1"
         },
         {
           "text": "36",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5638d379-7d20-440d-a8c7-71d38990bc01"
         },
         {
           "text": "37",
-          "is_correct": false
+          "is_correct": false,
+          "id": "827c424c-4c31-471a-bf79-72be29f31636"
         }
       ],
       "catalog": {
@@ -2720,7 +3144,8 @@
         "type_name": "Funcții strict monotone pe mulțime finită",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "55595dec-7c9b-4654-b30a-caeb16f62015"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(0)=4. Care descompunere f=g+h garantează că g este strict crescătoare și h strict descrescătoare?",
@@ -2731,19 +3156,23 @@
       "options": [
         {
           "text": "g(x)=f(x)−4x, h(x)=4x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5640b000-fb31-4734-8d21-46a07ea6b1c7"
         },
         {
           "text": "g(x)=f(x)+4x, h(x)=−4x",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c3ac0766-6ce9-4622-964f-a453f09d3a5c"
         },
         {
           "text": "g(x)=f(x), h(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "53de6b57-c084-4938-a91a-b8e0c3e2161b"
         },
         {
           "text": "g(x)=f(x)+4, h(x)=−4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2fdb6278-1b57-4561-b4c3-ce3a03441732"
         }
       ],
       "catalog": {
@@ -2752,7 +3181,8 @@
         "type_name": "Descompunere în funcții strict monotone",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4836bd5a-de19-42de-b7e6-1719f7b09f72"
     },
     {
       "text": "Fie A={1;…;7} și f:A→A strict crescătoare. Calculați f(5).",
@@ -2763,19 +3193,23 @@
       "options": [
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8e58dc89-1d36-4ee6-beab-559599c00707"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e86da9a3-79ff-4002-b0ca-db0de1956fc0"
         },
         {
           "text": "5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d685e5d0-0879-4235-8abf-97e6404da8e5"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3eca480d-17e9-458b-9a95-8ad38b0286e3"
         }
       ],
       "catalog": {
@@ -2784,7 +3218,8 @@
         "type_name": "Aplicații monotone injective pe mulțimi finite",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "da9c4f39-b78e-4dc9-811d-955e60046cc8"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(r)=r pentru orice r∈ℚ. Calculați f(4+√2)−√2.",
@@ -2795,19 +3230,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c3c7bd77-4e9d-4d8a-ad47-39effb0cc63c"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8008dc49-3d65-4a15-9580-95dc1243079b"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "19657508-ba35-4dc1-8270-c510d81ec4d8"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5e01d820-c547-471b-93fb-5dd48d481a17"
         }
       ],
       "catalog": {
@@ -2816,7 +3255,8 @@
         "type_name": "Identitate impusă pe ℚ",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "061a89ac-c791-4e16-857e-eb4edb1ac6d8"
     },
     {
       "text": "Clasificați monotonia lui f(x)=6x+5, x∈ℝ.",
@@ -2827,19 +3267,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "232317ae-33fa-405b-8966-9b6536a280c8"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "87d4aa68-5ba7-4b70-a639-0e1cdf19915e"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4227f39a-a377-4ed2-a9fd-c199852eb852"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5a557c10-28ca-4e05-aded-d2f35482ed0b"
         }
       ],
       "catalog": {
@@ -2848,7 +3292,8 @@
         "type_name": "Monotonie prin comparația a două valori",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "ed92608f-efda-4742-80e5-c4297ed3f6b6"
     },
     {
       "text": "Clasificați f(n)=8n+cmmdc(n,n+2), n∈ℕ*.",
@@ -2859,19 +3304,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c9981c02-a602-4a85-8d39-8e193a72d87c"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "84b6022e-4f0c-4921-8c17-ed9305f54bff"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7edc1f27-bc05-4fe5-a80f-7ddfd865c94a"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "40207148-6a88-46f5-b192-7bb40f1a82f2"
         }
       ],
       "catalog": {
@@ -2880,7 +3329,8 @@
         "type_name": "Monotonie a funcțiilor aritmetice",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "417e1601-32bd-4aac-aa87-a23b402be5d9"
     },
     {
       "text": "Care sunt intervalele maximale de monotonie ale lui f(x)=(x−5)², x∈ℝ?",
@@ -2891,19 +3341,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b44c31db-1768-4e15-b7b4-79465a0035e1"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "620712dc-634c-412c-8be7-855d8129358b"
         },
         {
           "text": "Strict descrescătoare pe (−∞,5], strict crescătoare pe [5,+∞)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "882265b8-fdf7-4d33-b6f7-4e9d32b71fc0"
         },
         {
           "text": "Constantă pe [−5,5]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "907e08dc-0983-4ebe-8f25-dc3993c5be81"
         }
       ],
       "catalog": {
@@ -2912,7 +3366,8 @@
         "type_name": "Intervale de monotonie pentru pătrate",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "37380434-3192-4325-83b7-10082509306b"
     },
     {
       "text": "Pentru f(x)=|x−6|−|x−5|, x∈ℝ, care descriere este corectă?",
@@ -2923,19 +3378,23 @@
       "options": [
         {
           "text": "Strict crescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f61921be-6043-44b9-bb54-558dff86696a"
         },
         {
           "text": "Strict descrescătoare pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6e18be85-062a-48b5-b913-07f1a4e795e0"
         },
         {
           "text": "Constantă pe ℝ",
-          "is_correct": false
+          "is_correct": false,
+          "id": "557bee3a-d988-45d8-8caa-3a74af499f0e"
         },
         {
           "text": "Constantă pe (−∞,5] și [6,+∞); strict descrescătoare pe [5,6]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "980aee82-65d0-4f8f-8a00-29494ab572f1"
         }
       ],
       "catalog": {
@@ -2944,7 +3403,8 @@
         "type_name": "Monotonie cu valori absolute",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "58fbdc60-d7c0-4cfb-b8ae-6095ace85abf"
     },
     {
       "text": "Fie f(x)=(x−5)/(x−6), x≠6. Care afirmație este corectă?",
@@ -2955,19 +3415,23 @@
       "options": [
         {
           "text": "Strict descrescătoare pe fiecare componentă a domeniului",
-          "is_correct": true
+          "is_correct": true,
+          "id": "115ea8c5-ae53-401e-9207-22226393ae89"
         },
         {
           "text": "Strict crescătoare pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "84c1aad7-c059-444e-af8b-487bfb14486e"
         },
         {
           "text": "Strict descrescătoare pe întregul domeniu",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a4451680-f0ca-4e77-8c85-c8f88b9d5ee7"
         },
         {
           "text": "Constantă pe fiecare componentă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "15958a25-7528-46f6-bbfe-faffc77ab744"
         }
       ],
       "catalog": {
@@ -2976,7 +3440,8 @@
         "type_name": "Funcții omografice",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "c667eaba-5771-4c74-968a-de33f79b75f3"
     },
     {
       "text": "Clasificați f(x)=5x/(1+x²) pe intervalul [0,1].",
@@ -2987,19 +3452,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5bea1468-3ac3-47df-bf3d-6c424038e47e"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b8d8e8f1-93c7-4af8-a2eb-d4ab8e19f21d"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bd58f33-b7ea-46c2-8790-355a21883874"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "503c4ca8-8404-47dd-822e-2ddde4f9c992"
         }
       ],
       "catalog": {
@@ -3008,7 +3477,8 @@
         "type_name": "Funcții raționale cu numitor pătratic",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "138f690e-9614-438d-a38f-1b4a44f1acc6"
     },
     {
       "text": "Clasificați f(x)=6ˣ+7ˣ, x∈ℝ.",
@@ -3019,19 +3489,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "80b9b71c-8206-43a5-97f8-49ede160dc17"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d5bdea9e-f056-43c2-9923-68515362aaad"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c105cb24-a116-41b0-aced-0be41e2d3d10"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0aebf1a6-2476-46d1-8325-3ec10bfac5ab"
         }
       ],
       "catalog": {
@@ -3040,7 +3514,8 @@
         "type_name": "Monotonie exponențială",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b24d3d08-6845-4917-94cf-73c3fabc804c"
     },
     {
       "text": "Care este cel mai mic m∈ℝ pentru care f_m(x)=x²+2mx+5 este crescătoare pe [2m+15,+∞)?",
@@ -3051,19 +3526,23 @@
       "options": [
         {
           "text": "-6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "33817169-af76-4a73-8aea-f2e42d0c4bd6"
         },
         {
           "text": "-4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "812d03c2-b89e-4a3a-8302-c9c69d9836de"
         },
         {
           "text": "-3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c2b1ab8e-7352-4628-9d47-0520bf520590"
         },
         {
           "text": "-5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "74d74978-6904-4b6a-a90e-b730ef673cc9"
         }
       ],
       "catalog": {
@@ -3072,7 +3551,8 @@
         "type_name": "Parametru și interval mobil",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f6b3cf6f-ac9d-496e-bb40-5ebe9c69432a"
     },
     {
       "text": "Clasificați f(x)=x+5⌊x⌋, x∈ℝ.",
@@ -3083,19 +3563,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "06b4ad74-3c39-4afd-a247-73f9c6dc78d0"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "94b374dc-03f3-4954-b578-50e223d6ad9d"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a48dcb3-7a13-4220-b786-18c29e565e80"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f1a60c0-4e59-4267-821c-2a28ec5fb09e"
         }
       ],
       "catalog": {
@@ -3104,7 +3588,8 @@
         "type_name": "Strictă monotonie și trepte",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "05d0173a-4c92-4f9d-b20c-d9f85377b365"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, cum este g(x)=x³+5f(x)?",
@@ -3115,19 +3600,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a42b377f-eb85-47c6-964a-e59fa2e43404"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8c50ed39-0ef8-4d88-9c1e-7ddcdf8dc1fd"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3f79f578-890b-4440-a24b-45ab756e5ddc"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8f780192-6904-4c57-9457-4589ccc0cb83"
         }
       ],
       "catalog": {
@@ -3136,7 +3625,8 @@
         "type_name": "Transformări ale unei funcții strict monotone",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a301872a-a5d2-4aca-9c54-6dacae5aa213"
     },
     {
       "text": "Funcția f:ℝ→ℝ este strict crescătoare, iar g este ne-descrescătoare. Cum este h(x)=f(x)+5g(x)?",
@@ -3147,19 +3637,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7af2869d-0039-4234-9440-8277c727632b"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1668c1f7-9678-4cb0-82c0-933a060bbeb2"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d1c97e98-0b8a-4600-930e-664139b3e6cc"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ef92f151-9f42-4d10-bfcf-f7a14cc38e75"
         }
       ],
       "catalog": {
@@ -3168,7 +3662,8 @@
         "type_name": "Suma funcțiilor monotone",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "857eb135-84f2-4c6d-9671-3aa80e543284"
     },
     {
       "text": "Funcțiile f,g:ℝ→(0,+∞) sunt strict crescătoare. Cum este h(x)=5f(x)g(x)?",
@@ -3179,19 +3674,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "95d98399-85fd-467c-a14a-51bfd912eee6"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fb1672c3-6446-4fc7-b21d-7764cfe0ec05"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0361946c-3f64-44a5-bbde-e53094b70811"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f5322e16-a533-4977-bbee-373123f3b613"
         }
       ],
       "catalog": {
@@ -3200,7 +3699,8 @@
         "type_name": "Produsul funcțiilor pozitive monotone",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "30084f33-e58a-4063-820c-b46a94563c35"
     },
     {
       "text": "Dacă f:ℝ→ℝ este strict crescătoare, clasificați g(x)=f(−6x+5).",
@@ -3211,19 +3711,23 @@
       "options": [
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f06b8edd-1c45-43ee-929d-4c1e3380a238"
         },
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5125a821-5755-4fc3-bc73-d9a7ea7c8adc"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "eae8ed09-e4b5-47d8-ae25-f84cbdab9512"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "45241f26-8c62-447b-9d52-f8eef96e435f"
         }
       ],
       "catalog": {
@@ -3232,7 +3736,8 @@
         "type_name": "Schimbarea semnului argumentului",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d7b36067-569f-426b-9576-bc5374ff995e"
     },
     {
       "text": "Dacă f:ℝ→(0,+∞) este strict crescătoare, clasificați g(x)=5/f(x).",
@@ -3243,19 +3748,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "05c1df64-725a-4ec1-9b9f-6126e49657a6"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a7d36c75-2932-495c-b48d-1fda5afee161"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "672e5e70-f8d4-48d2-ba05-2fec778e8fbf"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "59288aaa-781e-4bc6-b8c5-5bb16e69c569"
         }
       ],
       "catalog": {
@@ -3264,7 +3773,8 @@
         "type_name": "Inversa multiplicativă a valorii",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "66f9e33d-0985-4547-90b7-bad77c6dd680"
     },
     {
       "text": "O funcție f:ℝ→ℝ este ne-descrescătoare și periodică cu perioada 6>0. Ce concluzie este obligatorie?",
@@ -3275,19 +3785,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cd37af54-7e45-441a-9888-c1756411a77c"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1b0513c8-5d06-4393-9f41-33414e7e2cf0"
         },
         {
           "text": "Constantă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2a21e5db-52f2-463a-b8a5-cd65c24842aa"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "946b0be9-6175-4ee3-a389-8d9c1c7e1288"
         }
       ],
       "catalog": {
@@ -3296,7 +3810,8 @@
         "type_name": "Funcție monotonă și periodică",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "62227f61-19e2-4f22-b238-3da216cd86c0"
     },
     {
       "text": "Pentru ce a∈ℝ funcția \\(f(x)=\\begin{cases}x+5,&x<0\\\\2x+a,&x\\ge0\\end{cases}\\) este ne-descrescătoare pe ℝ?",
@@ -3307,19 +3822,23 @@
       "options": [
         {
           "text": "a<5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "388c6bab-44f1-40d4-9314-8a2fb1a1cf32"
         },
         {
           "text": "a≤5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "79c51c37-d99e-4d31-ab95-10a044677952"
         },
         {
           "text": "a>6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bd6c37cc-80b2-48a9-baff-1490e5e40654"
         },
         {
           "text": "a≥5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c3b695c2-276b-4cf2-b728-7cf759d345ca"
         }
       ],
       "catalog": {
@@ -3328,7 +3847,8 @@
         "type_name": "Monotonie globală cu parametri pe ramuri",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4a81b805-45a2-4b70-a238-dad42ed6f2f3"
     },
     {
       "text": "Funcția f:ℝ→ℝ satisface f(x)+f(−x)=2x² și f(x)−f(−x)=10x, pentru orice x. Cum este g(x)=f(x)−x²?",
@@ -3339,19 +3859,23 @@
       "options": [
         {
           "text": "Strict crescătoare",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a76f0a52-f531-44a2-9e49-047efe8fd2c7"
         },
         {
           "text": "Strict descrescătoare",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7bf35909-fddb-4e4c-9d0b-28f058a1d4ef"
         },
         {
           "text": "Constantă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b2f6cead-23c4-45ac-a6d0-21211f8efe46"
         },
         {
           "text": "Nemonotonă",
-          "is_correct": false
+          "is_correct": false,
+          "id": "42538027-9134-45b0-8031-511bfc47bb8a"
         }
       ],
       "catalog": {
@@ -3360,7 +3884,8 @@
         "type_name": "Monotonie din ecuație funcțională",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3b18ec1b-3508-4455-a8f8-35ac01a37f6e"
     },
     {
       "text": "Fie f(x)=5 dacă x∈ℚ și f(x)=0 dacă x∉ℚ. Pe ce intervale cu lungime pozitivă este f monotonă?",
@@ -3371,19 +3896,23 @@
       "options": [
         {
           "text": "Pe toate intervalele",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f175ed87-3311-43d4-8a0f-37bae92b56d0"
         },
         {
           "text": "Pe niciun interval cu lungime pozitivă",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8642a34c-4f80-4cf4-8cf1-4b29f640718c"
         },
         {
           "text": "Numai pe intervale cu capete raționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "89da540f-d12d-485e-b8e9-dbb77b5b152c"
         },
         {
           "text": "Numai pe intervale cu capete iraționale",
-          "is_correct": false
+          "is_correct": false,
+          "id": "379e08d5-3925-4773-b41d-cd5b52675c49"
         }
       ],
       "catalog": {
@@ -3392,7 +3921,8 @@
         "type_name": "Funcții discontinue nemonotone pe orice interval",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8586f450-275f-4e26-9395-4c932da43176"
     },
     {
       "text": "Câte funcții strict crescătoare f:{1;2;3}→{1;2;…;8} există?",
@@ -3403,19 +3933,23 @@
       "options": [
         {
           "text": "55",
-          "is_correct": false
+          "is_correct": false,
+          "id": "72aefe04-ac94-441c-8976-c6d50ae1bddc"
         },
         {
           "text": "57",
-          "is_correct": false
+          "is_correct": false,
+          "id": "87a5fc44-629d-4fb4-8292-74d8d994e03c"
         },
         {
           "text": "56",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8352ab9e-258d-48b0-8a3e-05be7ac85f77"
         },
         {
           "text": "58",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6ad8552c-cdd2-4b61-b1c8-39f0576eeae6"
         }
       ],
       "catalog": {
@@ -3424,7 +3958,8 @@
         "type_name": "Funcții strict monotone pe mulțime finită",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "aa397d6a-c9f7-45ca-8514-d31bf5305214"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(0)=5. Care descompunere f=g+h garantează că g este strict crescătoare și h strict descrescătoare?",
@@ -3435,19 +3970,23 @@
       "options": [
         {
           "text": "g(x)=f(x)−5x, h(x)=5x",
-          "is_correct": false
+          "is_correct": false,
+          "id": "79997266-6220-41f2-88ba-25b3d394b31d"
         },
         {
           "text": "g(x)=f(x), h(x)=0",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3ce11b5e-9eac-404d-8c85-ff313b5454c2"
         },
         {
           "text": "g(x)=f(x)+5, h(x)=−5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "77e8e5da-4153-4a4c-8450-fbbfde1ed4f2"
         },
         {
           "text": "g(x)=f(x)+5x, h(x)=−5x",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7a939243-5fe5-4709-b59f-747b80c87815"
         }
       ],
       "catalog": {
@@ -3456,7 +3995,8 @@
         "type_name": "Descompunere în funcții strict monotone",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "ff6a385e-eeec-462d-a8ea-9a7c3f9220a1"
     },
     {
       "text": "Fie A={1;…;8} și f:A→A strict crescătoare. Calculați f(6).",
@@ -3467,19 +4007,23 @@
       "options": [
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "74b19b15-c6cd-43c6-9fb5-f6e5f9e70271"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "903422ae-a800-4285-92c9-080750ac9081"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fc109d59-f461-4a6e-82d9-cd718fe6cfc6"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "64a6a69e-708d-4c08-bd1d-ba1865432a05"
         }
       ],
       "catalog": {
@@ -3488,7 +4032,8 @@
         "type_name": "Aplicații monotone injective pe mulțimi finite",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "77b8386b-7175-4552-abb2-3c0d70b110f1"
     },
     {
       "text": "Fie f:ℝ→ℝ ne-descrescătoare, cu f(r)=r pentru orice r∈ℚ. Calculați f(5+√2)−√2.",
@@ -3499,19 +4044,23 @@
       "options": [
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "18fc43a3-d862-4804-abab-005d27975aa6"
         },
         {
           "text": "5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "af9b4bbd-b68a-42a4-a5d9-df6f54676445"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7790f75a-92b9-4187-a28c-7f836b336465"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c5ec180a-627c-4b9a-9fc7-58eab2f9011e"
         }
       ],
       "catalog": {
@@ -3520,8 +4069,10 @@
         "type_name": "Identitate impusă pe ℚ",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "50af02ae-069b-41d6-a823-6da44a601b37"
     }
   ],
-  "title": "Monotonia funcțiilor"
+  "title": "Monotonia funcțiilor",
+  "id": "4b1eb282-0fc6-4929-a016-24051ec9b614"
 }

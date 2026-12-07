@@ -2,6 +2,22 @@ from django.contrib.auth.models import User
 from django.db import models
 
 
+class PublishedManager(models.Manager):
+    def get_queryset(self):
+        return super().get_queryset().filter(is_archived=False)
+
+
+class CatalogEntry(models.Model):
+    catalog_id = models.UUIDField(unique=True, null=True, blank=True, editable=False)
+    is_archived = models.BooleanField(default=False)
+    objects = PublishedManager()
+    all_objects = models.Manager()
+
+    class Meta:
+        abstract = True
+        base_manager_name = 'all_objects'
+
+
 class Chapter(models.Model):
     class_level = models.IntegerField()
     slug = models.SlugField(max_length=120)
@@ -17,7 +33,7 @@ class Chapter(models.Model):
         return f"Clasa a {self.class_level}-a · {self.title}"
 
 
-class Quiz(models.Model):
+class Quiz(CatalogEntry):
     chapter = models.ForeignKey(
         Chapter,
         on_delete=models.CASCADE,
@@ -47,7 +63,7 @@ class Quiz(models.Model):
         return self.title
 
 
-class Question(models.Model):
+class Question(CatalogEntry):
     FORMAT_GRID = "grid"
     FORMAT_TRUE_FALSE = "true_false"
     FORMAT_INTERACTIVE = "interactive"
@@ -203,7 +219,7 @@ class Question(models.Model):
         return self.text[:50]
 
 
-class AnswerOption(models.Model):
+class AnswerOption(CatalogEntry):
     question = models.ForeignKey(Question, on_delete=models.CASCADE, related_name="options")
     text = models.CharField(max_length=255)
     is_correct = models.BooleanField(default=False)

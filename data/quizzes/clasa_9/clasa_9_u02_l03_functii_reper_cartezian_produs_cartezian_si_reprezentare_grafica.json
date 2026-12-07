@@ -12,19 +12,23 @@
       "options": [
         {
           "text": "{(1, -1); (1, 0); (1, 1); (2, -1); (2, 0); (2, 1)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7641dece-6943-46df-a6d3-a60ce2a13f09"
         },
         {
           "text": "{(-1, 1); (-1, 2); (0, 1); (0, 2); (1, 1); (1, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ccbbe85-0b40-4236-9772-45fab41edb72"
         },
         {
           "text": "{(1, -1); (1, 1); (2, -1); (2, 1)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b401789f-bd21-4b12-8d0e-cb1d5fc4b43a"
         },
         {
           "text": "{(1, -1); (1, 0); (1, 1)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf9a1024-2b3c-40ac-88a7-54c1cf414234"
         }
       ],
       "catalog": {
@@ -33,7 +37,8 @@
         "type_name": "Produs cartezian finit",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4632e113-229e-4bfb-9052-e7dfd7d30d08"
     },
     {
       "text": "Pe o tablă de șah goală, coloanele și liniile sunt numerotate de la 1 la 8. Un cal se află în (1, 1). Câte destinații distincte poate atinge printr-o singură mutare?",
@@ -44,19 +49,23 @@
       "options": [
         {
           "text": "1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "230a8525-6c0c-455d-b871-3e04fd7de77d"
         },
         {
           "text": "2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "25779793-7e38-4587-a71a-f130739f5883"
         },
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "01bf5b03-1437-4588-8132-411fce892930"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "197ae6c4-d058-47dd-bf10-7e126b537fe8"
         }
       ],
       "catalog": {
@@ -65,7 +74,8 @@
         "type_name": "Poziții pe tabla de șah",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e925f5e4-da31-4352-980f-572ac9d56d76"
     },
     {
       "text": "Știind că A×B={(1, 4); (1, 5); (2, 4); (2, 5)}, aflați A și B.",
@@ -76,19 +86,23 @@
       "options": [
         {
           "text": "A={4; 5}, B={1; 2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1b82be48-37d4-4350-bd7f-eeacae3a0aaf"
         },
         {
           "text": "A={1}, B={4; 5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f9019069-94d3-4126-a5a6-631d7e77fd35"
         },
         {
           "text": "A={1; 2}, B={4; 5}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7fdc5df3-7637-44e0-8064-eb0a47e90e9e"
         },
         {
           "text": "A={1; 2}, B={4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7412e89e-226f-4fed-b823-ee66fe389aa5"
         }
       ],
       "catalog": {
@@ -97,7 +111,8 @@
         "type_name": "Recuperarea factorilor produsului",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3bea032e-4b25-4cdf-99e0-390570898ed9"
     },
     {
       "text": "Fie A={1; 2}. Care sunt toate mulțimile B pentru care A×B=B×A?",
@@ -108,19 +123,23 @@
       "options": [
         {
           "text": "Numai B={1; 2}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4fd98312-9b8c-4b07-9c49-e46952347edf"
         },
         {
           "text": "Numai B=∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "41e6fa41-cce6-4b97-a38f-022868fdfb5c"
         },
         {
           "text": "Orice mulțime B",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3d12ece1-8d62-433b-a17e-32dac8665a39"
         },
         {
           "text": "B=∅ sau B={1; 2}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c56ea8c4-66ae-46bf-9419-a47b97bc4187"
         }
       ],
       "catalog": {
@@ -129,7 +148,8 @@
         "type_name": "Comutativitatea condiționată a produsului",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "eb1deba5-3030-48d7-a7da-bb3effbb2b58"
     },
     {
       "text": "Care punct aparține regiunii [−1, 3)×(0, 2]?",
@@ -140,19 +160,23 @@
       "options": [
         {
           "text": "(-1, 2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d8e27de2-3b9c-4e27-8476-d7d8113e2a5b"
         },
         {
           "text": "(3, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "83e68291-6848-4fb3-9189-055d51a905c0"
         },
         {
           "text": "(0, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5af4483c-1512-453e-86c3-0bbbf18f7e61"
         },
         {
           "text": "(-2, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b6b1c699-f50b-4edb-a03d-8dd4838e0d8d"
         }
       ],
       "catalog": {
@@ -161,7 +185,8 @@
         "type_name": "Produsul a două intervale",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "462a81af-a736-4032-a04a-76cc97c64054"
     },
     {
       "text": "Alegem uniform o pereche din A×B, unde A={1,…,6} și B={1,…,6}. Care este probabilitatea ca prima coordonată să fie pară și a doua divizibilă cu 3?",
@@ -172,19 +197,23 @@
       "options": [
         {
           "text": "-5/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d0ce0c82-ca95-49e6-a79b-8194d28a4c36"
         },
         {
           "text": "1/6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8d1e849a-1cc8-4b06-99ce-f925496da007"
         },
         {
           "text": "7/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a25750ae-bb47-483f-a2c2-a70358334c68"
         },
         {
           "text": "13/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "af53eea6-76f5-4feb-ad2e-9a4948915149"
         }
       ],
       "catalog": {
@@ -193,7 +222,8 @@
         "type_name": "Cardinal și probabilitate pe produs",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0f80f5d8-da71-42ca-912f-e863d8a6f347"
     },
     {
       "text": "Ce mulțime de puncte reprezintă {1}×[−1, 2]?",
@@ -204,19 +234,23 @@
       "options": [
         {
           "text": "Segment orizontal: y=1, −1≤x≤2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "52f0aa88-1531-4304-9595-482fac6238d4"
         },
         {
           "text": "Dreapta verticală x=1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "205f1524-2b87-4621-b09a-f3efe4716b78"
         },
         {
           "text": "Segment vertical: x=1, −1≤y≤2",
-          "is_correct": true
+          "is_correct": true,
+          "id": "38bd84ec-6752-44df-bf6f-685e8c1dc755"
         },
         {
           "text": "Dreapta orizontală y=1",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7445b54d-d692-4665-9087-c86d5b91c94b"
         }
       ],
       "catalog": {
@@ -225,7 +259,8 @@
         "type_name": "Produse cu un singleton",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "80bcbd74-ad92-42a3-893c-4e9af7ae1bcc"
     },
     {
       "text": "Ce dreaptă este descrisă în plan de ecuația 2x−6=0?",
@@ -236,19 +271,23 @@
       "options": [
         {
           "text": "y=3, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e7cc5d0b-8f9b-4586-81c7-57ad005ebcce"
         },
         {
           "text": "x=-3, paralelă cu Oy",
-          "is_correct": false
+          "is_correct": false,
+          "id": "88e8ae37-9d28-4906-9d58-54d05e50249d"
         },
         {
           "text": "y=-3, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5de6cf44-4d53-429e-930d-425a35f862bd"
         },
         {
           "text": "x=3, paralelă cu Oy",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f8e5c1dd-64c4-4ac2-bcab-480651b58f1d"
         }
       ],
       "catalog": {
@@ -257,7 +296,8 @@
         "type_name": "Drepte paralele cu axele",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "522ab60c-ed7f-4d78-b72d-b01ddb17c96a"
     },
     {
       "text": "Desenul schematic arată un dreptunghi hașurat cu toate cele patru laturi și vârfuri incluse. Etichetele indică abscisele și ordonatele extremelor. Scrieți regiunea ca produs cartezian. \\[\\begin{array}{r|ccc}3&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\&\\vert&\\text{hașurat}&\\vert\\\\1&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\\\hline y\\backslash x&-1&&2\\end{array}\\]",
@@ -268,19 +308,23 @@
       "options": [
         {
           "text": "[−1, 2]×[1, 3]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "66ceea5e-c1db-44e6-ba86-49f7862fa5ce"
         },
         {
           "text": "(−1, 2)×(1, 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "da585f17-ba30-4d29-ad19-e4e4ad30486a"
         },
         {
           "text": "[1, 3]×[−1, 2]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2b95200f-459e-4a76-92ea-27981774ab5a"
         },
         {
           "text": "[−1, 2]×(1, 3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4eab3102-9be7-4a88-a9f7-078a2735d46b"
         }
       ],
       "catalog": {
@@ -289,7 +333,8 @@
         "type_name": "Lectura unei regiuni desenate",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "1be7aced-1caf-48bc-874c-6d765f46f356"
     },
     {
       "text": "Pentru A={1,…,3}, câte perechi are relația R={(x,y)∈A×A | x≤y}?",
@@ -300,19 +345,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bb5a24bd-03ee-4ecd-a253-ebc9f49aabe4"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1779323c-69c1-4563-bac3-9c3c0539bcb2"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "281b058b-95b2-4bd6-8e25-f4d1688cf31d"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9cb4c68c-5557-430f-b286-62db00d089c6"
         }
       ],
       "catalog": {
@@ -321,7 +370,8 @@
         "type_name": "Relații ca submulțimi ale produsului",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2359d8e5-4061-4216-811b-db0536e48ba4"
     },
     {
       "text": "Fie C={1}, D={1; 2; 3}. Câte perechi ordonate de mulțimi (A,B) satisfac C×C⊆A×B⊆D×D?",
@@ -332,19 +382,23 @@
       "options": [
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8bdf5f5d-41b9-421f-94f9-96132c9dbfcb"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b10a8dca-c433-4502-a7b3-8369064f6800"
         },
         {
           "text": "16",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cebe5fd1-9989-40c9-8ce5-b6451df75697"
         },
         {
           "text": "18",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3da6c53e-1761-492f-8cfe-10db02984cba"
         }
       ],
       "catalog": {
@@ -353,7 +407,8 @@
         "type_name": "Incluziuni între produse",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e336e2e1-425b-4133-a281-31140c3ed11f"
     },
     {
       "text": "Fie A={1,…,6}. Care submulțime M⊆A×A are proprietatea ad=bc pentru ORICARE două perechi (a,b),(c,d)∈M?",
@@ -364,19 +419,23 @@
       "options": [
         {
           "text": "{(1, 2); (2, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8db3536d-d38d-4d8b-abfc-9b7387615a6b"
         },
         {
           "text": "{(1, 2); (2, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be1b1f37-e3df-48a2-800f-b7820f9404d6"
         },
         {
           "text": "{(1, 2); (2, 6)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0357af1c-c391-479e-909b-c895d771be67"
         },
         {
           "text": "{(1, 2); (2, 4)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "7c61891c-9043-4feb-acec-ad16b42ffead"
         }
       ],
       "catalog": {
@@ -385,7 +444,8 @@
         "type_name": "Submulțimi stabile la o relație",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "eedc2610-7af9-4c6d-ac00-0d9ef21094f7"
     },
     {
       "text": "Pe A={1,…,3}, definim E={(x,y) | x=y}, L={(x,y) | x≤y} și S={(x,y) | x<y}. Care relație este corectă?",
@@ -396,19 +456,23 @@
       "options": [
         {
           "text": "L=E∪S și E∩S=∅",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1ac90536-7a36-4498-b61e-9b93783de276"
         },
         {
           "text": "E=L∪S",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8bfbdcf2-3aac-4b7c-b528-a3cf561845d8"
         },
         {
           "text": "S=E∪L",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6dc4a2c4-1157-467c-aecc-5da235667794"
         },
         {
           "text": "E∩S=E",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ca1af06a-401b-433a-be51-46e2d7887deb"
         }
       ],
       "catalog": {
@@ -417,7 +481,8 @@
         "type_name": "Compararea relațiilor finite",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "50bc3be5-6cb2-4a32-93d4-fcb36391bf41"
     },
     {
       "text": "Fie A={1,…,3}, B={2;4;6;8}, C={4;8;10}. Calculați card((A×B)∖(A×C)).",
@@ -428,19 +493,23 @@
       "options": [
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "08f4c660-03ad-4b83-b041-9608421ca23b"
         },
         {
           "text": "6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8682d751-9965-43ae-80c6-64f9645b8fd9"
         },
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a5bdea2d-6cef-4e98-833f-b0ab30cfc822"
         },
         {
           "text": "8",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1be17346-1441-4eed-85d6-200cb4704d50"
         }
       ],
       "catalog": {
@@ -449,7 +518,8 @@
         "type_name": "Cardinale de produse și diferențe",
         "variant": 1,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "608b1a8d-b7ed-4505-8cd8-de1a2d84cf72"
     },
     {
       "text": "Fie A={2; 3} și B={-2; 0; 2}. Care este A×B?",
@@ -460,19 +530,23 @@
       "options": [
         {
           "text": "{(-2, 2); (-2, 3); (0, 2); (0, 3); (2, 2); (2, 3)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "21d9c9c4-80c1-42e6-942a-f27ee9c5386c"
         },
         {
           "text": "{(2, -2); (2, 2); (3, -2); (3, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7b24ef43-38f5-494b-a156-26896438756e"
         },
         {
           "text": "{(2, -2); (2, 0); (2, 2); (3, -2); (3, 0); (3, 2)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "29bf0427-8ebd-485a-8460-17e3f54a4c4b"
         },
         {
           "text": "{(2, -2); (2, 0); (2, 2)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9e1d0668-2f1c-4985-a42d-cb8138bd5f5b"
         }
       ],
       "catalog": {
@@ -481,7 +555,8 @@
         "type_name": "Produs cartezian finit",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f08d690b-3910-48f2-95ed-c9d36fdb19cd"
     },
     {
       "text": "Pe o tablă de șah goală, coloanele și liniile sunt numerotate de la 1 la 8. Un cal se află în (2, 2). Câte destinații distincte poate atinge printr-o singură mutare?",
@@ -492,19 +567,23 @@
       "options": [
         {
           "text": "3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f02d39a6-e86f-4f46-af83-141f2f9b2509"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "436f0932-6a79-44f1-8704-fa70bbeb515c"
         },
         {
           "text": "6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "925a1c02-33e5-4edf-bfc8-d11adad2de18"
         },
         {
           "text": "4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b9b2b2e0-a4f5-489f-8b86-a0d951b94f95"
         }
       ],
       "catalog": {
@@ -513,7 +592,8 @@
         "type_name": "Poziții pe tabla de șah",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "af5c97cf-fe1d-4776-9c7d-cfac7242a49e"
     },
     {
       "text": "Știind că A×B={(2, 5); (2, 6); (3, 5); (3, 6)}, aflați A și B.",
@@ -524,19 +604,23 @@
       "options": [
         {
           "text": "A={2; 3}, B={5; 6}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "566a0299-4454-413e-900d-a7ab8b7fe64e"
         },
         {
           "text": "A={5; 6}, B={2; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f62ba172-8c37-42f3-acdc-229b1ced3647"
         },
         {
           "text": "A={2}, B={5; 6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f3ca38f-3d7b-48c3-800c-e7e324a99ef5"
         },
         {
           "text": "A={2; 3}, B={5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dd09db2d-41ae-48eb-a263-a2bfcefcac48"
         }
       ],
       "catalog": {
@@ -545,7 +629,8 @@
         "type_name": "Recuperarea factorilor produsului",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d7cf232a-dfc8-42ee-b046-5eee8c070e61"
     },
     {
       "text": "Fie A={2; 3}. Care sunt toate mulțimile B pentru care A×B=B×A?",
@@ -556,19 +641,23 @@
       "options": [
         {
           "text": "Numai B={2; 3}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "732c4aa2-6c65-4197-9926-d889febe5bb6"
         },
         {
           "text": "B=∅ sau B={2; 3}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "17f19a7c-5215-4b57-8fff-f3e132515e96"
         },
         {
           "text": "Numai B=∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "09b840da-ac1a-4827-8ad8-aa66cc79d41e"
         },
         {
           "text": "Orice mulțime B",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6a45226b-3a46-439f-9a70-dfc50751c41b"
         }
       ],
       "catalog": {
@@ -577,7 +666,8 @@
         "type_name": "Comutativitatea condiționată a produsului",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "857b3e64-e25c-4a84-838d-9fcedf7e2a24"
     },
     {
       "text": "Care punct aparține regiunii [−2, 4)×(0, 3]?",
@@ -588,19 +678,23 @@
       "options": [
         {
           "text": "(4, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "628752e4-5942-4cf3-806c-d71a2a228750"
         },
         {
           "text": "(0, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a7a3613c-3bbf-4ee6-aef2-26520eb4d262"
         },
         {
           "text": "(-2, 3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b506fad0-fd88-4ecc-b83a-4ca5d476ce08"
         },
         {
           "text": "(-3, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c7f3caba-2190-467c-b24a-d34c23b55ae1"
         }
       ],
       "catalog": {
@@ -609,7 +703,8 @@
         "type_name": "Produsul a două intervale",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "f1b5f0d3-cab0-415a-b73d-1f3cb3260978"
     },
     {
       "text": "Alegem uniform o pereche din A×B, unde A={1,…,8} și B={1,…,9}. Care este probabilitatea ca prima coordonată să fie pară și a doua divizibilă cu 3?",
@@ -620,19 +715,23 @@
       "options": [
         {
           "text": "-5/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "48b78109-e34d-40ce-a98d-8212ed394f62"
         },
         {
           "text": "7/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7f158240-4f7c-476d-a76c-f94c13ccbdf9"
         },
         {
           "text": "13/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2fe5e6d5-e0cc-4bea-977e-0f0be5ed2d90"
         },
         {
           "text": "1/6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6516c09b-9bab-4ab6-adf8-0cfb2fb0fb24"
         }
       ],
       "catalog": {
@@ -641,7 +740,8 @@
         "type_name": "Cardinal și probabilitate pe produs",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "3f34a9eb-57ba-4391-9115-b4c921a55012"
     },
     {
       "text": "Ce mulțime de puncte reprezintă {2}×[−2, 3]?",
@@ -652,19 +752,23 @@
       "options": [
         {
           "text": "Segment vertical: x=2, −2≤y≤3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6e64688a-6b72-45d6-a5e9-06261cd88828"
         },
         {
           "text": "Segment orizontal: y=2, −2≤x≤3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f281fff7-9255-4e4c-a3b4-f1215aba2bd7"
         },
         {
           "text": "Dreapta verticală x=2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b7f26490-4d37-4b74-96ec-5152cb160683"
         },
         {
           "text": "Dreapta orizontală y=2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0fdd1ce8-2542-4639-aff0-fe8acf869569"
         }
       ],
       "catalog": {
@@ -673,7 +777,8 @@
         "type_name": "Produse cu un singleton",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e9705c95-22b2-40db-8e82-5ad5980874da"
     },
     {
       "text": "Ce dreaptă este descrisă în plan de ecuația 3x−12=0?",
@@ -684,19 +789,23 @@
       "options": [
         {
           "text": "y=4, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "551f908a-ab88-48b6-bbb4-245be566ceca"
         },
         {
           "text": "x=4, paralelă cu Oy",
-          "is_correct": true
+          "is_correct": true,
+          "id": "173d4da0-100b-4292-8f6b-2df3dd39efaa"
         },
         {
           "text": "x=-4, paralelă cu Oy",
-          "is_correct": false
+          "is_correct": false,
+          "id": "304a8c58-4049-4170-b11c-48e9620051cf"
         },
         {
           "text": "y=-4, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2d218773-891f-4d56-8325-729bdcefeafb"
         }
       ],
       "catalog": {
@@ -705,7 +814,8 @@
         "type_name": "Drepte paralele cu axele",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e00e08ad-fa45-4b25-a48b-e5cbf3a19af5"
     },
     {
       "text": "Desenul schematic arată un dreptunghi hașurat cu toate cele patru laturi și vârfuri incluse. Etichetele indică abscisele și ordonatele extremelor. Scrieți regiunea ca produs cartezian. \\[\\begin{array}{r|ccc}4&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\&\\vert&\\text{hașurat}&\\vert\\\\1&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\\\hline y\\backslash x&-2&&3\\end{array}\\]",
@@ -716,19 +826,23 @@
       "options": [
         {
           "text": "(−2, 3)×(1, 4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f8b659fd-0644-48b8-9994-1f549be51901"
         },
         {
           "text": "[1, 4]×[−2, 3]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ead33016-2d6a-48c4-97d8-a8087c804175"
         },
         {
           "text": "[−2, 3]×[1, 4]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "dc772629-d78b-46aa-b1b6-7b2ed1666b9a"
         },
         {
           "text": "[−2, 3]×(1, 4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c4ed238f-3605-4823-a8ec-7cfe0ce49f78"
         }
       ],
       "catalog": {
@@ -737,7 +851,8 @@
         "type_name": "Lectura unei regiuni desenate",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "d88c1bad-8085-4224-92a4-b7d8a2e24413"
     },
     {
       "text": "Pentru A={1,…,4}, câte perechi are relația R={(x,y)∈A×A | x≤y}?",
@@ -748,19 +863,23 @@
       "options": [
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5701542d-515a-4b24-b2f3-45cafb5e6177"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1ce23784-e92b-4a11-8475-2023ff6f09ea"
         },
         {
           "text": "12",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e32cbbaf-820a-4536-ae6f-fb51d3544738"
         },
         {
           "text": "10",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a3b7b536-85fb-4660-b08c-03cc6fb6ca0e"
         }
       ],
       "catalog": {
@@ -769,7 +888,8 @@
         "type_name": "Relații ca submulțimi ale produsului",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "cda8baed-abd6-43e2-8b26-079116c4eb06"
     },
     {
       "text": "Fie C={2}, D={2; 3; 4}. Câte perechi ordonate de mulțimi (A,B) satisfac C×C⊆A×B⊆D×D?",
@@ -780,19 +900,23 @@
       "options": [
         {
           "text": "16",
-          "is_correct": true
+          "is_correct": true,
+          "id": "30d0cb4c-0370-4a2b-b52b-e9c6e01eec89"
         },
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e54d4b01-32c5-4c64-9268-3bb669fda10d"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2613e290-0f3c-407e-9432-33c67c908e0d"
         },
         {
           "text": "18",
-          "is_correct": false
+          "is_correct": false,
+          "id": "781f3a8d-2fa8-4d97-a283-9d944e4d3fa3"
         }
       ],
       "catalog": {
@@ -801,7 +925,8 @@
         "type_name": "Incluziuni între produse",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b8ea4b68-7459-4cca-937c-472acccb7595"
     },
     {
       "text": "Fie A={1,…,9}. Care submulțime M⊆A×A are proprietatea ad=bc pentru ORICARE două perechi (a,b),(c,d)∈M?",
@@ -812,19 +937,23 @@
       "options": [
         {
           "text": "{(2, 4); (3, 7)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4ff93f4d-3f01-4fd8-8ffd-6a273554685d"
         },
         {
           "text": "{(2, 4); (3, 6)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2b3bf5ec-e81c-429e-bdc9-fd9b8983cab1"
         },
         {
           "text": "{(2, 4); (3, 3)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7f45838f-92dc-4a26-b9a9-b238df44ee39"
         },
         {
           "text": "{(2, 4); (3, 9)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "08cffeed-4b74-428d-872c-9512ffd51be9"
         }
       ],
       "catalog": {
@@ -833,7 +962,8 @@
         "type_name": "Submulțimi stabile la o relație",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4096d191-2573-4b8f-bda1-e349d2f56663"
     },
     {
       "text": "Pe A={1,…,4}, definim E={(x,y) | x=y}, L={(x,y) | x≤y} și S={(x,y) | x<y}. Care relație este corectă?",
@@ -844,19 +974,23 @@
       "options": [
         {
           "text": "E=L∪S",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c8fe3a33-2727-4d1a-8fab-2a3df2a954e5"
         },
         {
           "text": "S=E∪L",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4068fb54-f74a-41ff-8155-ca2f24ebab02"
         },
         {
           "text": "L=E∪S și E∩S=∅",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f225dd3c-f9af-45c9-a612-6eec84750c79"
         },
         {
           "text": "E∩S=E",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e5f50663-e012-4223-ab44-53476744fa53"
         }
       ],
       "catalog": {
@@ -865,7 +999,8 @@
         "type_name": "Compararea relațiilor finite",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "46d9f5bb-92f5-4b6f-8ada-faae79484860"
     },
     {
       "text": "Fie A={1,…,4}, B={2;4;6;8}, C={4;8;10}. Calculați card((A×B)∖(A×C)).",
@@ -876,19 +1011,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "94ff2173-715d-4245-888d-2bed72e03b87"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dcd6db69-3632-49b9-b0ac-89547c453e59"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "87b881e9-310b-4de0-905d-81f17b549b9b"
         },
         {
           "text": "8",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f0f241ef-b1f5-49f6-b71c-9c052717ae41"
         }
       ],
       "catalog": {
@@ -897,7 +1036,8 @@
         "type_name": "Cardinale de produse și diferențe",
         "variant": 2,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4db07b94-036f-4589-9987-154e2f6e4484"
     },
     {
       "text": "Fie A={3; 4} și B={-3; 0; 3}. Care este A×B?",
@@ -908,19 +1048,23 @@
       "options": [
         {
           "text": "{(3, -3); (3, 0); (3, 3); (4, -3); (4, 0); (4, 3)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9acfafc4-df89-4cee-886d-db9372a07672"
         },
         {
           "text": "{(-3, 3); (-3, 4); (0, 3); (0, 4); (3, 3); (3, 4)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0eafeace-0b2e-4c9a-bd6a-6ad642e6e37b"
         },
         {
           "text": "{(3, -3); (3, 3); (4, -3); (4, 3)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "20c5b12f-d118-4237-ba76-64a25e8144e0"
         },
         {
           "text": "{(3, -3); (3, 0); (3, 3)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8760bdfb-4fc1-4736-8f05-33f2bd3c9dea"
         }
       ],
       "catalog": {
@@ -929,7 +1073,8 @@
         "type_name": "Produs cartezian finit",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "dd66519f-60ca-423c-b5a3-2a208a4c1c1e"
     },
     {
       "text": "Pe o tablă de șah goală, coloanele și liniile sunt numerotate de la 1 la 8. Un cal se află în (3, 3). Câte destinații distincte poate atinge printr-o singură mutare?",
@@ -940,19 +1085,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "066e49f3-9c4e-4af4-be7a-f25c8cdd0964"
         },
         {
           "text": "8",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0697d834-0ba6-4680-bc96-e39bf7ce3f73"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "69a97269-0be2-491b-8e88-8b616d7a1e49"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "da437a80-b434-48fb-a56b-29ba2ac0899a"
         }
       ],
       "catalog": {
@@ -961,7 +1110,8 @@
         "type_name": "Poziții pe tabla de șah",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "2f4a3f93-1755-4ae2-8d92-096d834b81e5"
     },
     {
       "text": "Știind că A×B={(3, 6); (3, 7); (4, 6); (4, 7)}, aflați A și B.",
@@ -972,19 +1122,23 @@
       "options": [
         {
           "text": "A={6; 7}, B={3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "021d36ea-a93e-45cb-9314-2fa897b1eda7"
         },
         {
           "text": "A={3}, B={6; 7}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "623018fd-c083-401d-8b09-3a27ae5dc728"
         },
         {
           "text": "A={3; 4}, B={6; 7}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "40642ad8-f5d3-4dbf-9e5c-d83fbf64a2f0"
         },
         {
           "text": "A={3; 4}, B={6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f67e9cb5-f98d-45f6-8e31-2b1727cf324e"
         }
       ],
       "catalog": {
@@ -993,7 +1147,8 @@
         "type_name": "Recuperarea factorilor produsului",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "54a777ed-1eb5-4c2a-990a-750ada3d6bf7"
     },
     {
       "text": "Fie A={3; 4}. Care sunt toate mulțimile B pentru care A×B=B×A?",
@@ -1004,19 +1159,23 @@
       "options": [
         {
           "text": "Numai B={3; 4}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "95b1555d-02ae-4990-bf2f-502a085128b9"
         },
         {
           "text": "Numai B=∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "994ee296-080b-443e-a1ca-e1aa1699e2c0"
         },
         {
           "text": "Orice mulțime B",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7b874a58-6cd3-466e-ba10-0f3d24222d0d"
         },
         {
           "text": "B=∅ sau B={3; 4}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6b7873bd-14c3-4a8f-ac9d-4e04bc4405ca"
         }
       ],
       "catalog": {
@@ -1025,7 +1184,8 @@
         "type_name": "Comutativitatea condiționată a produsului",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5a7dea51-8cac-4e7b-a868-9b592fa3c4b7"
     },
     {
       "text": "Care punct aparține regiunii [−3, 5)×(0, 4]?",
@@ -1036,19 +1196,23 @@
       "options": [
         {
           "text": "(-3, 4)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1917329e-7488-418e-9a97-397051c44bc8"
         },
         {
           "text": "(5, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "16ba09db-834d-4d5f-8642-6178318419dd"
         },
         {
           "text": "(0, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9e1df743-0d57-4ade-893f-b8b2c73e84bb"
         },
         {
           "text": "(-4, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5d22c002-6375-4030-979f-25529af70b8a"
         }
       ],
       "catalog": {
@@ -1057,7 +1221,8 @@
         "type_name": "Produsul a două intervale",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "482aed6c-c1b7-47a0-9a9f-1e2d6198c445"
     },
     {
       "text": "Alegem uniform o pereche din A×B, unde A={1,…,10} și B={1,…,12}. Care este probabilitatea ca prima coordonată să fie pară și a doua divizibilă cu 3?",
@@ -1068,19 +1233,23 @@
       "options": [
         {
           "text": "-5/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c3cadc46-d06f-4e00-ba77-8520d9d1cbdd"
         },
         {
           "text": "1/6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2d5760b0-0483-400b-82ef-05eb8afacd92"
         },
         {
           "text": "7/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "391fa2d5-2212-4b96-b671-12b23569541b"
         },
         {
           "text": "13/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "80f76b2e-7892-4135-8c22-03cae5b8c358"
         }
       ],
       "catalog": {
@@ -1089,7 +1258,8 @@
         "type_name": "Cardinal și probabilitate pe produs",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6f5bf9dd-1b53-4892-9d0b-67f8d5c80cd6"
     },
     {
       "text": "Ce mulțime de puncte reprezintă {3}×[−3, 4]?",
@@ -1100,19 +1270,23 @@
       "options": [
         {
           "text": "Segment orizontal: y=3, −3≤x≤4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "31701f22-51c9-46fd-9279-d0b6d6e74db5"
         },
         {
           "text": "Dreapta verticală x=3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8a63bc30-ce2c-4414-a042-71859aff61ea"
         },
         {
           "text": "Segment vertical: x=3, −3≤y≤4",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1dea5cb1-cd19-4491-a785-1e9048630343"
         },
         {
           "text": "Dreapta orizontală y=3",
-          "is_correct": false
+          "is_correct": false,
+          "id": "47d453d1-4fd7-4284-a7f4-4e9feaf6a645"
         }
       ],
       "catalog": {
@@ -1121,7 +1295,8 @@
         "type_name": "Produse cu un singleton",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "fb946f6a-e2c3-4a89-84be-6c09f716818d"
     },
     {
       "text": "Ce dreaptă este descrisă în plan de ecuația 4x−20=0?",
@@ -1132,19 +1307,23 @@
       "options": [
         {
           "text": "y=5, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "317851ed-68d9-43c6-8138-6f15fc9c1eb7"
         },
         {
           "text": "x=-5, paralelă cu Oy",
-          "is_correct": false
+          "is_correct": false,
+          "id": "24e0ea85-f087-4adb-bb09-7cccd3ff1e63"
         },
         {
           "text": "y=-5, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a83b8db3-b8c4-41b2-95cd-e05311e8de63"
         },
         {
           "text": "x=5, paralelă cu Oy",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0a90d4d9-4cde-455e-bae9-d2da44add22e"
         }
       ],
       "catalog": {
@@ -1153,7 +1332,8 @@
         "type_name": "Drepte paralele cu axele",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "334e705c-27a6-4eb6-8e9c-374294feb2f7"
     },
     {
       "text": "Desenul schematic arată un dreptunghi hașurat cu toate cele patru laturi și vârfuri incluse. Etichetele indică abscisele și ordonatele extremelor. Scrieți regiunea ca produs cartezian. \\[\\begin{array}{r|ccc}5&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\&\\vert&\\text{hașurat}&\\vert\\\\1&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\\\hline y\\backslash x&-3&&4\\end{array}\\]",
@@ -1164,19 +1344,23 @@
       "options": [
         {
           "text": "[−3, 4]×[1, 5]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c842c676-5242-4845-b844-a758e82191d2"
         },
         {
           "text": "(−3, 4)×(1, 5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3b085391-d703-4f2c-b71e-84a221740932"
         },
         {
           "text": "[1, 5]×[−3, 4]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f4e7ae1f-24d7-44c3-a9bd-6c85a15cab21"
         },
         {
           "text": "[−3, 4]×(1, 5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "99c6e0fb-c7e4-44c7-b3d7-59238a1f2966"
         }
       ],
       "catalog": {
@@ -1185,7 +1369,8 @@
         "type_name": "Lectura unei regiuni desenate",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7340fbad-9bb5-4f00-a245-44b07c8b6746"
     },
     {
       "text": "Pentru A={1,…,5}, câte perechi are relația R={(x,y)∈A×A | x≤y}?",
@@ -1196,19 +1381,23 @@
       "options": [
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a4c4dc76-6b27-4425-bdb6-f68b7a122a35"
         },
         {
           "text": "15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8a7e8759-517e-46ed-bc17-ad080c9a03ce"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4fb84de1-7165-4d96-9695-97c8b016f5b4"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "164b2349-2889-449c-8f8b-d7a45f4e7a2f"
         }
       ],
       "catalog": {
@@ -1217,7 +1406,8 @@
         "type_name": "Relații ca submulțimi ale produsului",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "76e59b6d-d0a1-4447-a144-0b8cf4ce1578"
     },
     {
       "text": "Fie C={3}, D={3; 4; 5}. Câte perechi ordonate de mulțimi (A,B) satisfac C×C⊆A×B⊆D×D?",
@@ -1228,19 +1418,23 @@
       "options": [
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "427446fd-32b9-4a9a-978a-8f25feac5726"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c4ceab1-edd8-4d59-b17b-e62d005c6abf"
         },
         {
           "text": "16",
-          "is_correct": true
+          "is_correct": true,
+          "id": "8c9ed993-c659-4794-95a4-2a53e5f0f746"
         },
         {
           "text": "18",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ab59b27e-8782-40fc-a8e3-0194e3160566"
         }
       ],
       "catalog": {
@@ -1249,7 +1443,8 @@
         "type_name": "Incluziuni între produse",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5c4ac621-0432-476b-9dbc-d000bd122818"
     },
     {
       "text": "Fie A={1,…,12}. Care submulțime M⊆A×A are proprietatea ad=bc pentru ORICARE două perechi (a,b),(c,d)∈M?",
@@ -1260,19 +1455,23 @@
       "options": [
         {
           "text": "{(3, 6); (4, 9)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e05bc3e3-01bb-4a1d-b215-a33ed0c7ff02"
         },
         {
           "text": "{(3, 6); (4, 4)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "27931c4a-9143-4c47-ac56-ce0905e53d22"
         },
         {
           "text": "{(3, 6); (4, 12)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9d72c53e-f352-45e2-9762-2847b299a801"
         },
         {
           "text": "{(3, 6); (4, 8)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9d6355b3-6ef3-4998-8e52-617f4118023c"
         }
       ],
       "catalog": {
@@ -1281,7 +1480,8 @@
         "type_name": "Submulțimi stabile la o relație",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "18754ae1-4d1d-4fb1-9586-7ddf6bceeee3"
     },
     {
       "text": "Pe A={1,…,5}, definim E={(x,y) | x=y}, L={(x,y) | x≤y} și S={(x,y) | x<y}. Care relație este corectă?",
@@ -1292,19 +1492,23 @@
       "options": [
         {
           "text": "L=E∪S și E∩S=∅",
-          "is_correct": true
+          "is_correct": true,
+          "id": "12f8c330-8888-40a7-8e57-1e722ad50fac"
         },
         {
           "text": "E=L∪S",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4fbee5f0-82b3-4aaf-be17-a2a4c6bd4db4"
         },
         {
           "text": "S=E∪L",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5fe12a7a-e875-46d8-892f-d1e3247b61c4"
         },
         {
           "text": "E∩S=E",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9d5e13ba-82a6-4429-bd5c-ed762145d163"
         }
       ],
       "catalog": {
@@ -1313,7 +1517,8 @@
         "type_name": "Compararea relațiilor finite",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6e848568-49b4-4b01-86cf-78e97f810050"
     },
     {
       "text": "Fie A={1,…,5}, B={2;4;6;8}, C={4;8;10}. Calculați card((A×B)∖(A×C)).",
@@ -1324,19 +1529,23 @@
       "options": [
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0054d8d1-73c5-4b7f-8a08-52c638b8cf8f"
         },
         {
           "text": "10",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9e21bce3-a982-406a-b69d-8fc0be306eb8"
         },
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bbce4e32-c47b-40dc-bb6c-ccca1f43c5e3"
         },
         {
           "text": "12",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cdccbb18-9f91-42c4-bb04-8adf3f28308a"
         }
       ],
       "catalog": {
@@ -1345,7 +1554,8 @@
         "type_name": "Cardinale de produse și diferențe",
         "variant": 3,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "918f50a7-41dc-4a25-a1bb-fdff7beae76e"
     },
     {
       "text": "Fie A={4; 5} și B={-4; 0; 4}. Care este A×B?",
@@ -1356,19 +1566,23 @@
       "options": [
         {
           "text": "{(-4, 4); (-4, 5); (0, 4); (0, 5); (4, 4); (4, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be5849b0-e1d6-4f81-9ee1-19d4f08a3056"
         },
         {
           "text": "{(4, -4); (4, 4); (5, -4); (5, 4)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "01252017-2b2b-4f4e-98a9-820703fe91d8"
         },
         {
           "text": "{(4, -4); (4, 0); (4, 4); (5, -4); (5, 0); (5, 4)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d91e1c2a-5a92-4e61-aba9-428c3b27f327"
         },
         {
           "text": "{(4, -4); (4, 0); (4, 4)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "28eebd73-a499-4960-8378-b7060ca580ec"
         }
       ],
       "catalog": {
@@ -1377,7 +1591,8 @@
         "type_name": "Produs cartezian finit",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "7cf1f8b6-6e95-40be-b002-58ac3a020237"
     },
     {
       "text": "Pe o tablă de șah goală, coloanele și liniile sunt numerotate de la 1 la 8. Un cal se află în (4, 4). Câte destinații distincte poate atinge printr-o singură mutare?",
@@ -1388,19 +1603,23 @@
       "options": [
         {
           "text": "7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f0ab63a3-57f7-4bc5-a910-e28fe33ca400"
         },
         {
           "text": "9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf4a1f78-a125-43b7-a3f6-8dba38119bf0"
         },
         {
           "text": "10",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7d587c50-d10a-40f0-af09-61e43e542c9c"
         },
         {
           "text": "8",
-          "is_correct": true
+          "is_correct": true,
+          "id": "231a9c5f-a273-434a-bd6e-152c9eb21345"
         }
       ],
       "catalog": {
@@ -1409,7 +1628,8 @@
         "type_name": "Poziții pe tabla de șah",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5ca571af-8791-4982-8d68-16da90c8253d"
     },
     {
       "text": "Știind că A×B={(4, 7); (4, 8); (5, 7); (5, 8)}, aflați A și B.",
@@ -1420,19 +1640,23 @@
       "options": [
         {
           "text": "A={4; 5}, B={7; 8}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6b117c1d-41f3-416f-a164-b206d31768ea"
         },
         {
           "text": "A={7; 8}, B={4; 5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7b31ee4a-f126-4812-bf87-4600524d82f9"
         },
         {
           "text": "A={4}, B={7; 8}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ec415c3c-71f2-41aa-bccb-8659f813520d"
         },
         {
           "text": "A={4; 5}, B={7}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5b8f8ff5-a905-4ad6-a788-cd8ee8f2cc3d"
         }
       ],
       "catalog": {
@@ -1441,7 +1665,8 @@
         "type_name": "Recuperarea factorilor produsului",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4206326c-0334-4490-905e-60da7b87951e"
     },
     {
       "text": "Fie A={4; 5}. Care sunt toate mulțimile B pentru care A×B=B×A?",
@@ -1452,19 +1677,23 @@
       "options": [
         {
           "text": "Numai B={4; 5}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "efff2c13-9d3b-493d-9ce5-29d764911347"
         },
         {
           "text": "B=∅ sau B={4; 5}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "eb168ef8-95ed-4460-9b44-3e7a02a0a334"
         },
         {
           "text": "Numai B=∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "390a052f-0aa5-4daa-a0aa-8b8d363a20da"
         },
         {
           "text": "Orice mulțime B",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ed4f6cce-705f-4de0-9234-1feb47ea4ec2"
         }
       ],
       "catalog": {
@@ -1473,7 +1702,8 @@
         "type_name": "Comutativitatea condiționată a produsului",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "8b0ea62d-db84-4e9c-8777-333fc11ff4a3"
     },
     {
       "text": "Care punct aparține regiunii [−4, 6)×(0, 5]?",
@@ -1484,19 +1714,23 @@
       "options": [
         {
           "text": "(6, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f7bb15b5-cefb-48d5-868f-203654a2bb92"
         },
         {
           "text": "(0, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9131f3a9-8744-458d-99fc-1ab5ec5fe57f"
         },
         {
           "text": "(-4, 5)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "341e80a6-2044-4e23-948d-43c2be7dfeea"
         },
         {
           "text": "(-5, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "676d4442-1093-496f-aaf6-22dbada8e706"
         }
       ],
       "catalog": {
@@ -1505,7 +1739,8 @@
         "type_name": "Produsul a două intervale",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "e2bd295a-947a-4460-8818-961e81c811a7"
     },
     {
       "text": "Alegem uniform o pereche din A×B, unde A={1,…,12} și B={1,…,15}. Care este probabilitatea ca prima coordonată să fie pară și a doua divizibilă cu 3?",
@@ -1516,19 +1751,23 @@
       "options": [
         {
           "text": "-5/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7e8ea8bc-92a5-4126-9426-d3d77ace694b"
         },
         {
           "text": "7/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ad363427-93d0-47ca-b600-d4969b71ddc9"
         },
         {
           "text": "13/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4f9f730e-9974-4431-ac6f-4dc363346064"
         },
         {
           "text": "1/6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "69ae5826-dc72-4e74-8ac2-1c62cac78ba4"
         }
       ],
       "catalog": {
@@ -1537,7 +1776,8 @@
         "type_name": "Cardinal și probabilitate pe produs",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "0bb518e7-e8a8-479d-a315-d3699671fb31"
     },
     {
       "text": "Ce mulțime de puncte reprezintă {4}×[−4, 5]?",
@@ -1548,19 +1788,23 @@
       "options": [
         {
           "text": "Segment vertical: x=4, −4≤y≤5",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f02db4ec-cf70-4aa6-a6f6-a0176bf76e92"
         },
         {
           "text": "Segment orizontal: y=4, −4≤x≤5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8339f776-197f-42ed-84c5-dc98ce817e4a"
         },
         {
           "text": "Dreapta verticală x=4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "63984009-ec81-4c53-96bb-59303522a0d3"
         },
         {
           "text": "Dreapta orizontală y=4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "745c0a62-8f75-43d6-9f6e-523ad4362c3c"
         }
       ],
       "catalog": {
@@ -1569,7 +1813,8 @@
         "type_name": "Produse cu un singleton",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "abbed12f-8d41-4fe5-a0f7-2cf565c82ab4"
     },
     {
       "text": "Ce dreaptă este descrisă în plan de ecuația 5x−30=0?",
@@ -1580,19 +1825,23 @@
       "options": [
         {
           "text": "y=6, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f5a0cd2-de5c-48c4-9fe8-9d9a6184a54a"
         },
         {
           "text": "x=6, paralelă cu Oy",
-          "is_correct": true
+          "is_correct": true,
+          "id": "cc5ac268-9690-4f60-b342-9694fa48c610"
         },
         {
           "text": "x=-6, paralelă cu Oy",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1c442145-aca2-4199-baa4-5df13c461ceb"
         },
         {
           "text": "y=-6, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7973cf32-0162-4362-be8a-8304ebf663a1"
         }
       ],
       "catalog": {
@@ -1601,7 +1850,8 @@
         "type_name": "Drepte paralele cu axele",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a121331a-8c80-4c7a-b2a9-3ed36b9b3bc0"
     },
     {
       "text": "Desenul schematic arată un dreptunghi hașurat cu toate cele patru laturi și vârfuri incluse. Etichetele indică abscisele și ordonatele extremelor. Scrieți regiunea ca produs cartezian. \\[\\begin{array}{r|ccc}6&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\&\\vert&\\text{hașurat}&\\vert\\\\1&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\\\hline y\\backslash x&-4&&5\\end{array}\\]",
@@ -1612,19 +1862,23 @@
       "options": [
         {
           "text": "(−4, 5)×(1, 6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "90b0092b-bf6b-4728-a228-14ce751d3918"
         },
         {
           "text": "[1, 6]×[−4, 5]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1f8e88b4-88cb-4402-96d6-dc1cc8e084ee"
         },
         {
           "text": "[−4, 5]×[1, 6]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e14414fd-90f8-431f-b972-11cb3e91ae48"
         },
         {
           "text": "[−4, 5]×(1, 6)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fd238784-7077-47f7-8035-4e7493204d1c"
         }
       ],
       "catalog": {
@@ -1633,7 +1887,8 @@
         "type_name": "Lectura unei regiuni desenate",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "a7a75f1f-03b7-4ca6-a42f-dacaaecf6134"
     },
     {
       "text": "Pentru A={1,…,6}, câte perechi are relația R={(x,y)∈A×A | x≤y}?",
@@ -1644,19 +1899,23 @@
       "options": [
         {
           "text": "20",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5c8067f7-f501-47f6-b946-145c412e1812"
         },
         {
           "text": "22",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3314c335-a574-43d5-b8e2-f79afea9c878"
         },
         {
           "text": "23",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a236978d-8fee-4ae5-8de7-c3f8d36d6fbc"
         },
         {
           "text": "21",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4bf9e2e6-0db8-486d-8310-b5007c470e46"
         }
       ],
       "catalog": {
@@ -1665,7 +1924,8 @@
         "type_name": "Relații ca submulțimi ale produsului",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "30c564ed-bdc3-40b3-91d2-881866a1f146"
     },
     {
       "text": "Fie C={4}, D={4; 5; 6}. Câte perechi ordonate de mulțimi (A,B) satisfac C×C⊆A×B⊆D×D?",
@@ -1676,19 +1936,23 @@
       "options": [
         {
           "text": "16",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5df61019-e8f4-4af6-85be-29835cbec051"
         },
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4fab9dc9-3c6e-4d68-ab8b-34cb17efab08"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9ff5a1c1-1611-4e81-84dd-0ae6973053fd"
         },
         {
           "text": "18",
-          "is_correct": false
+          "is_correct": false,
+          "id": "06be62e2-6b25-45b2-bc96-86e5db28a8ab"
         }
       ],
       "catalog": {
@@ -1697,7 +1961,8 @@
         "type_name": "Incluziuni între produse",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5589bef7-a1f2-46ea-8e07-2a72b4f9447c"
     },
     {
       "text": "Fie A={1,…,15}. Care submulțime M⊆A×A are proprietatea ad=bc pentru ORICARE două perechi (a,b),(c,d)∈M?",
@@ -1708,19 +1973,23 @@
       "options": [
         {
           "text": "{(4, 8); (5, 11)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b85cb569-ade1-404a-b88f-d380caf154f5"
         },
         {
           "text": "{(4, 8); (5, 10)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bf8b5ed7-928d-4e03-95cf-b062bfda9f92"
         },
         {
           "text": "{(4, 8); (5, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0c710c06-7cb7-4916-94ef-7e36865ca803"
         },
         {
           "text": "{(4, 8); (5, 15)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4c6e57a0-128a-4f4c-ad66-67e5639ed274"
         }
       ],
       "catalog": {
@@ -1729,7 +1998,8 @@
         "type_name": "Submulțimi stabile la o relație",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "faced1de-1cc5-43a4-99ba-63882eb212e4"
     },
     {
       "text": "Pe A={1,…,6}, definim E={(x,y) | x=y}, L={(x,y) | x≤y} și S={(x,y) | x<y}. Care relație este corectă?",
@@ -1740,19 +2010,23 @@
       "options": [
         {
           "text": "E=L∪S",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0271b9f2-d83b-4139-aa21-6b7b64a25056"
         },
         {
           "text": "S=E∪L",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8861ad1b-59c9-4538-8c00-c4aae6accb78"
         },
         {
           "text": "L=E∪S și E∩S=∅",
-          "is_correct": true
+          "is_correct": true,
+          "id": "99e97cf3-0dad-469a-a198-4c2d5611d724"
         },
         {
           "text": "E∩S=E",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1b736ae4-8805-4502-866c-d14692cad145"
         }
       ],
       "catalog": {
@@ -1761,7 +2035,8 @@
         "type_name": "Compararea relațiilor finite",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b738354b-1640-44e3-9070-329c2dc91676"
     },
     {
       "text": "Fie A={1,…,6}, B={2;4;6;8}, C={4;8;10}. Calculați card((A×B)∖(A×C)).",
@@ -1772,19 +2047,23 @@
       "options": [
         {
           "text": "11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e0c65dc9-f1de-48f6-9a81-7c1c2fa4b26d"
         },
         {
           "text": "13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "56ce3e5b-0e20-4425-90cd-c8c7579071f9"
         },
         {
           "text": "14",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f8f79385-186d-4480-9b6d-d3511c63f8f7"
         },
         {
           "text": "12",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c6910b94-1bc4-4fde-995a-0dc8ae1276b6"
         }
       ],
       "catalog": {
@@ -1793,7 +2072,8 @@
         "type_name": "Cardinale de produse și diferențe",
         "variant": 4,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "b1687423-685d-44d5-8330-801804db4e37"
     },
     {
       "text": "Fie A={5; 6} și B={-5; 0; 5}. Care este A×B?",
@@ -1804,19 +2084,23 @@
       "options": [
         {
           "text": "{(5, -5); (5, 0); (5, 5); (6, -5); (6, 0); (6, 5)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "67bd0110-04b4-429a-bc5d-6f399d0955ac"
         },
         {
           "text": "{(-5, 5); (-5, 6); (0, 5); (0, 6); (5, 5); (5, 6)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "295399f1-b10c-468c-957c-77fb6329efa6"
         },
         {
           "text": "{(5, -5); (5, 5); (6, -5); (6, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "09606908-8a19-4b2c-8599-09498245e7bf"
         },
         {
           "text": "{(5, -5); (5, 0); (5, 5)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ff67bc8-e9e9-4538-beed-517bafb3a775"
         }
       ],
       "catalog": {
@@ -1825,7 +2109,8 @@
         "type_name": "Produs cartezian finit",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "03e28e90-f3d5-49ca-affc-72ef69763baa"
     },
     {
       "text": "Pe o tablă de șah goală, coloanele și liniile sunt numerotate de la 1 la 8. Un cal se află în (8, 7). Câte destinații distincte poate atinge printr-o singură mutare?",
@@ -1836,19 +2121,23 @@
       "options": [
         {
           "text": "2",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5187f5b0-e577-4840-838b-357746692d97"
         },
         {
           "text": "3",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a344fee2-752c-4de3-a8b3-aa7be8a90348"
         },
         {
           "text": "4",
-          "is_correct": false
+          "is_correct": false,
+          "id": "545c8175-7660-4887-a531-17e0dee64309"
         },
         {
           "text": "5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1f9995d1-970a-4dc4-8b33-4f947dca6b02"
         }
       ],
       "catalog": {
@@ -1857,7 +2146,8 @@
         "type_name": "Poziții pe tabla de șah",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "bd803ceb-d21f-46d2-b5d2-8f94952acfed"
     },
     {
       "text": "Știind că A×B={(5, 8); (5, 9); (6, 8); (6, 9)}, aflați A și B.",
@@ -1868,19 +2158,23 @@
       "options": [
         {
           "text": "A={8; 9}, B={5; 6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2d204905-30ab-4228-beb6-a355ddf407dd"
         },
         {
           "text": "A={5}, B={8; 9}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "f9fd1f88-0686-4c23-8fb4-716f4de7fea3"
         },
         {
           "text": "A={5; 6}, B={8; 9}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "05a4f907-71cd-49f6-9ba2-b76c6aba45f3"
         },
         {
           "text": "A={5; 6}, B={8}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e5020e59-9cfd-4fd3-acac-75488d0b9569"
         }
       ],
       "catalog": {
@@ -1889,7 +2183,8 @@
         "type_name": "Recuperarea factorilor produsului",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "377bab6b-8a7a-46ec-a455-8af7e908ccbc"
     },
     {
       "text": "Fie A={5; 6}. Care sunt toate mulțimile B pentru care A×B=B×A?",
@@ -1900,19 +2195,23 @@
       "options": [
         {
           "text": "Numai B={5; 6}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "be4a1405-c5b4-4336-a7a7-a02343fc0a48"
         },
         {
           "text": "Numai B=∅",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4fbf062e-f931-4a6e-9b1c-7b9841b0bb6c"
         },
         {
           "text": "Orice mulțime B",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4afd5d59-3d9f-4e3b-8dd8-515957f67a45"
         },
         {
           "text": "B=∅ sau B={5; 6}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "72c4139e-d981-4f68-bf27-df012e2de7b3"
         }
       ],
       "catalog": {
@@ -1921,7 +2220,8 @@
         "type_name": "Comutativitatea condiționată a produsului",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "89c78856-368f-4361-81f2-5d75d2577029"
     },
     {
       "text": "Care punct aparține regiunii [−5, 7)×(0, 6]?",
@@ -1932,19 +2232,23 @@
       "options": [
         {
           "text": "(-5, 6)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a3acc750-5592-478b-ba9c-6fd112b4b093"
         },
         {
           "text": "(7, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c4f63b7e-76c3-4dbc-85b6-e309af8675c0"
         },
         {
           "text": "(0, 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "090db748-0d38-42ad-b965-dae86afdf915"
         },
         {
           "text": "(-6, 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "418d8661-eec1-432c-b561-43b47885f3df"
         }
       ],
       "catalog": {
@@ -1953,7 +2257,8 @@
         "type_name": "Produsul a două intervale",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "869c2c80-9918-40ba-87a5-3ec9c52acffa"
     },
     {
       "text": "Alegem uniform o pereche din A×B, unde A={1,…,14} și B={1,…,18}. Care este probabilitatea ca prima coordonată să fie pară și a doua divizibilă cu 3?",
@@ -1964,19 +2269,23 @@
       "options": [
         {
           "text": "-5/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9da2e586-dfaa-470a-8807-9a69139c6c11"
         },
         {
           "text": "1/6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "15b33b85-9736-47f8-8194-1b2e1e318164"
         },
         {
           "text": "7/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fc2e6279-3264-4daa-8aaa-307ce0fbb66d"
         },
         {
           "text": "13/6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "49abdc09-379e-419d-881d-b62fd6d03009"
         }
       ],
       "catalog": {
@@ -1985,7 +2294,8 @@
         "type_name": "Cardinal și probabilitate pe produs",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "984a6785-50f8-4c14-b0aa-1311d69abc0f"
     },
     {
       "text": "Ce mulțime de puncte reprezintă {5}×[−5, 6]?",
@@ -1996,19 +2306,23 @@
       "options": [
         {
           "text": "Segment orizontal: y=5, −5≤x≤6",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a0994cc7-03a5-45cf-b8f7-0003f932de7b"
         },
         {
           "text": "Dreapta verticală x=5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ea41f5cf-62b2-44fc-81bf-fabaf098831a"
         },
         {
           "text": "Segment vertical: x=5, −5≤y≤6",
-          "is_correct": true
+          "is_correct": true,
+          "id": "75729d4c-399e-464e-ac02-ad487955a192"
         },
         {
           "text": "Dreapta orizontală y=5",
-          "is_correct": false
+          "is_correct": false,
+          "id": "247f9374-f30f-4d2f-af9c-e4691e87eee9"
         }
       ],
       "catalog": {
@@ -2017,7 +2331,8 @@
         "type_name": "Produse cu un singleton",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4a9419e4-ab07-4923-9673-dcb356b89e9b"
     },
     {
       "text": "Ce dreaptă este descrisă în plan de ecuația 6x−42=0?",
@@ -2028,19 +2343,23 @@
       "options": [
         {
           "text": "y=7, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "125c4b8f-f4be-4098-85a6-7edfdfe63af5"
         },
         {
           "text": "x=-7, paralelă cu Oy",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d648286e-f5ca-4b6b-94ce-c25ea90b0034"
         },
         {
           "text": "y=-7, paralelă cu Ox",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5e8a0b87-bf33-4a5e-975a-dfe4d9cfcf52"
         },
         {
           "text": "x=7, paralelă cu Oy",
-          "is_correct": true
+          "is_correct": true,
+          "id": "672204b5-18a9-400b-94d9-09bdb9e109a0"
         }
       ],
       "catalog": {
@@ -2049,7 +2368,8 @@
         "type_name": "Drepte paralele cu axele",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "10608ce9-a039-40ab-9898-7807a2fc5eed"
     },
     {
       "text": "Desenul schematic arată un dreptunghi hașurat cu toate cele patru laturi și vârfuri incluse. Etichetele indică abscisele și ordonatele extremelor. Scrieți regiunea ca produs cartezian. \\[\\begin{array}{r|ccc}7&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\&\\vert&\\text{hașurat}&\\vert\\\\1&\\bullet&\\rule{3em}{0.06em}&\\bullet\\\\\\hline y\\backslash x&-5&&6\\end{array}\\]",
@@ -2060,19 +2380,23 @@
       "options": [
         {
           "text": "[−5, 6]×[1, 7]",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5b31b0c5-2de0-4f5d-95dc-030e75b921c8"
         },
         {
           "text": "(−5, 6)×(1, 7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ee25880-c654-4b86-8121-a994b26d9847"
         },
         {
           "text": "[1, 7]×[−5, 6]",
-          "is_correct": false
+          "is_correct": false,
+          "id": "92a703f1-da05-40b2-abe7-326659bd698a"
         },
         {
           "text": "[−5, 6]×(1, 7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1e096c7-74a4-4c63-81ce-155c5eec41bf"
         }
       ],
       "catalog": {
@@ -2081,7 +2405,8 @@
         "type_name": "Lectura unei regiuni desenate",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "4f4e66a5-7dd7-4691-a998-59f11780b0ec"
     },
     {
       "text": "Pentru A={1,…,7}, câte perechi are relația R={(x,y)∈A×A | x≤y}?",
@@ -2092,19 +2417,23 @@
       "options": [
         {
           "text": "27",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7d754ff1-f972-4187-bbf3-925733a56b37"
         },
         {
           "text": "28",
-          "is_correct": true
+          "is_correct": true,
+          "id": "772da6f2-aebf-4e14-8949-f749ff08010f"
         },
         {
           "text": "29",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a7bd4a82-b68f-4c98-8bc0-782e83b731d7"
         },
         {
           "text": "30",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b971cde7-6ed6-4811-8722-af51fe7e973b"
         }
       ],
       "catalog": {
@@ -2113,7 +2442,8 @@
         "type_name": "Relații ca submulțimi ale produsului",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "25b2511b-55ba-4776-b538-bb812fec496b"
     },
     {
       "text": "Fie C={5}, D={5; 6; 7}. Câte perechi ordonate de mulțimi (A,B) satisfac C×C⊆A×B⊆D×D?",
@@ -2124,19 +2454,23 @@
       "options": [
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "db21b70a-e3e5-486d-9f86-7ace65bd64d9"
         },
         {
           "text": "17",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0ed89e2a-2c28-4b38-bd90-919bbd266961"
         },
         {
           "text": "16",
-          "is_correct": true
+          "is_correct": true,
+          "id": "293d11af-3419-41b8-8488-5a5fad9d8f6d"
         },
         {
           "text": "18",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3854e2aa-99c0-4714-8036-dc0c2b950c8f"
         }
       ],
       "catalog": {
@@ -2145,7 +2479,8 @@
         "type_name": "Incluziuni între produse",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5599606d-99fc-4188-af9f-8c2bc517b301"
     },
     {
       "text": "Fie A={1,…,18}. Care submulțime M⊆A×A are proprietatea ad=bc pentru ORICARE două perechi (a,b),(c,d)∈M?",
@@ -2156,19 +2491,23 @@
       "options": [
         {
           "text": "{(5, 10); (6, 13)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ed6b2da9-1482-44aa-8ef6-09ff1ec8005b"
         },
         {
           "text": "{(5, 10); (6, 6)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2a5c937e-0ef9-4c50-b096-7a17ebda9b40"
         },
         {
           "text": "{(5, 10); (6, 18)}",
-          "is_correct": false
+          "is_correct": false,
+          "id": "72721f94-48f8-47a8-9327-6f9362a3fb6e"
         },
         {
           "text": "{(5, 10); (6, 12)}",
-          "is_correct": true
+          "is_correct": true,
+          "id": "e1bbf5f9-13a7-43fc-88e1-a5d7086ec42e"
         }
       ],
       "catalog": {
@@ -2177,7 +2516,8 @@
         "type_name": "Submulțimi stabile la o relație",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "dc27f6b7-c944-4a07-9878-93f56398b639"
     },
     {
       "text": "Pe A={1,…,7}, definim E={(x,y) | x=y}, L={(x,y) | x≤y} și S={(x,y) | x<y}. Care relație este corectă?",
@@ -2188,19 +2528,23 @@
       "options": [
         {
           "text": "L=E∪S și E∩S=∅",
-          "is_correct": true
+          "is_correct": true,
+          "id": "2dd153c4-0148-4e7a-9188-153751f7c0e0"
         },
         {
           "text": "E=L∪S",
-          "is_correct": false
+          "is_correct": false,
+          "id": "448bcf0b-914a-48aa-9d83-130de8c8c788"
         },
         {
           "text": "S=E∪L",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b1464f51-b8d9-4e45-ad95-de2ea3fbf333"
         },
         {
           "text": "E∩S=E",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ae7704bd-be71-482a-a4df-fd3d789924d2"
         }
       ],
       "catalog": {
@@ -2209,7 +2553,8 @@
         "type_name": "Compararea relațiilor finite",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "5a70915f-5f6e-4c65-971c-d2c01042b736"
     },
     {
       "text": "Fie A={1,…,7}, B={2;4;6;8}, C={4;8;10}. Calculați card((A×B)∖(A×C)).",
@@ -2220,19 +2565,23 @@
       "options": [
         {
           "text": "13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "78a494a2-78de-4933-a38b-ba164e5481e6"
         },
         {
           "text": "14",
-          "is_correct": true
+          "is_correct": true,
+          "id": "97b93cf9-e9c9-4d06-a531-1a3f058d0678"
         },
         {
           "text": "15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0803a312-5f9c-4bef-8bef-96655fb5dfc9"
         },
         {
           "text": "16",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bffe2b67-9520-4ec6-8e4b-b53d511cb00f"
         }
       ],
       "catalog": {
@@ -2241,7 +2590,9 @@
         "type_name": "Cardinale de produse și diferențe",
         "variant": 5,
         "origin": "Exercițiu nou după tipologia catalogului Burtea IX"
-      }
+      },
+      "id": "6ecf454c-745d-4acb-b17c-5d2e37f90307"
     }
-  ]
+  ],
+  "id": "4e61bcff-c44a-4111-9b4f-5e33cd223019"
 }

@@ -28,7 +28,8 @@
         "id": "V10",
         "origin": "Exercițiu original; lot interactiv introductiv",
         "reference": "Exercițiu pregătitor pentru G1.3; nu este un tip catalogat distinct"
-      }
+      },
+      "id": "78650419-013c-4d48-8697-1ab6aba68da6"
     },
     {
       "text": "În triunghiul ABC, AB=(4,0), AC=(0,6). Descompune mediana AM după AB și AC.",
@@ -55,7 +56,8 @@
         "id": "V11",
         "origin": "Exercițiu original; lot interactiv introductiv",
         "reference": "G1.3 tip 1"
-      }
+      },
+      "id": "0668e6c5-ee9f-487b-807b-a331809a14a7"
     },
     {
       "text": "În pătratul ABCD cu A(0,0), B(6,0), C(6,6), D(0,6), M este mijlocul BC, N mijlocul CD. Scrie AB=a·AM+b·AN.",
@@ -82,7 +84,8 @@
         "id": "V12",
         "origin": "Exercițiu original; lot interactiv introductiv",
         "reference": "G1.3 tip 4"
-      }
+      },
+      "id": "56e408c4-5ea0-4a26-a6cf-2380b72777f7"
     },
     {
       "text": "În triunghiul necoliniar ABC, M este mijlocul lui BC. În baza u=AB, v=AC, ce coeficienți (α; β) are vectorul -3·AM=αu+βv?",
@@ -93,19 +96,23 @@
       "options": [
         {
           "text": "(-3/2; -3/2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "bf8e0073-07aa-4c94-baa6-9299f62e9678"
         },
         {
           "text": "(-1/2; -3/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "407a7606-8573-4b31-b555-119de7973551"
         },
         {
           "text": "(-3/2; -1/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b88680fc-72d7-473f-8358-8b2cc1f80f48"
         },
         {
           "text": "(-5/2; -5/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4fb34eb8-0f7a-480f-a354-9122b2b17cb3"
         }
       ],
       "practice_scope": {
@@ -123,7 +130,8 @@
         "mode": "median",
         "k": -3,
         "answer_kind": "pair"
-      }
+      },
+      "id": "4f17cf9c-6129-4973-a6ee-19d91b428940"
     },
     {
       "text": "În triunghiul necoliniar ABC, M este mijlocul lui BC. În baza u=AB, v=AC, ce coeficienți (α; β) are vectorul -1·AM=αu+βv?",
@@ -134,19 +142,23 @@
       "options": [
         {
           "text": "(1/2; -1/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "089821b9-b3c2-4a6d-9149-0492f1c79906"
         },
         {
           "text": "(-1/2; -1/2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "477a0a03-1758-4ce4-bf85-8cb5250f533c"
         },
         {
           "text": "(-1/2; 1/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "8d893a81-3156-40d8-bd21-58bb99c03555"
         },
         {
           "text": "(-3/2; -3/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5d1ef55a-4353-4f68-b161-29a39e419495"
         }
       ],
       "practice_scope": {
@@ -164,7 +176,8 @@
         "mode": "median",
         "k": -1,
         "answer_kind": "pair"
-      }
+      },
+      "id": "0ff1d902-30c8-4de0-b0d1-67235548525d"
     },
     {
       "text": "În triunghiul necoliniar ABC, M este mijlocul lui BC. În baza u=AB, v=AC, ce coeficienți (α; β) are vectorul 1·AM=αu+βv?",
@@ -175,19 +188,23 @@
       "options": [
         {
           "text": "(3/2; 1/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7d12d57a-bf9a-4e61-8b4c-2daaba9999d5"
         },
         {
           "text": "(1/2; 3/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cf2b1123-4304-43a3-9aec-ca9499097bf7"
         },
         {
           "text": "(1/2; 1/2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "0c7933a5-57c4-4220-a88c-729701ae348b"
         },
         {
           "text": "(-1/2; -1/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5a13b189-ee7a-4364-bf62-31293da00f89"
         }
       ],
       "practice_scope": {
@@ -205,7 +222,8 @@
         "mode": "median",
         "k": 1,
         "answer_kind": "pair"
-      }
+      },
+      "id": "6b4c5ee7-93fb-4fae-8cf6-a542483857e7"
     },
     {
       "text": "În triunghiul necoliniar ABC, M este mijlocul lui BC. În baza u=AB, v=AC, ce coeficienți (α; β) are vectorul 2·AM=αu+βv?",
@@ -216,19 +234,23 @@
       "options": [
         {
           "text": "(2; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5fc59dad-6b6c-430e-918b-8df646f4b663"
         },
         {
           "text": "(1; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ea637183-c839-48a7-9878-ec36f2262554"
         },
         {
           "text": "(0; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "6f11c089-f075-4e88-9119-49314b191407"
         },
         {
           "text": "(1; 1)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4fe57021-fcce-415d-89dd-ec1bc95355e5"
         }
       ],
       "practice_scope": {
@@ -246,7 +268,8 @@
         "mode": "median",
         "k": 2,
         "answer_kind": "pair"
-      }
+      },
+      "id": "be3d8412-b60d-4b75-9e6b-f5e6c7d541bc"
     },
     {
       "text": "În triunghiul necoliniar ABC, M este mijlocul lui BC. În baza u=AB, v=AC, ce coeficienți (α; β) are vectorul 5·AM=αu+βv?",
@@ -257,19 +280,23 @@
       "options": [
         {
           "text": "(5/2; 5/2)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "31291532-f6f1-467d-94eb-c8447b92be08"
         },
         {
           "text": "(7/2; 5/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "19fe6e58-5dbe-488c-858e-6e8235fa3fd4"
         },
         {
           "text": "(5/2; 7/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "228f769f-96c7-4810-b005-97d94ace935c"
         },
         {
           "text": "(3/2; 3/2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "55006dd3-be58-4bd4-82af-9ae632a78adb"
         }
       ],
       "practice_scope": {
@@ -287,7 +314,8 @@
         "mode": "median",
         "k": 5,
         "answer_kind": "pair"
-      }
+      },
+      "id": "2e893688-6646-4179-b9a9-901987ee75a8"
     },
     {
       "text": "În triunghiul necoliniar ABC, M, N și P sunt mijloacele lui BC, CA și AB. Determinați (α; β) astfel încât 1·AM+(-2)·AB=α·BN+β·CP.",
@@ -298,19 +326,23 @@
       "options": [
         {
           "text": "(8/3; 1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b537cab6-ed05-4801-a83b-5732c5d88ac4"
         },
         {
           "text": "(5/3; 1/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "f2d03799-edff-40d7-8017-543754fe927d"
         },
         {
           "text": "(5/3; 4/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a9e370f3-1143-4eea-8d5e-dc72fb384a24"
         },
         {
           "text": "(2/3; -2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "868e28d9-73e2-445c-b40c-c3e17882e810"
         }
       ],
       "practice_scope": {
@@ -329,7 +361,8 @@
         "k": 1,
         "t": -2,
         "answer_kind": "pair"
-      }
+      },
+      "id": "0ed9cf7b-2187-414b-bd46-6e62c45b2a36"
     },
     {
       "text": "În triunghiul necoliniar ABC, M, N și P sunt mijloacele lui BC, CA și AB. Determinați (α; β) astfel încât 2·AM+(-1)·AB=α·BN+β·CP.",
@@ -340,19 +373,23 @@
       "options": [
         {
           "text": "(1/3; -4/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d65bd271-372c-44e9-a6e1-1a888bc37ead"
         },
         {
           "text": "(-2/3; -1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "193cb428-5397-4c7a-bd2d-18a63b7e61d9"
         },
         {
           "text": "(-2/3; -4/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "32d07ed4-a9bc-48b3-883f-78b054d7d7ba"
         },
         {
           "text": "(-5/3; -7/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "74107e23-3484-4f84-b325-1a7f9c0a55c1"
         }
       ],
       "practice_scope": {
@@ -371,7 +408,8 @@
         "k": 2,
         "t": -1,
         "answer_kind": "pair"
-      }
+      },
+      "id": "551f7bf8-c98b-4d6b-a0af-b397a6167b96"
     },
     {
       "text": "În triunghiul necoliniar ABC, M, N și P sunt mijloacele lui BC, CA și AB. Determinați (α; β) astfel încât 3·AM+(0)·AB=α·BN+β·CP.",
@@ -382,19 +420,23 @@
       "options": [
         {
           "text": "(-2; -3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "711b43ef-c74d-4fb2-becf-a502d6a6b7b9"
         },
         {
           "text": "(-3; -2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d44b2975-99b6-48c8-a767-5233ccd1e814"
         },
         {
           "text": "(-4; -4)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e3b58e0d-694f-4f08-bf7e-24a8528e2b24"
         },
         {
           "text": "(-3; -3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fc7161ec-a35d-4235-b1a4-744cbfb6aa82"
         }
       ],
       "practice_scope": {
@@ -413,7 +455,8 @@
         "k": 3,
         "t": 0,
         "answer_kind": "pair"
-      }
+      },
+      "id": "06c4057b-dcd2-41d3-89de-57ff680af15c"
     },
     {
       "text": "În triunghiul necoliniar ABC, M, N și P sunt mijloacele lui BC, CA și AB. Determinați (α; β) astfel încât 4·AM+(1)·AB=α·BN+β·CP.",
@@ -424,19 +467,23 @@
       "options": [
         {
           "text": "(-16/3; -14/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1e1b4d7d-4133-4c04-bf88-4c89a9712d05"
         },
         {
           "text": "(-13/3; -14/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b900f338-b609-43ad-94de-9e86c9eb9dba"
         },
         {
           "text": "(-16/3; -11/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fb167b5d-eb7c-4c34-b7c7-4a91f3092ba4"
         },
         {
           "text": "(-19/3; -17/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fec262ce-884b-4b0d-9b2c-3364059b09cf"
         }
       ],
       "practice_scope": {
@@ -455,7 +502,8 @@
         "k": 4,
         "t": 1,
         "answer_kind": "pair"
-      }
+      },
+      "id": "ea6c8104-15ed-4c55-8ae5-e2bb9badb1cf"
     },
     {
       "text": "În triunghiul necoliniar ABC, M, N și P sunt mijloacele lui BC, CA și AB. Determinați (α; β) astfel încât 5·AM+(2)·AB=α·BN+β·CP.",
@@ -466,19 +514,23 @@
       "options": [
         {
           "text": "(-20/3; -19/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4a0e45df-22b1-47d8-974b-344bf4685efd"
         },
         {
           "text": "(-23/3; -19/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b07dd3eb-6bc4-4da6-84b6-e89e79d0b62b"
         },
         {
           "text": "(-23/3; -16/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "60d3beaf-aa9c-4253-baf7-0c4b8c073a99"
         },
         {
           "text": "(-26/3; -22/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a8fa222d-72c9-4cc6-a193-f4e82522da0b"
         }
       ],
       "practice_scope": {
@@ -497,7 +549,8 @@
         "k": 5,
         "t": 2,
         "answer_kind": "pair"
-      }
+      },
+      "id": "6159de5b-e2c7-4a0c-852c-f89a16dadb7c"
     },
     {
       "text": "În triunghiul ABC, AB=3, AC=7, iar D este interior segmentului BC. Se scrie AD=α·AB+β·AC, cu α,β>0 și α+β=1. Dacă vectorii componenți α·AB și β·AC au module egale, cât este raportul BD/DC?",
@@ -508,19 +561,23 @@
       "options": [
         {
           "text": "10/7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bd0b469e-5297-4664-81f7-251eab576feb"
         },
         {
           "text": "-4/7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d9243c44-7519-41b0-840c-13b3815a89d1"
         },
         {
           "text": "3/7",
-          "is_correct": true
+          "is_correct": true,
+          "id": "5cd02700-a8c7-4bcd-bbee-995241cea855"
         },
         {
           "text": "17/7",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0a76f311-f492-4f2b-8589-55c839868f3a"
         }
       ],
       "practice_scope": {
@@ -539,7 +596,8 @@
         "AB": 3,
         "AC": 7,
         "answer_kind": "number"
-      }
+      },
+      "id": "fa5ba2e1-8b30-4202-98bd-071b7ede1236"
     },
     {
       "text": "În triunghiul ABC, AB=4, AC=9, iar D este interior segmentului BC. Se scrie AD=α·AB+β·AC, cu α,β>0 și α+β=1. Dacă vectorii componenți α·AB și β·AC au module egale, cât este raportul BD/DC?",
@@ -550,19 +608,23 @@
       "options": [
         {
           "text": "13/9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9d7f5aee-c0df-4942-a8a1-25ed23a53e32"
         },
         {
           "text": "-5/9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ceb0e90f-5a11-41df-b1f3-06db28567d55"
         },
         {
           "text": "22/9",
-          "is_correct": false
+          "is_correct": false,
+          "id": "426695d7-3145-4eaf-93d4-ee1951f93b31"
         },
         {
           "text": "4/9",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c52ae07d-cac0-4369-9fc7-b837b4a09142"
         }
       ],
       "practice_scope": {
@@ -581,7 +643,8 @@
         "AB": 4,
         "AC": 9,
         "answer_kind": "number"
-      }
+      },
+      "id": "7a8a2b4b-616d-471e-9def-c4cd7e1e52a1"
     },
     {
       "text": "În triunghiul ABC, AB=5, AC=11, iar D este interior segmentului BC. Se scrie AD=α·AB+β·AC, cu α,β>0 și α+β=1. Dacă vectorii componenți α·AB și β·AC au module egale, cât este raportul BD/DC?",
@@ -592,19 +655,23 @@
       "options": [
         {
           "text": "5/11",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c43ede58-5bcc-4f0c-ba66-fdcbd2a383ae"
         },
         {
           "text": "16/11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9817315b-3932-400e-918d-35cd5c095bb7"
         },
         {
           "text": "-6/11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "83eefa36-183f-4bd8-ba9d-729958d41223"
         },
         {
           "text": "27/11",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0e90844f-f58d-4f92-92d0-af7e85f2201a"
         }
       ],
       "practice_scope": {
@@ -623,7 +690,8 @@
         "AB": 5,
         "AC": 11,
         "answer_kind": "number"
-      }
+      },
+      "id": "1f215f8c-7120-4e7d-9f38-b569dae87bdb"
     },
     {
       "text": "În triunghiul ABC, AB=6, AC=13, iar D este interior segmentului BC. Se scrie AD=α·AB+β·AC, cu α,β>0 și α+β=1. Dacă vectorii componenți α·AB și β·AC au module egale, cât este raportul BD/DC?",
@@ -634,19 +702,23 @@
       "options": [
         {
           "text": "19/13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9f9981a0-6a81-4c76-99a4-19881794b701"
         },
         {
           "text": "6/13",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c743b8df-d6f6-4afa-83dd-a7614b102ea2"
         },
         {
           "text": "-7/13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5bcb0220-ad19-4786-8da0-69f817eebdee"
         },
         {
           "text": "32/13",
-          "is_correct": false
+          "is_correct": false,
+          "id": "9bec72a4-723a-4ed3-ab05-0df099c2d564"
         }
       ],
       "practice_scope": {
@@ -665,7 +737,8 @@
         "AB": 6,
         "AC": 13,
         "answer_kind": "number"
-      }
+      },
+      "id": "9624c8f9-d095-4409-8f94-c73aee1b8e17"
     },
     {
       "text": "În triunghiul ABC, AB=7, AC=15, iar D este interior segmentului BC. Se scrie AD=α·AB+β·AC, cu α,β>0 și α+β=1. Dacă vectorii componenți α·AB și β·AC au module egale, cât este raportul BD/DC?",
@@ -676,19 +749,23 @@
       "options": [
         {
           "text": "22/15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ca50e9d4-da50-4084-ac3d-383a62af9708"
         },
         {
           "text": "-8/15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "017933bc-c256-4f08-b92f-31b28ce78ed4"
         },
         {
           "text": "7/15",
-          "is_correct": true
+          "is_correct": true,
+          "id": "fc3efd76-b3a8-44d4-a259-05c1198b2e00"
         },
         {
           "text": "37/15",
-          "is_correct": false
+          "is_correct": false,
+          "id": "dc997b3c-fedd-4bc2-9ca8-3c2f1de0da73"
         }
       ],
       "practice_scope": {
@@ -707,7 +784,8 @@
         "AB": 7,
         "AC": 15,
         "answer_kind": "number"
-      }
+      },
+      "id": "01c9b8e0-77f8-4d70-9218-5caa7385758b"
     },
     {
       "text": "În pătratul ABCD, M∈BC și N∈DC sunt interioare laturilor și BM:MC=1:1, DN:NC=1:1. Determinați (α; β) din AB=α·AM+β·AN.",
@@ -718,19 +796,23 @@
       "options": [
         {
           "text": "(7/3; -2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "45a6c4db-b296-4cd4-960b-1f87c434879f"
         },
         {
           "text": "(4/3; 1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d804f8e0-cdd7-4343-882c-633f55745468"
         },
         {
           "text": "(1/3; -5/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d986f896-ecfd-4773-84fb-2c0496eb330a"
         },
         {
           "text": "(4/3; -2/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1ffb0b71-bd24-4df9-ab01-7ef2b6d9c648"
         }
       ],
       "practice_scope": {
@@ -755,7 +837,8 @@
           1
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "c5a7e777-5406-4e13-804c-dd18cc9fe61c"
     },
     {
       "text": "În pătratul ABCD, M∈BC și N∈DC sunt interioare laturilor și BM:MC=2:1, DN:NC=1:2. Determinați (α; β) din AB=α·AM+β·AN.",
@@ -766,19 +849,23 @@
       "options": [
         {
           "text": "(9/7; -6/7)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "4b8df59b-2813-4171-bf25-0b94bc99dee9"
         },
         {
           "text": "(16/7; -6/7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d16dfee9-0fef-4704-8574-f19c58e05ad4"
         },
         {
           "text": "(9/7; 1/7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bc60c736-0071-4748-86b0-a7e7223ed9b8"
         },
         {
           "text": "(2/7; -13/7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "a7a72172-bbc5-4804-9cea-78d70ade2797"
         }
       ],
       "practice_scope": {
@@ -803,7 +890,8 @@
           2
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "38c91d2d-841e-4742-a1d6-672b185777bf"
     },
     {
       "text": "În pătratul ABCD, M∈BC și N∈DC sunt interioare laturilor și BM:MC=3:1, DN:NC=1:3. Determinați (α; β) din AB=α·AM+β·AN.",
@@ -814,19 +902,23 @@
       "options": [
         {
           "text": "(29/13; -12/13)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e93faf33-65ef-42e0-866a-6045dbc23b81"
         },
         {
           "text": "(16/13; -12/13)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "08cf264a-9bd9-461c-9cc5-7d6b68f1f92f"
         },
         {
           "text": "(16/13; 1/13)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "1c302a77-11c4-4329-8e6e-9c05d83fc499"
         },
         {
           "text": "(3/13; -25/13)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d09d14f2-00c3-463b-ba08-f5376b24d34d"
         }
       ],
       "practice_scope": {
@@ -851,7 +943,8 @@
           3
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "0ddabb0a-be66-4e51-accc-a3b54d5a1b24"
     },
     {
       "text": "În pătratul ABCD, M∈BC și N∈DC sunt interioare laturilor și BM:MC=4:1, DN:NC=1:4. Determinați (α; β) din AB=α·AM+β·AN.",
@@ -862,19 +955,23 @@
       "options": [
         {
           "text": "(46/21; -20/21)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b23b2280-c35a-47a2-9138-49165cd692da"
         },
         {
           "text": "(25/21; 1/21)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "60341b21-ffc7-4001-af35-096b4581d92c"
         },
         {
           "text": "(25/21; -20/21)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "c76c6cd6-a15b-479a-b6c1-54db1c26c08d"
         },
         {
           "text": "(4/21; -41/21)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5d040441-0d8f-4141-830e-59ff2d1960ed"
         }
       ],
       "practice_scope": {
@@ -899,7 +996,8 @@
           4
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "06b959d3-be05-4bcc-9042-4e0937f5b60d"
     },
     {
       "text": "În pătratul ABCD, M∈BC și N∈DC sunt interioare laturilor și BM:MC=5:1, DN:NC=1:5. Determinați (α; β) din AB=α·AM+β·AN.",
@@ -910,19 +1008,23 @@
       "options": [
         {
           "text": "(67/31; -30/31)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "ad1d7ab2-2dbf-4359-98ad-23d694b7b7f6"
         },
         {
           "text": "(36/31; 1/31)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "fcef0fa9-ea17-4ba1-ac40-c15daca6dd79"
         },
         {
           "text": "(5/31; -61/31)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f50c5c0-7325-4846-84f1-735e48132caf"
         },
         {
           "text": "(36/31; -30/31)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6ce146ae-d23f-4b75-a1c8-63b7b7b7b347"
         }
       ],
       "practice_scope": {
@@ -947,7 +1049,8 @@
           5
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "ada7e0ad-8088-4deb-b8ed-5d28d455f347"
     },
     {
       "text": "În triunghiul necoliniar ABC, punctul D este interior lui BC și BD:DC=2:4. Care sunt coeficienții (α; β) în AD=α·AB+β·AC?",
@@ -958,19 +1061,23 @@
       "options": [
         {
           "text": "(2/3; 1/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "9ff1050e-c291-4a8f-aa1c-9277f9e6ae43"
         },
         {
           "text": "(5/3; 1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "23bcca17-3c15-4030-97e4-ebe72ef4c497"
         },
         {
           "text": "(2/3; 4/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "163e168e-34b0-494e-9b66-6f8edf420b02"
         },
         {
           "text": "(-1/3; -2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "2c92b347-61aa-47d5-bbfb-727946487f4f"
         }
       ],
       "practice_scope": {
@@ -991,7 +1098,8 @@
           4
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "0dce6e2c-53d9-43fc-b8d0-8d04033ba72d"
     },
     {
       "text": "În triunghiul necoliniar ABC, punctul D este interior lui BC și BD:DC=3:5. Care sunt coeficienții (α; β) în AD=α·AB+β·AC?",
@@ -1002,19 +1110,23 @@
       "options": [
         {
           "text": "(13/8; 3/8)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "58d7cb73-497c-4f27-9b90-ee1aa130ba58"
         },
         {
           "text": "(5/8; 3/8)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d64bdcc6-64b3-4690-8ae1-94a52d9839df"
         },
         {
           "text": "(5/8; 11/8)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "815e3c2f-7d00-4d8d-8a61-e581ee06d0e7"
         },
         {
           "text": "(-3/8; -5/8)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "715498d3-b3b3-4298-9767-34f3eb11d49c"
         }
       ],
       "practice_scope": {
@@ -1035,7 +1147,8 @@
           5
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "d9d3343b-14e7-465b-a600-c9eadcfa1d8c"
     },
     {
       "text": "În triunghiul necoliniar ABC, punctul D este interior lui BC și BD:DC=4:6. Care sunt coeficienții (α; β) în AD=α·AB+β·AC?",
@@ -1046,19 +1159,23 @@
       "options": [
         {
           "text": "(8/5; 2/5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "360fbbf7-a436-4c43-8e17-aad857e865fd"
         },
         {
           "text": "(3/5; 7/5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "92b0d94a-6e2a-496a-a604-045956ade583"
         },
         {
           "text": "(3/5; 2/5)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "1ee94eb8-8360-4aeb-90d8-feaaa1100d25"
         },
         {
           "text": "(-2/5; -3/5)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "bf131f2f-0460-435b-8906-e7bb34a27403"
         }
       ],
       "practice_scope": {
@@ -1079,7 +1196,8 @@
           6
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "949a0b92-134e-454a-bca7-20c18e83dac8"
     },
     {
       "text": "În triunghiul necoliniar ABC, punctul D este interior lui BC și BD:DC=5:7. Care sunt coeficienții (α; β) în AD=α·AB+β·AC?",
@@ -1090,19 +1208,23 @@
       "options": [
         {
           "text": "(19/12; 5/12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "5e69dfc6-e06e-4c28-80fe-b034f4f7d3ac"
         },
         {
           "text": "(7/12; 17/12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "d1f04f9f-d0cd-4300-b320-433ffbad0fbf"
         },
         {
           "text": "(-5/12; -7/12)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "7fb92608-7c3f-4b3e-9c96-38cbbf6b697f"
         },
         {
           "text": "(7/12; 5/12)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a53279f8-c1bf-435c-b27e-64c5f7d8d84b"
         }
       ],
       "practice_scope": {
@@ -1123,7 +1245,8 @@
           7
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "685fd102-9559-4c79-9d1f-7c0b01577076"
     },
     {
       "text": "În triunghiul necoliniar ABC, punctul D este interior lui BC și BD:DC=6:8. Care sunt coeficienții (α; β) în AD=α·AB+β·AC?",
@@ -1134,19 +1257,23 @@
       "options": [
         {
           "text": "(4/7; 3/7)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "6de44913-1345-4a83-b43f-3b5e503ff04e"
         },
         {
           "text": "(11/7; 3/7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "208fb412-642d-4885-b05a-308cc3ee594a"
         },
         {
           "text": "(4/7; 10/7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "53439334-85f2-4f5e-afcd-8f817f84b1fc"
         },
         {
           "text": "(-3/7; -4/7)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "b23c734d-d826-4151-9ae6-d69fb229bcbd"
         }
       ],
       "practice_scope": {
@@ -1167,7 +1294,8 @@
           8
         ],
         "answer_kind": "pair"
-      }
+      },
+      "id": "eb12c71e-29a3-483c-9ff6-385c053fb592"
     },
     {
       "text": "ABCDEF este un hexagon regulat cu vârfurile în această ordine. În baza u=AC, v=AE, determinați (α; β) din AB=αu+βv.",
@@ -1178,19 +1306,23 @@
       "options": [
         {
           "text": "(5/3; -1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3d697bf1-1a36-4eba-8b92-9694f01d511f"
         },
         {
           "text": "(2/3; -1/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "b438a23a-771e-4fe9-b52c-dc70dd7b2588"
         },
         {
           "text": "(2/3; 2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c895fa33-56b5-4ece-b212-a833f61574bd"
         },
         {
           "text": "(-1/3; -4/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "3bb6aa21-2a5f-4c43-8dfb-68fa297acb3c"
         }
       ],
       "practice_scope": {
@@ -1208,7 +1340,8 @@
         "mode": "hexagon",
         "target": "AB",
         "answer_kind": "pair"
-      }
+      },
+      "id": "d71bb825-f422-4e03-98f7-3490d55f4527"
     },
     {
       "text": "ABCDEF este un hexagon regulat cu vârfurile în această ordine. În baza u=AC, v=AE, determinați (α; β) din AD=αu+βv.",
@@ -1219,19 +1352,23 @@
       "options": [
         {
           "text": "(5/3; 2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "cd3b4ba3-7f27-428c-b125-fe8b30c935a9"
         },
         {
           "text": "(2/3; 5/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "0f597f58-c2e5-4e96-8c4b-651af21ad26c"
         },
         {
           "text": "(2/3; 2/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "d28c86c7-98b7-4bd8-a4f7-b37ea7acd32d"
         },
         {
           "text": "(-1/3; -1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "987bd483-720d-4bc9-bfb4-57c7a7c74955"
         }
       ],
       "practice_scope": {
@@ -1249,7 +1386,8 @@
         "mode": "hexagon",
         "target": "AD",
         "answer_kind": "pair"
-      }
+      },
+      "id": "50080eca-8ac2-4866-8298-e3032fe5887d"
     },
     {
       "text": "ABCDEF este un hexagon regulat cu vârfurile în această ordine. În baza u=AC, v=AE, determinați (α; β) din AF=αu+βv.",
@@ -1260,19 +1398,23 @@
       "options": [
         {
           "text": "(2/3; 2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "c5958ee0-e844-495d-bede-fd573b60b4db"
         },
         {
           "text": "(-1/3; 5/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "437b1c49-7373-4c00-ba07-8f7a4aba169b"
         },
         {
           "text": "(-4/3; -1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "93b9cc1c-eb64-4d63-b20b-ac7b5b35edd1"
         },
         {
           "text": "(-1/3; 2/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "a7fd1521-5dc1-4a41-905a-437dc785524a"
         }
       ],
       "practice_scope": {
@@ -1290,7 +1432,8 @@
         "mode": "hexagon",
         "target": "AF",
         "answer_kind": "pair"
-      }
+      },
+      "id": "1ebd0fe3-8caa-4833-968b-fc4ca16cae0c"
     },
     {
       "text": "ABCDEF este un hexagon regulat cu vârfurile în această ordine. În baza u=AC, v=AE, determinați (α; β) din BC=αu+βv.",
@@ -1301,19 +1444,23 @@
       "options": [
         {
           "text": "(1/3; 1/3)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "39651c94-60d0-479b-9b88-c84522ca282a"
         },
         {
           "text": "(4/3; 1/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4e0f2d5f-9340-47a7-92bb-d9c0362b0a99"
         },
         {
           "text": "(1/3; 4/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "327f37e0-32d3-4c1a-b8fd-21d3a6b16dbf"
         },
         {
           "text": "(-2/3; -2/3)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "4a602fff-7773-4fcc-900b-2b58f138499c"
         }
       ],
       "practice_scope": {
@@ -1331,7 +1478,8 @@
         "mode": "hexagon",
         "target": "BC",
         "answer_kind": "pair"
-      }
+      },
+      "id": "6fbd63ab-7163-487a-8c63-f5091e060037"
     },
     {
       "text": "ABCDEF este un hexagon regulat cu vârfurile în această ordine. În baza u=AC, v=AE, determinați (α; β) din CE=αu+βv.",
@@ -1342,19 +1490,23 @@
       "options": [
         {
           "text": "(0; 1)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "13f4378d-b2f8-4b9e-ae21-3c919a1f72ec"
         },
         {
           "text": "(-1; 1)",
-          "is_correct": true
+          "is_correct": true,
+          "id": "83a43d56-35c4-41ae-87b7-4fcd0dc04b17"
         },
         {
           "text": "(-1; 2)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "466eb047-d998-40da-855c-b4bc3645f3c7"
         },
         {
           "text": "(-2; 0)",
-          "is_correct": false
+          "is_correct": false,
+          "id": "e6d4ee11-a95e-4027-8be4-4630217a15c8"
         }
       ],
       "practice_scope": {
@@ -1372,7 +1524,9 @@
         "mode": "hexagon",
         "target": "CE",
         "answer_kind": "pair"
-      }
+      },
+      "id": "22fa4a42-e7e7-4d81-af13-027d35a32350"
     }
-  ]
+  ],
+  "id": "0d29340b-bd99-4dab-a94f-b98adc364f90"
 }

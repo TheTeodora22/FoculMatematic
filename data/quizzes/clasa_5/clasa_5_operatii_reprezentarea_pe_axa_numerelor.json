@@ -3,46 +3,1154 @@
   "description": "Clasa a 5-a · Operații cu numere naturale",
   "difficulty": "easy",
   "questions": [
-    {"text": "Pe o axă a numerelor, punctul O are coordonata 0, iar fiecare gradație reprezintă o unitate. Ce coordonată are punctul aflat la 6 gradații la dreapta lui O?", "points": 10, "explanation": "Pe axa numerelor, valorile cresc spre dreapta. Pornind de la 0 și numărând 6 unități, ajungem la 6.", "options": [{"text": "5", "is_correct": false}, {"text": "6", "is_correct": true}, {"text": "7", "is_correct": false}, {"text": "−6", "is_correct": false}]},
-    {"text": "Pe o axă a numerelor, punctul A are coordonata 4. Punctul B este situat la 3 unități la dreapta lui A. Care este coordonata lui B?", "points": 10, "explanation": "Deplasarea spre dreapta înseamnă adunare: 4 + 3 = 7. Așadar, B(7).", "options": [{"text": "1", "is_correct": false}, {"text": "6", "is_correct": false}, {"text": "7", "is_correct": true}, {"text": "8", "is_correct": false}]},
-    {"text": "Punctele A(3) și B(9) sunt reprezentate pe aceeași axă. Ce coordonată are punctul situat exact la mijlocul segmentului AB?", "points": 10, "explanation": "Numărul aflat la mijloc între 3 și 9 este (3 + 9) : 2 = 6.", "options": [{"text": "5", "is_correct": false}, {"text": "6", "is_correct": true}, {"text": "7", "is_correct": false}, {"text": "12", "is_correct": false}]},
-    {"text": "Care este ordinea punctelor A(2), B(9), C(5), D(13), de la stânga la dreapta pe axa numerelor?", "points": 10, "explanation": "Pe axă, numerele cresc de la stânga la dreapta. Deoarece 2 < 5 < 9 < 13, ordinea este A, C, B, D.", "options": [{"text": "A, B, C, D", "is_correct": false}, {"text": "D, B, C, A", "is_correct": false}, {"text": "A, C, B, D", "is_correct": true}, {"text": "C, A, B, D", "is_correct": false}]},
-    {"text": "Punctul P(12) este reprezentat pe axa numerelor. Ce coordonată are punctul Q aflat la 5 unități la dreapta lui P?", "points": 10, "explanation": "La dreapta coordonatele cresc, deci 12 + 5 = 17. Prin urmare, Q(17).", "options": [{"text": "7", "is_correct": false}, {"text": "16", "is_correct": false}, {"text": "17", "is_correct": true}, {"text": "18", "is_correct": false}]},
-    {"text": "Câte numere naturale pare sunt cuprinse între 8 și 20, inclusiv?", "points": 10, "explanation": "Numerele sunt 8, 10, 12, 14, 16, 18 și 20. În total sunt 7 numere.", "options": [{"text": "6", "is_correct": false}, {"text": "7", "is_correct": true}, {"text": "8", "is_correct": false}, {"text": "12", "is_correct": false}]},
-    {"text": "Câte numere naturale impare sunt cuprinse între 1 și 15, inclusiv?", "points": 10, "explanation": "Numerele sunt 1, 3, 5, 7, 9, 11, 13 și 15. În total sunt 8 numere.", "options": [{"text": "7", "is_correct": false}, {"text": "8", "is_correct": true}, {"text": "9", "is_correct": false}, {"text": "15", "is_correct": false}]},
-    {"text": "Pe o axă cu gradații din unitate în unitate, punctele M și N au coordonatele 7 și 12. Care este distanța dintre ele?", "points": 10, "explanation": "Distanța dintre două puncte de pe axă este diferența dintre coordonata mai mare și cea mai mică: 12 − 7 = 5.", "options": [{"text": "4 unități", "is_correct": false}, {"text": "5 unități", "is_correct": true}, {"text": "7 unități", "is_correct": false}, {"text": "19 unități", "is_correct": false}]},
-    {"text": "Ce semn trebuie scris între numerele 23 456 și 23 546 pentru a obține o propoziție adevărată?", "points": 10, "explanation": "Primele două cifre coincid. Comparăm sutele: 4 < 5, deci 23 456 < 23 546.", "options": [{"text": "<", "is_correct": true}, {"text": ">", "is_correct": false}, {"text": "=", "is_correct": false}, {"text": "≤ și ≥ simultan", "is_correct": false}]},
-    {"text": "Comparați numerele 236 780 și 236 800. Care relație este corectă?", "points": 10, "explanation": "Numerele coincid până la cifra sutelor. Deoarece 7 sute < 8 sute, avem 236 780 < 236 800.", "options": [{"text": "236 780 > 236 800", "is_correct": false}, {"text": "236 780 = 236 800", "is_correct": false}, {"text": "236 780 < 236 800", "is_correct": true}, {"text": "Nu se pot compara", "is_correct": false}]},
-    {"text": "Care dintre numerele următoare este cel mai mare?", "points": 10, "explanation": "12 020 are cinci cifre, iar celelalte au câte patru cifre. Orice număr natural de cinci cifre este mai mare decât unul de patru cifre.", "options": [{"text": "2 021", "is_correct": false}, {"text": "2 102", "is_correct": false}, {"text": "2 012", "is_correct": false}, {"text": "12 020", "is_correct": true}]},
-    {"text": "Care șir conține numerele 1 234, 1 342, 2 314, 2 143 și 4 321 în ordine crescătoare?", "points": 10, "explanation": "Comparăm mai întâi miile, apoi sutele: 1 234 < 1 342 < 2 143 < 2 314 < 4 321.", "options": [{"text": "1 234, 1 342, 2 143, 2 314, 4 321", "is_correct": true}, {"text": "1 342, 1 234, 2 143, 2 314, 4 321", "is_correct": false}, {"text": "4 321, 2 314, 2 143, 1 342, 1 234", "is_correct": false}, {"text": "1 234, 2 143, 1 342, 2 314, 4 321", "is_correct": false}]},
-    {"text": "Care este ordinea descrescătoare a numerelor 9 502, 9 520, 9 250 și 9 052?", "points": 10, "explanation": "Comparând cifrele de la stânga la dreapta, obținem 9 520 > 9 502 > 9 250 > 9 052.", "options": [{"text": "9 052, 9 250, 9 502, 9 520", "is_correct": false}, {"text": "9 520, 9 502, 9 250, 9 052", "is_correct": true}, {"text": "9 502, 9 520, 9 250, 9 052", "is_correct": false}, {"text": "9 520, 9 250, 9 502, 9 052", "is_correct": false}]},
-    {"text": "Care este predecesorul numărului 330?", "points": 10, "explanation": "Predecesorul unui număr natural este cu o unitate mai mic: 330 − 1 = 329.", "options": [{"text": "328", "is_correct": false}, {"text": "329", "is_correct": true}, {"text": "330", "is_correct": false}, {"text": "331", "is_correct": false}]},
-    {"text": "Care este succesorul numărului 13 999?", "points": 10, "explanation": "Succesorul este cu o unitate mai mare: 13 999 + 1 = 14 000.", "options": [{"text": "13 998", "is_correct": false}, {"text": "13 999", "is_correct": false}, {"text": "14 000", "is_correct": true}, {"text": "14 001", "is_correct": false}]},
-    {"text": "Care este cea mai mică cifră a pentru care numărul 353a17 este mai mare decât 353473?", "points": 10, "explanation": "Primele trei cifre sunt egale. Pentru ca 353a17 > 353473, trebuie ca a > 4. Cea mai mică cifră posibilă este 5.", "options": [{"text": "4", "is_correct": false}, {"text": "5", "is_correct": true}, {"text": "6", "is_correct": false}, {"text": "9", "is_correct": false}]},
-    {"text": "Aproximați prin lipsă, la ordinul zecilor, numărul 124 367.", "points": 10, "explanation": "La aproximarea prin lipsă la zeci păstrăm cifrele până la zeci și înlocuim unitățile cu 0: 124 360.", "options": [{"text": "124 360", "is_correct": true}, {"text": "124 370", "is_correct": false}, {"text": "124 300", "is_correct": false}, {"text": "124 367", "is_correct": false}]},
-    {"text": "Aproximați prin lipsă, la ordinul sutelor, numărul 124 367.", "points": 10, "explanation": "Păstrăm cifrele până la sute și înlocuim zecile și unitățile cu 0: 124 300.", "options": [{"text": "124 000", "is_correct": false}, {"text": "124 300", "is_correct": true}, {"text": "124 400", "is_correct": false}, {"text": "124 360", "is_correct": false}]},
-    {"text": "Aproximați prin lipsă, la ordinul miilor, numărul 124 367.", "points": 10, "explanation": "La aproximarea prin lipsă la mii păstrăm 124 de mii și înlocuim ultimele trei cifre cu 0: 124 000.", "options": [{"text": "120 000", "is_correct": false}, {"text": "124 000", "is_correct": true}, {"text": "125 000", "is_correct": false}, {"text": "124 300", "is_correct": false}]},
-    {"text": "Aproximați prin adaos, la ordinul zecilor, numărul 124 367.", "points": 10, "explanation": "Cel mai mic multiplu de 10 mai mare decât 124 367 este 124 370.", "options": [{"text": "124 360", "is_correct": false}, {"text": "124 367", "is_correct": false}, {"text": "124 370", "is_correct": true}, {"text": "124 400", "is_correct": false}]},
-    {"text": "Aproximați prin adaos, la ordinul sutelor, numărul 124 367.", "points": 10, "explanation": "Cel mai mic multiplu de 100 mai mare decât numărul dat este 124 400.", "options": [{"text": "124 300", "is_correct": false}, {"text": "124 370", "is_correct": false}, {"text": "124 400", "is_correct": true}, {"text": "125 000", "is_correct": false}]},
-    {"text": "Aproximați prin adaos, la ordinul miilor, numărul 124 367.", "points": 10, "explanation": "Cel mai mic multiplu de 1 000 mai mare decât 124 367 este 125 000.", "options": [{"text": "124 000", "is_correct": false}, {"text": "124 400", "is_correct": false}, {"text": "125 000", "is_correct": true}, {"text": "130 000", "is_correct": false}]},
-    {"text": "Rotunjiți numărul 892 524 la ordinul zecilor.", "points": 10, "explanation": "Cifra unităților este 4, mai mică decât 5, deci rotunjim în jos: 892 520.", "options": [{"text": "892 500", "is_correct": false}, {"text": "892 520", "is_correct": true}, {"text": "892 530", "is_correct": false}, {"text": "893 000", "is_correct": false}]},
-    {"text": "Rotunjiți numărul 892 524 la ordinul sutelor.", "points": 10, "explanation": "Cifra zecilor este 2, mai mică decât 5, deci cifra sutelor rămâne 5: 892 500.", "options": [{"text": "892 500", "is_correct": true}, {"text": "892 520", "is_correct": false}, {"text": "892 600", "is_correct": false}, {"text": "893 000", "is_correct": false}]},
-    {"text": "Rotunjiți numărul 892 524 la ordinul miilor.", "points": 10, "explanation": "Cifra sutelor este 5, deci mărim cifra miilor cu o unitate: 892 524 se rotunjește la 893 000.", "options": [{"text": "892 000", "is_correct": false}, {"text": "892 500", "is_correct": false}, {"text": "893 000", "is_correct": true}, {"text": "900 000", "is_correct": false}]},
-    {"text": "Rotunjiți numărul 892 524 la ordinul zecilor de mii.", "points": 10, "explanation": "Cifra miilor este 2, mai mică decât 5, deci păstrăm cifra zecilor de mii și obținem 890 000.", "options": [{"text": "800 000", "is_correct": false}, {"text": "890 000", "is_correct": true}, {"text": "893 000", "is_correct": false}, {"text": "900 000", "is_correct": false}]},
-    {"text": "Rotunjiți numărul 587 321 la ordinul sutelor.", "points": 10, "explanation": "Cifra zecilor este 2, deci rotunjim în jos la 587 300.", "options": [{"text": "587 000", "is_correct": false}, {"text": "587 300", "is_correct": true}, {"text": "587 400", "is_correct": false}, {"text": "588 000", "is_correct": false}]},
-    {"text": "Rotunjiți numărul 587 321 la ordinul miilor.", "points": 10, "explanation": "Cifra sutelor este 3, mai mică decât 5, deci rezultatul este 587 000.", "options": [{"text": "580 000", "is_correct": false}, {"text": "587 000", "is_correct": true}, {"text": "587 300", "is_correct": false}, {"text": "588 000", "is_correct": false}]},
-    {"text": "Care dintre numerele următoare se rotunjește la 13 500, la ordinul sutelor?", "points": 10, "explanation": "Numerele de la 13 450 până la 13 549 se rotunjesc la 13 500. Dintre variante, 13 546 aparține acestui interval.", "options": [{"text": "13 449", "is_correct": false}, {"text": "13 546", "is_correct": true}, {"text": "13 550", "is_correct": false}, {"text": "13 604", "is_correct": false}]},
-    {"text": "Câte numere naturale de trei cifre se rotunjesc la 400, la ordinul sutelor?", "points": 10, "explanation": "Se rotunjesc la 400 toate numerele de la 350 la 449, inclusiv. Numărul lor este 449 − 350 + 1 = 100.", "options": [{"text": "50", "is_correct": false}, {"text": "99", "is_correct": false}, {"text": "100", "is_correct": true}, {"text": "101", "is_correct": false}]},
-    {"text": "Estimând fiecare termen la ordinul sutelor, care este cea mai bună estimare pentru suma 398 + 603?", "points": 10, "explanation": "398 se rotunjește la 400, iar 603 la 600. Suma estimată este 400 + 600 = 1 000.", "options": [{"text": "900", "is_correct": false}, {"text": "1 000", "is_correct": true}, {"text": "1 100", "is_correct": false}, {"text": "10 000", "is_correct": false}]},
-    {"text": "Plasați cifra 7 între două cifre ale numărului 658 234 astfel încât numărul obținut să fie cât mai mic. Care este rezultatul?", "points": 10, "explanation": "Pentru un număr cât mai mic, 7 se așază după 5 și înainte de 8. Astfel obținem 6 578 234.", "options": [{"text": "6 758 234", "is_correct": false}, {"text": "6 587 234", "is_correct": false}, {"text": "6 578 234", "is_correct": true}, {"text": "6 582 374", "is_correct": false}]},
-    {"text": "Plasați cifra 5 între două cifre ale numărului 269 317 astfel încât numărul obținut să fie cât mai mare. Care este rezultatul?", "points": 10, "explanation": "Comparăm toate pozițiile permise dintre cifre. Cel mai mare rezultat se obține așezând cifra 5 între 9 și 3: 2 695 317.", "options": [{"text": "2 569 317", "is_correct": false}, {"text": "2 659 317", "is_correct": false}, {"text": "2 695 317", "is_correct": true}, {"text": "2 693 517", "is_correct": false}]},
-    {"text": "Ștergeți o cifră din numărul 852 374 astfel încât numărul rămas să fie cât mai mare. Ce număr obțineți?", "points": 10, "explanation": "Pentru a maximiza numărul, ștergem cifra 2, deoarece păstrăm prefixul cel mai mare 85 și obținem 85 374.", "options": [{"text": "52 374", "is_correct": false}, {"text": "82 374", "is_correct": false}, {"text": "85 374", "is_correct": true}, {"text": "85 237", "is_correct": false}]},
-    {"text": "Care este cel mai mic număr natural de trei cifre distincte?", "points": 10, "explanation": "Cifra sutelor trebuie să fie cea mai mică nenulă, adică 1. La zeci alegem 0, iar la unități cea mai mică cifră rămasă, 2. Numărul este 102.", "options": [{"text": "100", "is_correct": false}, {"text": "101", "is_correct": false}, {"text": "102", "is_correct": true}, {"text": "123", "is_correct": false}]},
-    {"text": "Care este cel mai mare număr natural de trei cifre distincte?", "points": 10, "explanation": "Alegem în ordine descrescătoare cele mai mari trei cifre distincte: 9, 8 și 7. Obținem 987.", "options": [{"text": "999", "is_correct": false}, {"text": "989", "is_correct": false}, {"text": "987", "is_correct": true}, {"text": "978", "is_correct": false}]},
-    {"text": "Care este cel mai mic număr de forma a2b3c4, dacă toate cele șase cifre sunt distincte?", "points": 10, "explanation": "Pentru cifra a alegem cea mai mică cifră nenulă diferită de 2, 3 și 4: a = 1. Apoi alegem b = 0 și cea mai mică cifră disponibilă pentru c, adică 5. Rezultă 120 354.", "options": [{"text": "102 354", "is_correct": false}, {"text": "120 354", "is_correct": true}, {"text": "120 345", "is_correct": false}, {"text": "125 304", "is_correct": false}]},
-    {"text": "O bibliotecă are 1 987 de cărți într-o sală și 3 012 cărți în alta. Estimând fiecare număr la ordinul miilor, aproximativ câte cărți sunt în total?", "points": 10, "explanation": "1 987 se rotunjește la 2 000, iar 3 012 la 3 000. Estimarea totalului este 2 000 + 3 000 = 5 000 de cărți.", "options": [{"text": "4 000", "is_correct": false}, {"text": "5 000", "is_correct": true}, {"text": "6 000", "is_correct": false}, {"text": "50 000", "is_correct": false}]},
-    {"text": "Un depozit avea 7 984 de cutii și a trimis 4 031. Estimând fiecare număr la ordinul miilor, aproximativ câte cutii au rămas?", "points": 10, "explanation": "7 984 se rotunjește la 8 000, iar 4 031 la 4 000. Diferența estimată este 8 000 − 4 000 = 4 000.", "options": [{"text": "3 000", "is_correct": false}, {"text": "4 000", "is_correct": true}, {"text": "5 000", "is_correct": false}, {"text": "12 000", "is_correct": false}]},
-    {"text": "De câte ori se folosește cifra 3 în scrierea numerelor naturale de la 1 la 100?", "points": 10, "explanation": "Cifra 3 apare de 10 ori la unități (3, 13, ..., 93) și de 10 ori la zeci (30–39). În numărul 33 o numărăm de două ori, corect pentru fiecare poziție. Totalul este 20.", "options": [{"text": "10", "is_correct": false}, {"text": "11", "is_correct": false}, {"text": "19", "is_correct": false}, {"text": "20", "is_correct": true}]},
-    {"text": "De câte ori se folosește cifra 1 în scrierea numerelor naturale de la 1 la 1 000?", "points": 10, "explanation": "Între 000 și 999, cifra 1 apare de câte 100 de ori pe fiecare dintre cele trei poziții, deci de 300 de ori. În 1 000 mai apare o dată. Total: 301.", "options": [{"text": "300", "is_correct": false}, {"text": "301", "is_correct": true}, {"text": "302", "is_correct": false}, {"text": "1 000", "is_correct": false}]}
-  ]
+    {
+      "text": "Pe o axă a numerelor, punctul O are coordonata 0, iar fiecare gradație reprezintă o unitate. Ce coordonată are punctul aflat la 6 gradații la dreapta lui O?",
+      "points": 10,
+      "explanation": "Pe axa numerelor, valorile cresc spre dreapta. Pornind de la 0 și numărând 6 unități, ajungem la 6.",
+      "options": [
+        {
+          "text": "5",
+          "is_correct": false,
+          "id": "cda5c700-9b1a-42b0-93b3-4ec7cc80fcc6"
+        },
+        {
+          "text": "6",
+          "is_correct": true,
+          "id": "d057f9c4-c35e-45e3-a526-0e5982c77d8d"
+        },
+        {
+          "text": "7",
+          "is_correct": false,
+          "id": "d120b3ad-d701-4ac2-884f-1c2f4dabfe84"
+        },
+        {
+          "text": "−6",
+          "is_correct": false,
+          "id": "f36fae5f-0996-4b20-88b8-a1e05ca3aa84"
+        }
+      ],
+      "id": "d507b7fc-556b-461d-88e1-b3e2ac9142f1"
+    },
+    {
+      "text": "Pe o axă a numerelor, punctul A are coordonata 4. Punctul B este situat la 3 unități la dreapta lui A. Care este coordonata lui B?",
+      "points": 10,
+      "explanation": "Deplasarea spre dreapta înseamnă adunare: 4 + 3 = 7. Așadar, B(7).",
+      "options": [
+        {
+          "text": "1",
+          "is_correct": false,
+          "id": "26a9178f-b162-4bca-925e-498c13487239"
+        },
+        {
+          "text": "6",
+          "is_correct": false,
+          "id": "e558ee82-6dd6-4e5b-b1a9-73e9ed76bd1c"
+        },
+        {
+          "text": "7",
+          "is_correct": true,
+          "id": "4fd76311-b1a4-4f67-871b-f47d7ff10c87"
+        },
+        {
+          "text": "8",
+          "is_correct": false,
+          "id": "bc45792b-bd45-4892-bb5d-135f9df11de5"
+        }
+      ],
+      "id": "0a420534-f2e9-47f7-bed1-9221edc4c82b"
+    },
+    {
+      "text": "Punctele A(3) și B(9) sunt reprezentate pe aceeași axă. Ce coordonată are punctul situat exact la mijlocul segmentului AB?",
+      "points": 10,
+      "explanation": "Numărul aflat la mijloc între 3 și 9 este (3 + 9) : 2 = 6.",
+      "options": [
+        {
+          "text": "5",
+          "is_correct": false,
+          "id": "ac6f8229-dcc1-40c5-989c-4e79fae19fad"
+        },
+        {
+          "text": "6",
+          "is_correct": true,
+          "id": "39cecbbe-bafd-4594-8016-19de51853915"
+        },
+        {
+          "text": "7",
+          "is_correct": false,
+          "id": "e59dcda7-5a7a-4554-a46b-9cd69166705a"
+        },
+        {
+          "text": "12",
+          "is_correct": false,
+          "id": "15f67b52-b3f1-48be-890b-246a2e7f39a5"
+        }
+      ],
+      "id": "db19587e-c25f-4324-bc94-7d4fb0eb5da2"
+    },
+    {
+      "text": "Care este ordinea punctelor A(2), B(9), C(5), D(13), de la stânga la dreapta pe axa numerelor?",
+      "points": 10,
+      "explanation": "Pe axă, numerele cresc de la stânga la dreapta. Deoarece 2 < 5 < 9 < 13, ordinea este A, C, B, D.",
+      "options": [
+        {
+          "text": "A, B, C, D",
+          "is_correct": false,
+          "id": "3841e0e4-edf6-44d0-8d4a-21ce73348949"
+        },
+        {
+          "text": "D, B, C, A",
+          "is_correct": false,
+          "id": "c6debe71-6769-4420-8ee0-0204550cfdc2"
+        },
+        {
+          "text": "A, C, B, D",
+          "is_correct": true,
+          "id": "2e228f37-e779-4dc1-9215-657cc50a4bc9"
+        },
+        {
+          "text": "C, A, B, D",
+          "is_correct": false,
+          "id": "9a1cadfb-a9a1-438d-a978-d7d6b99a7b7d"
+        }
+      ],
+      "id": "88bf4caa-89d2-45f3-8b24-84ea11195c48"
+    },
+    {
+      "text": "Punctul P(12) este reprezentat pe axa numerelor. Ce coordonată are punctul Q aflat la 5 unități la dreapta lui P?",
+      "points": 10,
+      "explanation": "La dreapta coordonatele cresc, deci 12 + 5 = 17. Prin urmare, Q(17).",
+      "options": [
+        {
+          "text": "7",
+          "is_correct": false,
+          "id": "a30209ed-03eb-4547-bd57-4065ac666503"
+        },
+        {
+          "text": "16",
+          "is_correct": false,
+          "id": "986c88ad-fd17-4619-a792-02c8a486ba6c"
+        },
+        {
+          "text": "17",
+          "is_correct": true,
+          "id": "4d70abb9-d2be-4293-a2d8-583933230006"
+        },
+        {
+          "text": "18",
+          "is_correct": false,
+          "id": "c95847c4-48d2-44c2-b7e1-e337e2f464a9"
+        }
+      ],
+      "id": "76e7cfe8-0f27-4d8a-9ce8-aa70893d54be"
+    },
+    {
+      "text": "Câte numere naturale pare sunt cuprinse între 8 și 20, inclusiv?",
+      "points": 10,
+      "explanation": "Numerele sunt 8, 10, 12, 14, 16, 18 și 20. În total sunt 7 numere.",
+      "options": [
+        {
+          "text": "6",
+          "is_correct": false,
+          "id": "2a5cee3a-346e-44c5-a929-bbf5cee9e828"
+        },
+        {
+          "text": "7",
+          "is_correct": true,
+          "id": "ba2bb49f-0397-4e88-beeb-0bfdd0063d29"
+        },
+        {
+          "text": "8",
+          "is_correct": false,
+          "id": "faac8a4c-d743-4bdb-ae09-8d0f1e83f63e"
+        },
+        {
+          "text": "12",
+          "is_correct": false,
+          "id": "9c4b2299-409a-4d60-9bcf-7cecc3c4d8c9"
+        }
+      ],
+      "id": "538f7e3f-d005-43fd-8b07-ad981d8d8b6d"
+    },
+    {
+      "text": "Câte numere naturale impare sunt cuprinse între 1 și 15, inclusiv?",
+      "points": 10,
+      "explanation": "Numerele sunt 1, 3, 5, 7, 9, 11, 13 și 15. În total sunt 8 numere.",
+      "options": [
+        {
+          "text": "7",
+          "is_correct": false,
+          "id": "90e70002-4850-4451-b70d-d673fade0a32"
+        },
+        {
+          "text": "8",
+          "is_correct": true,
+          "id": "8dd5fe67-b2ea-4ae0-b8dd-31a51030d9a2"
+        },
+        {
+          "text": "9",
+          "is_correct": false,
+          "id": "b75b785d-7da5-483f-9d34-269f93e9c5bb"
+        },
+        {
+          "text": "15",
+          "is_correct": false,
+          "id": "11874d90-eb61-4830-9fe2-ccfd1a321acd"
+        }
+      ],
+      "id": "5ce080b7-8690-40fb-ad9c-a88543f78cef"
+    },
+    {
+      "text": "Pe o axă cu gradații din unitate în unitate, punctele M și N au coordonatele 7 și 12. Care este distanța dintre ele?",
+      "points": 10,
+      "explanation": "Distanța dintre două puncte de pe axă este diferența dintre coordonata mai mare și cea mai mică: 12 − 7 = 5.",
+      "options": [
+        {
+          "text": "4 unități",
+          "is_correct": false,
+          "id": "77cc2add-1316-43b4-b1eb-76984f77dc7c"
+        },
+        {
+          "text": "5 unități",
+          "is_correct": true,
+          "id": "03aaf150-312f-482b-98fe-450234b6bb50"
+        },
+        {
+          "text": "7 unități",
+          "is_correct": false,
+          "id": "fc8ec43c-6fb4-43c2-83b6-b9463be4fae6"
+        },
+        {
+          "text": "19 unități",
+          "is_correct": false,
+          "id": "39f5e3b5-240e-4ed4-aed1-7990279fa27e"
+        }
+      ],
+      "id": "a3a30518-7895-422f-8040-ee1985748a76"
+    },
+    {
+      "text": "Ce semn trebuie scris între numerele 23 456 și 23 546 pentru a obține o propoziție adevărată?",
+      "points": 10,
+      "explanation": "Primele două cifre coincid. Comparăm sutele: 4 < 5, deci 23 456 < 23 546.",
+      "options": [
+        {
+          "text": "<",
+          "is_correct": true,
+          "id": "33d60a18-ce5d-4001-92c2-62a98c979d74"
+        },
+        {
+          "text": ">",
+          "is_correct": false,
+          "id": "0bd7e58a-7ad3-4555-8800-2fab35f237f2"
+        },
+        {
+          "text": "=",
+          "is_correct": false,
+          "id": "2f8782e6-9944-4436-b227-c1a74db23e76"
+        },
+        {
+          "text": "≤ și ≥ simultan",
+          "is_correct": false,
+          "id": "8e554285-afb1-4f26-bc99-190c019d04cc"
+        }
+      ],
+      "id": "63b9a808-eda9-4626-98a7-501b3e39e7f7"
+    },
+    {
+      "text": "Comparați numerele 236 780 și 236 800. Care relație este corectă?",
+      "points": 10,
+      "explanation": "Numerele coincid până la cifra sutelor. Deoarece 7 sute < 8 sute, avem 236 780 < 236 800.",
+      "options": [
+        {
+          "text": "236 780 > 236 800",
+          "is_correct": false,
+          "id": "d18e6e78-91ec-48a3-853a-cb536f55bc87"
+        },
+        {
+          "text": "236 780 = 236 800",
+          "is_correct": false,
+          "id": "05265faa-7866-4d57-baa0-27ef08e8f766"
+        },
+        {
+          "text": "236 780 < 236 800",
+          "is_correct": true,
+          "id": "31b53dc0-10e1-4e5c-a6fe-9fceed7be520"
+        },
+        {
+          "text": "Nu se pot compara",
+          "is_correct": false,
+          "id": "8e9360cc-fe9f-4e73-a336-bc9f15687c53"
+        }
+      ],
+      "id": "116bdae6-0506-4e72-883f-5ddc83c5bf78"
+    },
+    {
+      "text": "Care dintre numerele următoare este cel mai mare?",
+      "points": 10,
+      "explanation": "12 020 are cinci cifre, iar celelalte au câte patru cifre. Orice număr natural de cinci cifre este mai mare decât unul de patru cifre.",
+      "options": [
+        {
+          "text": "2 021",
+          "is_correct": false,
+          "id": "8aa0371b-4036-4811-8bc6-7cd8292255c4"
+        },
+        {
+          "text": "2 102",
+          "is_correct": false,
+          "id": "f39d5baa-1da4-42e0-8789-a465c8e2d6d6"
+        },
+        {
+          "text": "2 012",
+          "is_correct": false,
+          "id": "0a3544c5-5839-49be-a65e-b46e67e9d132"
+        },
+        {
+          "text": "12 020",
+          "is_correct": true,
+          "id": "b9b10b29-6ee2-486d-9a3d-91f5c5c8ee7a"
+        }
+      ],
+      "id": "b19e62be-4db3-49f3-ba45-f8d015eed553"
+    },
+    {
+      "text": "Care șir conține numerele 1 234, 1 342, 2 314, 2 143 și 4 321 în ordine crescătoare?",
+      "points": 10,
+      "explanation": "Comparăm mai întâi miile, apoi sutele: 1 234 < 1 342 < 2 143 < 2 314 < 4 321.",
+      "options": [
+        {
+          "text": "1 234, 1 342, 2 143, 2 314, 4 321",
+          "is_correct": true,
+          "id": "190a5040-b322-4485-bc06-ba0ea5129826"
+        },
+        {
+          "text": "1 342, 1 234, 2 143, 2 314, 4 321",
+          "is_correct": false,
+          "id": "0752a62a-cdd8-44f9-9241-41223187cfbf"
+        },
+        {
+          "text": "4 321, 2 314, 2 143, 1 342, 1 234",
+          "is_correct": false,
+          "id": "94019eb1-416b-4ffe-b87e-638eef1a0649"
+        },
+        {
+          "text": "1 234, 2 143, 1 342, 2 314, 4 321",
+          "is_correct": false,
+          "id": "ffc88c91-92d4-4ea6-999d-c8b752b28ad5"
+        }
+      ],
+      "id": "ae86edf5-da11-43e9-954a-155ce5e1b849"
+    },
+    {
+      "text": "Care este ordinea descrescătoare a numerelor 9 502, 9 520, 9 250 și 9 052?",
+      "points": 10,
+      "explanation": "Comparând cifrele de la stânga la dreapta, obținem 9 520 > 9 502 > 9 250 > 9 052.",
+      "options": [
+        {
+          "text": "9 052, 9 250, 9 502, 9 520",
+          "is_correct": false,
+          "id": "792b9871-c5f1-4159-9f29-25e063e8a9e5"
+        },
+        {
+          "text": "9 520, 9 502, 9 250, 9 052",
+          "is_correct": true,
+          "id": "82aceda1-524e-4caf-9eb4-2db9e61f5b54"
+        },
+        {
+          "text": "9 502, 9 520, 9 250, 9 052",
+          "is_correct": false,
+          "id": "3d14cc09-eba0-433f-9306-43e012c92848"
+        },
+        {
+          "text": "9 520, 9 250, 9 502, 9 052",
+          "is_correct": false,
+          "id": "38e93ded-baae-4645-a40c-9f1b5d17e4d0"
+        }
+      ],
+      "id": "d3a45767-59a1-4df2-9500-c0a6e5536486"
+    },
+    {
+      "text": "Care este predecesorul numărului 330?",
+      "points": 10,
+      "explanation": "Predecesorul unui număr natural este cu o unitate mai mic: 330 − 1 = 329.",
+      "options": [
+        {
+          "text": "328",
+          "is_correct": false,
+          "id": "72158f58-f61b-4ded-883d-706ed73c32a5"
+        },
+        {
+          "text": "329",
+          "is_correct": true,
+          "id": "cd750154-228c-4c03-8dd4-5b68b5088a17"
+        },
+        {
+          "text": "330",
+          "is_correct": false,
+          "id": "333ea1d0-41bf-4d95-aa1d-2d844e07a0ae"
+        },
+        {
+          "text": "331",
+          "is_correct": false,
+          "id": "b9370613-a35c-44e5-8c49-4b639db0b4fe"
+        }
+      ],
+      "id": "16591bfc-956c-4e4c-8375-60a1d7b3c4ba"
+    },
+    {
+      "text": "Care este succesorul numărului 13 999?",
+      "points": 10,
+      "explanation": "Succesorul este cu o unitate mai mare: 13 999 + 1 = 14 000.",
+      "options": [
+        {
+          "text": "13 998",
+          "is_correct": false,
+          "id": "dad446f1-d627-481e-96e2-be18b28491f6"
+        },
+        {
+          "text": "13 999",
+          "is_correct": false,
+          "id": "897cda40-5d40-4ff8-98ca-211eb5f3b1a4"
+        },
+        {
+          "text": "14 000",
+          "is_correct": true,
+          "id": "8353ef7f-5452-4fe1-9a24-ec5845813b57"
+        },
+        {
+          "text": "14 001",
+          "is_correct": false,
+          "id": "b9337092-ca87-4a93-8c1c-c3279f0b5974"
+        }
+      ],
+      "id": "06fecc3c-c3f9-492b-a091-511b88298086"
+    },
+    {
+      "text": "Care este cea mai mică cifră a pentru care numărul 353a17 este mai mare decât 353473?",
+      "points": 10,
+      "explanation": "Primele trei cifre sunt egale. Pentru ca 353a17 > 353473, trebuie ca a > 4. Cea mai mică cifră posibilă este 5.",
+      "options": [
+        {
+          "text": "4",
+          "is_correct": false,
+          "id": "8a1393ce-f00b-409a-b01c-81f289a63bb5"
+        },
+        {
+          "text": "5",
+          "is_correct": true,
+          "id": "c6424792-2eae-41bf-8aed-2af59b242618"
+        },
+        {
+          "text": "6",
+          "is_correct": false,
+          "id": "0b41b913-ede9-42a1-87fe-7a7104692cec"
+        },
+        {
+          "text": "9",
+          "is_correct": false,
+          "id": "e254ed8a-0242-47c5-a481-ca30757d0d6c"
+        }
+      ],
+      "id": "91d06152-9c1a-4030-8285-71b17460a15a"
+    },
+    {
+      "text": "Aproximați prin lipsă, la ordinul zecilor, numărul 124 367.",
+      "points": 10,
+      "explanation": "La aproximarea prin lipsă la zeci păstrăm cifrele până la zeci și înlocuim unitățile cu 0: 124 360.",
+      "options": [
+        {
+          "text": "124 360",
+          "is_correct": true,
+          "id": "f2548d19-5ef8-4a17-a067-5968416024d6"
+        },
+        {
+          "text": "124 370",
+          "is_correct": false,
+          "id": "e92e4fdb-68a6-442c-8f74-bf6f1211fd8a"
+        },
+        {
+          "text": "124 300",
+          "is_correct": false,
+          "id": "2b43a93c-5eba-49bb-8a1c-02468ffdab71"
+        },
+        {
+          "text": "124 367",
+          "is_correct": false,
+          "id": "52306171-9d62-4e65-96ce-d4165f666032"
+        }
+      ],
+      "id": "4f11f444-26dc-4522-bb66-ccfb7280e197"
+    },
+    {
+      "text": "Aproximați prin lipsă, la ordinul sutelor, numărul 124 367.",
+      "points": 10,
+      "explanation": "Păstrăm cifrele până la sute și înlocuim zecile și unitățile cu 0: 124 300.",
+      "options": [
+        {
+          "text": "124 000",
+          "is_correct": false,
+          "id": "22d704d6-a7c2-4de3-b99f-9df18f390f46"
+        },
+        {
+          "text": "124 300",
+          "is_correct": true,
+          "id": "329bbb86-eea8-42f7-8ec4-1b959363bb52"
+        },
+        {
+          "text": "124 400",
+          "is_correct": false,
+          "id": "5dfc31c6-7c9f-4dc8-b067-f41ef1ecfd36"
+        },
+        {
+          "text": "124 360",
+          "is_correct": false,
+          "id": "7786f5a9-1b6a-45dd-a0e4-dd39c0996c80"
+        }
+      ],
+      "id": "6a4ac528-0e37-4fa1-b32c-ee6a084e0784"
+    },
+    {
+      "text": "Aproximați prin lipsă, la ordinul miilor, numărul 124 367.",
+      "points": 10,
+      "explanation": "La aproximarea prin lipsă la mii păstrăm 124 de mii și înlocuim ultimele trei cifre cu 0: 124 000.",
+      "options": [
+        {
+          "text": "120 000",
+          "is_correct": false,
+          "id": "63281767-2716-4d89-9e08-22cac89eb18c"
+        },
+        {
+          "text": "124 000",
+          "is_correct": true,
+          "id": "5883da70-9b33-45e8-8da0-0ccbb76c9200"
+        },
+        {
+          "text": "125 000",
+          "is_correct": false,
+          "id": "9cc0e086-abb8-4221-b037-c329f7c8af85"
+        },
+        {
+          "text": "124 300",
+          "is_correct": false,
+          "id": "035519fb-b455-4f6f-bc29-ad56acdafcfc"
+        }
+      ],
+      "id": "c8c2cbe4-fbb1-4eab-a830-db2c6c840a46"
+    },
+    {
+      "text": "Aproximați prin adaos, la ordinul zecilor, numărul 124 367.",
+      "points": 10,
+      "explanation": "Cel mai mic multiplu de 10 mai mare decât 124 367 este 124 370.",
+      "options": [
+        {
+          "text": "124 360",
+          "is_correct": false,
+          "id": "2292b93d-1b21-4abd-bfd2-9801c69bff98"
+        },
+        {
+          "text": "124 367",
+          "is_correct": false,
+          "id": "b56ab2c2-e556-48b7-b059-79c87082c5ea"
+        },
+        {
+          "text": "124 370",
+          "is_correct": true,
+          "id": "21caf75c-c083-40a8-a1c7-bef32d4bdd2e"
+        },
+        {
+          "text": "124 400",
+          "is_correct": false,
+          "id": "bbd60a28-2bf7-4580-9f31-1a5635cce9fe"
+        }
+      ],
+      "id": "f3b56e12-b7fd-4991-b052-a39e590166a2"
+    },
+    {
+      "text": "Aproximați prin adaos, la ordinul sutelor, numărul 124 367.",
+      "points": 10,
+      "explanation": "Cel mai mic multiplu de 100 mai mare decât numărul dat este 124 400.",
+      "options": [
+        {
+          "text": "124 300",
+          "is_correct": false,
+          "id": "c9b1272a-65e6-4541-9334-7384b0f3f7db"
+        },
+        {
+          "text": "124 370",
+          "is_correct": false,
+          "id": "c30a287b-0146-4f26-a4ad-f41fa80c4ec9"
+        },
+        {
+          "text": "124 400",
+          "is_correct": true,
+          "id": "cac72c63-4874-42c4-806b-b4d41e9d40bd"
+        },
+        {
+          "text": "125 000",
+          "is_correct": false,
+          "id": "5356d466-5091-46d9-bedb-ffac09fd9c96"
+        }
+      ],
+      "id": "aa4a19cb-def5-4829-8530-8b138ab17967"
+    },
+    {
+      "text": "Aproximați prin adaos, la ordinul miilor, numărul 124 367.",
+      "points": 10,
+      "explanation": "Cel mai mic multiplu de 1 000 mai mare decât 124 367 este 125 000.",
+      "options": [
+        {
+          "text": "124 000",
+          "is_correct": false,
+          "id": "fd2f5f0a-bf8c-4f77-b577-4c461656e700"
+        },
+        {
+          "text": "124 400",
+          "is_correct": false,
+          "id": "43780242-2ae5-4e91-b78f-78255af51e42"
+        },
+        {
+          "text": "125 000",
+          "is_correct": true,
+          "id": "7fdd2134-126e-486b-a54e-d3ab43996cf5"
+        },
+        {
+          "text": "130 000",
+          "is_correct": false,
+          "id": "c5fb3abe-a4ca-4d13-b049-833d9da17a40"
+        }
+      ],
+      "id": "784d6d60-8d57-4c17-b6f0-9c90ab8c8384"
+    },
+    {
+      "text": "Rotunjiți numărul 892 524 la ordinul zecilor.",
+      "points": 10,
+      "explanation": "Cifra unităților este 4, mai mică decât 5, deci rotunjim în jos: 892 520.",
+      "options": [
+        {
+          "text": "892 500",
+          "is_correct": false,
+          "id": "a05b826a-e9b2-4914-96ed-fcf48a4c61f0"
+        },
+        {
+          "text": "892 520",
+          "is_correct": true,
+          "id": "26a59470-a9d1-4cc3-8ae8-2f87767f2891"
+        },
+        {
+          "text": "892 530",
+          "is_correct": false,
+          "id": "31c792b6-080c-4401-b9b6-7f3584616546"
+        },
+        {
+          "text": "893 000",
+          "is_correct": false,
+          "id": "1d2ecbbf-a141-466f-8854-947e0f44912f"
+        }
+      ],
+      "id": "7b9320d4-37ce-4528-8905-5e71449b809e"
+    },
+    {
+      "text": "Rotunjiți numărul 892 524 la ordinul sutelor.",
+      "points": 10,
+      "explanation": "Cifra zecilor este 2, mai mică decât 5, deci cifra sutelor rămâne 5: 892 500.",
+      "options": [
+        {
+          "text": "892 500",
+          "is_correct": true,
+          "id": "857afe1c-e4b7-43a9-b50a-95775e159fc0"
+        },
+        {
+          "text": "892 520",
+          "is_correct": false,
+          "id": "7e7e7e1e-2c91-4ddf-9d2f-fb9d64fd8e41"
+        },
+        {
+          "text": "892 600",
+          "is_correct": false,
+          "id": "bf897648-f765-4fce-a22d-e0d2f047bf83"
+        },
+        {
+          "text": "893 000",
+          "is_correct": false,
+          "id": "ac6fbd02-dc8a-4024-a598-12d327ecfa89"
+        }
+      ],
+      "id": "e549eda2-bd63-446e-ab9a-f9dffe13b295"
+    },
+    {
+      "text": "Rotunjiți numărul 892 524 la ordinul miilor.",
+      "points": 10,
+      "explanation": "Cifra sutelor este 5, deci mărim cifra miilor cu o unitate: 892 524 se rotunjește la 893 000.",
+      "options": [
+        {
+          "text": "892 000",
+          "is_correct": false,
+          "id": "b69a41b1-e4cb-40b9-94e9-478dd5c4d1f9"
+        },
+        {
+          "text": "892 500",
+          "is_correct": false,
+          "id": "b57b2618-27e8-4624-b134-6ad9ed446bc9"
+        },
+        {
+          "text": "893 000",
+          "is_correct": true,
+          "id": "2de9c287-b4a0-42f0-9563-65c464b89f82"
+        },
+        {
+          "text": "900 000",
+          "is_correct": false,
+          "id": "bb9c91d0-e6cf-4ecf-8143-f1d6dba950f0"
+        }
+      ],
+      "id": "92876221-d4fb-44a2-b4b2-b60778264b7f"
+    },
+    {
+      "text": "Rotunjiți numărul 892 524 la ordinul zecilor de mii.",
+      "points": 10,
+      "explanation": "Cifra miilor este 2, mai mică decât 5, deci păstrăm cifra zecilor de mii și obținem 890 000.",
+      "options": [
+        {
+          "text": "800 000",
+          "is_correct": false,
+          "id": "bb4c7585-87c8-4ad9-9302-3bc056b086d1"
+        },
+        {
+          "text": "890 000",
+          "is_correct": true,
+          "id": "3db10d37-0165-4739-ab1c-33bf6ac625d6"
+        },
+        {
+          "text": "893 000",
+          "is_correct": false,
+          "id": "dc5eea3d-c868-484f-9125-7c1c1a9bd94a"
+        },
+        {
+          "text": "900 000",
+          "is_correct": false,
+          "id": "c3daeb5c-7058-4a7e-8f59-b63757e2580d"
+        }
+      ],
+      "id": "8cdfd86d-d6e6-42a9-9a19-f992cb11bda4"
+    },
+    {
+      "text": "Rotunjiți numărul 587 321 la ordinul sutelor.",
+      "points": 10,
+      "explanation": "Cifra zecilor este 2, deci rotunjim în jos la 587 300.",
+      "options": [
+        {
+          "text": "587 000",
+          "is_correct": false,
+          "id": "1d4b814f-ddc4-40c6-b3f0-1be07c7d6b74"
+        },
+        {
+          "text": "587 300",
+          "is_correct": true,
+          "id": "aead7825-9016-4570-bf94-141ba7869354"
+        },
+        {
+          "text": "587 400",
+          "is_correct": false,
+          "id": "06ac3a93-397f-4ccf-aba5-cad335c5a94f"
+        },
+        {
+          "text": "588 000",
+          "is_correct": false,
+          "id": "0648b4ee-a457-46cc-9fd3-bcd89cbb92b4"
+        }
+      ],
+      "id": "1295b9d3-1a83-459f-86f9-1a712a1e2eb7"
+    },
+    {
+      "text": "Rotunjiți numărul 587 321 la ordinul miilor.",
+      "points": 10,
+      "explanation": "Cifra sutelor este 3, mai mică decât 5, deci rezultatul este 587 000.",
+      "options": [
+        {
+          "text": "580 000",
+          "is_correct": false,
+          "id": "54d7da4f-9b54-46e2-b375-6567d1bbad33"
+        },
+        {
+          "text": "587 000",
+          "is_correct": true,
+          "id": "e1880191-d2df-4424-ade7-ba640631d55c"
+        },
+        {
+          "text": "587 300",
+          "is_correct": false,
+          "id": "b1b6c687-8d6e-4278-a1b8-a92e787b8e7e"
+        },
+        {
+          "text": "588 000",
+          "is_correct": false,
+          "id": "acc75e57-497a-49db-a695-43b4135cd7e6"
+        }
+      ],
+      "id": "f34b370f-f6bb-41aa-a2b2-52f5513daa1e"
+    },
+    {
+      "text": "Care dintre numerele următoare se rotunjește la 13 500, la ordinul sutelor?",
+      "points": 10,
+      "explanation": "Numerele de la 13 450 până la 13 549 se rotunjesc la 13 500. Dintre variante, 13 546 aparține acestui interval.",
+      "options": [
+        {
+          "text": "13 449",
+          "is_correct": false,
+          "id": "bcb2a825-ecf2-42ad-af3c-96f0486ca352"
+        },
+        {
+          "text": "13 546",
+          "is_correct": true,
+          "id": "ecbba956-8e15-4ce0-8ca6-792a86d05a22"
+        },
+        {
+          "text": "13 550",
+          "is_correct": false,
+          "id": "7d8ccc5e-5f47-4722-afca-f8928035926d"
+        },
+        {
+          "text": "13 604",
+          "is_correct": false,
+          "id": "5722e31e-6974-43b9-8782-b30d7d1fa6ba"
+        }
+      ],
+      "id": "5f74f9c5-d3c9-44c8-8a3c-fe6d7bbdf416"
+    },
+    {
+      "text": "Câte numere naturale de trei cifre se rotunjesc la 400, la ordinul sutelor?",
+      "points": 10,
+      "explanation": "Se rotunjesc la 400 toate numerele de la 350 la 449, inclusiv. Numărul lor este 449 − 350 + 1 = 100.",
+      "options": [
+        {
+          "text": "50",
+          "is_correct": false,
+          "id": "d41a828a-f216-4897-98b0-d4b4f8bf74f1"
+        },
+        {
+          "text": "99",
+          "is_correct": false,
+          "id": "4cc60ef5-3a75-4282-bb7b-a7eeb64484a0"
+        },
+        {
+          "text": "100",
+          "is_correct": true,
+          "id": "79bc31ab-812a-48c5-b8c1-4b771d3ba897"
+        },
+        {
+          "text": "101",
+          "is_correct": false,
+          "id": "e187940d-78eb-4c2e-8ed9-856dace7aa73"
+        }
+      ],
+      "id": "aee2a64b-036d-44c5-bac2-a331480a86d8"
+    },
+    {
+      "text": "Estimând fiecare termen la ordinul sutelor, care este cea mai bună estimare pentru suma 398 + 603?",
+      "points": 10,
+      "explanation": "398 se rotunjește la 400, iar 603 la 600. Suma estimată este 400 + 600 = 1 000.",
+      "options": [
+        {
+          "text": "900",
+          "is_correct": false,
+          "id": "27cbe3c1-2c3b-4499-840f-c92b56ce482b"
+        },
+        {
+          "text": "1 000",
+          "is_correct": true,
+          "id": "68e48387-6459-49ed-94a3-0afa4d5acc93"
+        },
+        {
+          "text": "1 100",
+          "is_correct": false,
+          "id": "25b62c10-9fed-4e13-a16a-986b5a9b7288"
+        },
+        {
+          "text": "10 000",
+          "is_correct": false,
+          "id": "23c9909b-502d-448a-bddd-c615f7b14fb3"
+        }
+      ],
+      "id": "3f7262d5-b967-4084-b6a5-3f554b994609"
+    },
+    {
+      "text": "Plasați cifra 7 între două cifre ale numărului 658 234 astfel încât numărul obținut să fie cât mai mic. Care este rezultatul?",
+      "points": 10,
+      "explanation": "Pentru un număr cât mai mic, 7 se așază după 5 și înainte de 8. Astfel obținem 6 578 234.",
+      "options": [
+        {
+          "text": "6 758 234",
+          "is_correct": false,
+          "id": "6ec10c50-9ac7-4e2c-90c5-7992664d85a0"
+        },
+        {
+          "text": "6 587 234",
+          "is_correct": false,
+          "id": "4f13e6dc-eb2d-4075-ab9a-ce973a9c1a18"
+        },
+        {
+          "text": "6 578 234",
+          "is_correct": true,
+          "id": "1ea24550-53e5-4c92-9c8f-6b7da176af84"
+        },
+        {
+          "text": "6 582 374",
+          "is_correct": false,
+          "id": "61e9562e-a957-4630-8d80-26e13c62264f"
+        }
+      ],
+      "id": "9080a37c-79c8-405b-b607-0ee66c990729"
+    },
+    {
+      "text": "Plasați cifra 5 între două cifre ale numărului 269 317 astfel încât numărul obținut să fie cât mai mare. Care este rezultatul?",
+      "points": 10,
+      "explanation": "Comparăm toate pozițiile permise dintre cifre. Cel mai mare rezultat se obține așezând cifra 5 între 9 și 3: 2 695 317.",
+      "options": [
+        {
+          "text": "2 569 317",
+          "is_correct": false,
+          "id": "fc6eee36-3cc3-47ba-a318-fdc136c2bcf4"
+        },
+        {
+          "text": "2 659 317",
+          "is_correct": false,
+          "id": "3f92ca7d-bd94-42c0-b9fe-3cc4bf52f95e"
+        },
+        {
+          "text": "2 695 317",
+          "is_correct": true,
+          "id": "b8735828-651a-443f-aa24-7b153db7a320"
+        },
+        {
+          "text": "2 693 517",
+          "is_correct": false,
+          "id": "cdfac0f5-b904-4849-bbd0-09de2ebca40d"
+        }
+      ],
+      "id": "cf439f0c-4ffb-4e91-8329-9617aec4876b"
+    },
+    {
+      "text": "Ștergeți o cifră din numărul 852 374 astfel încât numărul rămas să fie cât mai mare. Ce număr obțineți?",
+      "points": 10,
+      "explanation": "Pentru a maximiza numărul, ștergem cifra 2, deoarece păstrăm prefixul cel mai mare 85 și obținem 85 374.",
+      "options": [
+        {
+          "text": "52 374",
+          "is_correct": false,
+          "id": "2b801679-620b-475c-b3fb-ee9d6e64bb07"
+        },
+        {
+          "text": "82 374",
+          "is_correct": false,
+          "id": "d5f694fb-4d1e-4a49-a8f2-6af9bd2f4765"
+        },
+        {
+          "text": "85 374",
+          "is_correct": true,
+          "id": "40e0c8af-cc17-44f1-8522-a8dabf72d96e"
+        },
+        {
+          "text": "85 237",
+          "is_correct": false,
+          "id": "02f9c249-9271-4684-abe7-b94b11e0919e"
+        }
+      ],
+      "id": "2ca82c45-01fd-48cb-80a6-89535b65bd67"
+    },
+    {
+      "text": "Care este cel mai mic număr natural de trei cifre distincte?",
+      "points": 10,
+      "explanation": "Cifra sutelor trebuie să fie cea mai mică nenulă, adică 1. La zeci alegem 0, iar la unități cea mai mică cifră rămasă, 2. Numărul este 102.",
+      "options": [
+        {
+          "text": "100",
+          "is_correct": false,
+          "id": "5194b11d-1a70-4dd7-a9d4-2c0c6f5bff24"
+        },
+        {
+          "text": "101",
+          "is_correct": false,
+          "id": "f7a20446-9989-4a16-9401-881475d3822d"
+        },
+        {
+          "text": "102",
+          "is_correct": true,
+          "id": "8978ff41-0f0a-4f1a-8664-542af5d550e5"
+        },
+        {
+          "text": "123",
+          "is_correct": false,
+          "id": "8732bc71-89ed-454d-924a-ad182e6fcec3"
+        }
+      ],
+      "id": "4033b4dc-ddf0-4a6b-9501-e902876edf3a"
+    },
+    {
+      "text": "Care este cel mai mare număr natural de trei cifre distincte?",
+      "points": 10,
+      "explanation": "Alegem în ordine descrescătoare cele mai mari trei cifre distincte: 9, 8 și 7. Obținem 987.",
+      "options": [
+        {
+          "text": "999",
+          "is_correct": false,
+          "id": "d42aa298-d65a-4e6a-b5da-3df3693351e5"
+        },
+        {
+          "text": "989",
+          "is_correct": false,
+          "id": "45199954-8a92-40d6-a24b-85ab3e7d4203"
+        },
+        {
+          "text": "987",
+          "is_correct": true,
+          "id": "1bf08a51-08b7-4650-a180-3234ebc4bdca"
+        },
+        {
+          "text": "978",
+          "is_correct": false,
+          "id": "d9b9d6af-13e7-45e1-9d29-d2394a813a4e"
+        }
+      ],
+      "id": "b1af6093-dcca-4851-83d6-24a07a4a1bf1"
+    },
+    {
+      "text": "Care este cel mai mic număr de forma a2b3c4, dacă toate cele șase cifre sunt distincte?",
+      "points": 10,
+      "explanation": "Pentru cifra a alegem cea mai mică cifră nenulă diferită de 2, 3 și 4: a = 1. Apoi alegem b = 0 și cea mai mică cifră disponibilă pentru c, adică 5. Rezultă 120 354.",
+      "options": [
+        {
+          "text": "102 354",
+          "is_correct": false,
+          "id": "10d2c8f5-307c-4155-82c9-d2d70f8d80d2"
+        },
+        {
+          "text": "120 354",
+          "is_correct": true,
+          "id": "aa18f9c3-8ed1-430d-95f8-607dd39ad981"
+        },
+        {
+          "text": "120 345",
+          "is_correct": false,
+          "id": "e59d7984-c4aa-4b25-8af8-3e664c09eeb7"
+        },
+        {
+          "text": "125 304",
+          "is_correct": false,
+          "id": "6c610b0a-e309-417c-8ea4-a765b6740497"
+        }
+      ],
+      "id": "37f82ba1-cbfa-4ac4-8980-77323c7de5a2"
+    },
+    {
+      "text": "O bibliotecă are 1 987 de cărți într-o sală și 3 012 cărți în alta. Estimând fiecare număr la ordinul miilor, aproximativ câte cărți sunt în total?",
+      "points": 10,
+      "explanation": "1 987 se rotunjește la 2 000, iar 3 012 la 3 000. Estimarea totalului este 2 000 + 3 000 = 5 000 de cărți.",
+      "options": [
+        {
+          "text": "4 000",
+          "is_correct": false,
+          "id": "580b701c-51cf-457c-a167-a0c6f4140df7"
+        },
+        {
+          "text": "5 000",
+          "is_correct": true,
+          "id": "e20d7063-9a1e-41f2-a82e-482b9c00811f"
+        },
+        {
+          "text": "6 000",
+          "is_correct": false,
+          "id": "6f7920d3-4a5b-4110-8073-59d4e9b5c081"
+        },
+        {
+          "text": "50 000",
+          "is_correct": false,
+          "id": "f6ac794a-3f24-400d-92f3-d080a6993dd0"
+        }
+      ],
+      "id": "8c0150bb-fa85-4257-9812-f26cc7a1617c"
+    },
+    {
+      "text": "Un depozit avea 7 984 de cutii și a trimis 4 031. Estimând fiecare număr la ordinul miilor, aproximativ câte cutii au rămas?",
+      "points": 10,
+      "explanation": "7 984 se rotunjește la 8 000, iar 4 031 la 4 000. Diferența estimată este 8 000 − 4 000 = 4 000.",
+      "options": [
+        {
+          "text": "3 000",
+          "is_correct": false,
+          "id": "fa0e2270-0124-4adf-bdc3-a7db392834d5"
+        },
+        {
+          "text": "4 000",
+          "is_correct": true,
+          "id": "9d87df3d-1e0b-4186-8f73-694fff21dd46"
+        },
+        {
+          "text": "5 000",
+          "is_correct": false,
+          "id": "027e954c-3dc4-42de-954d-9f8da2818861"
+        },
+        {
+          "text": "12 000",
+          "is_correct": false,
+          "id": "d6581569-0ab2-4ab8-9ce8-c09e4d8b160f"
+        }
+      ],
+      "id": "f3b4a620-fbe2-4293-883b-4ef4ac6a93dd"
+    },
+    {
+      "text": "De câte ori se folosește cifra 3 în scrierea numerelor naturale de la 1 la 100?",
+      "points": 10,
+      "explanation": "Cifra 3 apare de 10 ori la unități (3, 13, ..., 93) și de 10 ori la zeci (30–39). În numărul 33 o numărăm de două ori, corect pentru fiecare poziție. Totalul este 20.",
+      "options": [
+        {
+          "text": "10",
+          "is_correct": false,
+          "id": "72ab0b26-f14b-4590-b03b-32b7412ff525"
+        },
+        {
+          "text": "11",
+          "is_correct": false,
+          "id": "e853eb34-d564-4839-8b5b-201196ca6c5a"
+        },
+        {
+          "text": "19",
+          "is_correct": false,
+          "id": "3229d10e-2095-4899-b445-1221c202aedf"
+        },
+        {
+          "text": "20",
+          "is_correct": true,
+          "id": "93aa2551-ca8e-472e-8045-fd816579ae20"
+        }
+      ],
+      "id": "aa8d4e79-f8c6-46ef-a23e-74770441650d"
+    },
+    {
+      "text": "De câte ori se folosește cifra 1 în scrierea numerelor naturale de la 1 la 1 000?",
+      "points": 10,
+      "explanation": "Între 000 și 999, cifra 1 apare de câte 100 de ori pe fiecare dintre cele trei poziții, deci de 300 de ori. În 1 000 mai apare o dată. Total: 301.",
+      "options": [
+        {
+          "text": "300",
+          "is_correct": false,
+          "id": "4e17223e-046e-407f-a19c-a2c1c65dfa62"
+        },
+        {
+          "text": "301",
+          "is_correct": true,
+          "id": "eb7393e1-92bf-4fbe-a542-8e51bd546348"
+        },
+        {
+          "text": "302",
+          "is_correct": false,
+          "id": "c75d10d6-8183-415c-be49-82df4d464252"
+        },
+        {
+          "text": "1 000",
+          "is_correct": false,
+          "id": "c416474f-93c0-4d42-a6e8-8187ad3d977d"
+        }
+      ],
+      "id": "45477231-bba7-4c79-899f-db784fade126"
+    }
+  ],
+  "id": "b5308167-d4bb-4c2f-847e-95ec8d6fbe6d"
 }

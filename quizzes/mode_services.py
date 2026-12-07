@@ -4,6 +4,7 @@ from django.db import transaction
 from django.db.models import Prefetch
 
 from accounts.services import award_quiz_xp
+from accounts.models import Profile
 from accounts.utils import get_or_create_profile
 from battlepass.services import grant_tier_rewards
 
@@ -92,6 +93,8 @@ def get_in_progress_session(user, topic: Quiz):
 
 @transaction.atomic
 def start_or_resume_generated_session(user, topic: Quiz) -> GeneratedQuizSession:
+    profile = get_or_create_profile(user)
+    Profile.objects.select_for_update().get(pk=profile.pk)
     existing = get_in_progress_session(user, topic)
     if existing:
         return existing
@@ -118,11 +121,16 @@ def get_session_item(session: GeneratedQuizSession, index: int):
     return session.items.filter(order=index).select_related("question").first()
 
 
+@transaction.atomic
 def submit_generated_answer(
     session: GeneratedQuizSession,
     item: GeneratedQuizSessionQuestion,
     option_id: int,
 ) -> bool:
+    session = GeneratedQuizSession.objects.select_for_update().get(pk=session.pk)
+    if session.status != GeneratedQuizSession.STATUS_IN_PROGRESS:
+        raise TopicModeError('Sesiunea este deja finalizată.')
+    item = GeneratedQuizSessionQuestion.objects.select_for_update().get(pk=item.pk, session=session)
     if item.selected_option_id is not None:
         raise TopicModeError("Ai răspuns deja la această întrebare.")
 
@@ -158,6 +166,9 @@ def session_is_complete(session: GeneratedQuizSession) -> bool:
 
 @transaction.atomic
 def complete_generated_session(session: GeneratedQuizSession) -> dict:
+    profile = get_or_create_profile(session.user)
+    profile = Profile.objects.select_for_update().get(pk=profile.pk)
+    session = GeneratedQuizSession.objects.select_for_update().get(pk=session.pk)
     if session.status == GeneratedQuizSession.STATUS_COMPLETED:
         raise TopicModeError("Sesiunea este deja finalizată.")
     if not session_is_complete(session):
@@ -174,7 +185,6 @@ def complete_generated_session(session: GeneratedQuizSession) -> dict:
             progress.xp_awarded = True
             progress.save(update_fields=["xp_awarded"])
 
-    profile = get_or_create_profile(session.user)
     leveled_up = False
     new_rewards = []
     new_level = profile.level
@@ -1070,11 +1080,8 @@ def build_training_payload(
         options = list(question.options.all())
         correct_option = next((o for o in options if o.is_correct), None)
         is_vector = question.question_type == Question.TYPE_VECTOR_WORKBENCH
-        if is_vector:
-            from .vector_workbench import public_config
-            interactive = public_config(question.interactive_data)
-        else:
-            interactive = question.interactive_data
+        from .public_config import config
+        interactive = config(question, solved=status == UserQuestionProgress.TRAINING_CORRECT)
         payload_questions.append(
             {
                 "id": question.id,
