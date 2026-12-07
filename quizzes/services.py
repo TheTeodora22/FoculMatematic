@@ -1,3 +1,8 @@
+import hashlib
+import json
+
+from django.db import transaction
+from accounts.models import Profile
 from accounts.services import award_quiz_xp
 from accounts.utils import get_or_create_profile
 from battlepass.services import grant_tier_rewards
@@ -11,7 +16,8 @@ class QuizSubmitError(Exception):
         super().__init__(message)
 
 
-def submit_quiz_attempt(user, quiz, answers_by_question_id: dict):
+@transaction.atomic
+def submit_quiz_attempt(user, quiz, answers_by_question_id: dict, submission_key=None):
     """
     Validează și salvează o încercare quiz.
     answers_by_question_id: {question_id (int): option_id (int)}
@@ -56,11 +62,32 @@ def submit_quiz_attempt(user, quiz, answers_by_question_id: dict):
             score += q.points
         pending_answers.append((q, option_id, is_correct))
 
+    # Serialize submissions for this user, including concurrent requests on PostgreSQL.
+    profile = get_or_create_profile(user)
+    profile = Profile.objects.select_for_update().get(pk=profile.pk)
+    canonical_answers = {str(q.pk): option_id for q, option_id, _ in pending_answers}
+    if submission_key is None:
+        submission_key = hashlib.sha256(
+            json.dumps(canonical_answers, sort_keys=True).encode()
+        ).hexdigest()
+    if not isinstance(submission_key, str) or not 1 <= len(submission_key) <= 64:
+        raise QuizSubmitError("Cheie de trimitere invalidă.")
+    existing = QuizAttempt.objects.filter(
+        user=user, quiz=quiz, submission_key=submission_key,
+    ).first()
+    if existing:
+        previous = {str(a.question_id): a.selected_option_id for a in existing.answers.all()}
+        if previous != canonical_answers:
+            raise QuizSubmitError("Această trimitere a fost deja salvată cu alte răspunsuri.")
+        return {"attempt": existing, "xp_gained": 0, "leveled_up": False,
+                "new_level": None, "new_rewards": []}
+
     attempt = QuizAttempt.objects.create(
         user=user,
         quiz=quiz,
         score=score,
         max_score=max_score,
+        submission_key=submission_key,
     )
     QuizAttemptAnswer.objects.bulk_create(
         [
@@ -85,7 +112,6 @@ def submit_quiz_attempt(user, quiz, answers_by_question_id: dict):
         )
         progress.save(update_fields=["training_status"])
 
-    profile = get_or_create_profile(user)
     xp_gained, leveled_up = award_quiz_xp(profile, score)
     new_rewards = []
     if leveled_up:

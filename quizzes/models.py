@@ -292,6 +292,14 @@ class QuizAttempt(models.Model):
     score = models.IntegerField(default=0)
     max_score = models.IntegerField(default=0)
     created_at = models.DateTimeField(auto_now_add=True)
+    submission_key = models.CharField(max_length=64, null=True, blank=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=["user", "quiz", "submission_key"], name="unique_quiz_submission"
+            ),
+        ]
 
 
 class QuizAttemptAnswer(models.Model):

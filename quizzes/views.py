@@ -1,4 +1,5 @@
 import json
+import uuid
 from .catalog_reorganization import PROGRESSIONS_FILES
 
 PROGRESSIONS_TITLE = "Progresii aritmetice și geometrice. Aplicații"
@@ -365,7 +366,10 @@ def quiz_take(request, pk):
                     return HttpResponseBadRequest("Răspuns invalid.")
 
         try:
-            result = submit_quiz_attempt(request.user, quiz, answers)
+            result = submit_quiz_attempt(
+                request.user, quiz, answers,
+                submission_key=request.POST.get("submission_key") or None,
+            )
         except QuizSubmitError as exc:
             return HttpResponseBadRequest(exc.message)
 
@@ -387,7 +391,8 @@ def quiz_take(request, pk):
     return render(
         request,
         "quizzes/quiz_take.html",
-        {"quiz": quiz, "questions": questions, "can_submit": can_submit},
+        {"quiz": quiz, "questions": questions, "can_submit": can_submit,
+         "submission_key": uuid.uuid4().hex},
     )
 
 

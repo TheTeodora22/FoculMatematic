@@ -17,6 +17,7 @@
 {% else %}
     <form data-ui-form data-status-id="form-submit-status" data-busy-label="Se trimit răspunsurile…" method="post" action="">
         {% csrf_token %}
+        <input type="hidden" name="submission_key" value="{{ submission_key }}">
         {% for question in questions %}
             <fieldset class="card" style="margin-top:1rem;">
                 <legend style="font-weight:600;padding:0 0.25rem;">Întrebarea {{ forloop.counter }}</legend>

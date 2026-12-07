@@ -19,8 +19,10 @@ class AccessibilityTests(SimpleTestCase):
         self.assertEqual(html.count("<main "), 1)
         self.assertLess(html.index("</main>"), html.index("<footer"))
         self.assertIn('id="home-title"', html)
-        self.assertIn('poster="/static/core/img/FMImage.png"', html)
-        self.assertIn("data-motion-toggle hidden", html)
+        # The current home uses a static, labelled SVG instead of a video.
+        self.assertIn('role="img" aria-labelledby="sculpture-title"', html)
+        self.assertIn('<title id="sculpture-title">', html)
+        self.assertNotIn('<video', html)
 
     def test_math_form_does_not_reference_client_error_elements(self):
         from django.template import Template, Context

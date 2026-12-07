@@ -14,7 +14,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-RUN python manage.py collectstatic --noinput
+RUN DEBUG=False SECRET_KEY=build-only-placeholder-not-for-runtime python manage.py collectstatic --noinput
 
 EXPOSE 8000
 

@@ -2515,6 +2515,9 @@
                 throw new Error("Serverul nu a confirmat salvarea. Încearcă din nou.");
             }
             question.status = result.status;
+            if (result.is_correct && selectedOptionId !== null) {
+                question.correctOptionId = selectedOptionId;
+            }
             updateGridCell(questionIndex, question.status);
             if (result.is_correct && result.explanation) {
                 question.explanation = result.explanation;

@@ -15,3 +15,14 @@ def ensure_profile(sender, instance, **kwargs):
 def ensure_dev_users(sender, using, **kwargs):
     if settings.DEBUG:
         call_command("seed_dev_users", database=using, verbosity=0)
+    else:
+        # A copied development database must not retain public credentials.
+        # Preserve accounts whose owners have already changed their passwords.
+        for username, password in (
+            ("demo", "DemoMatematic123!"), ("admin", "AdminMatematic123!"),
+        ):
+            user = User.objects.using(using).filter(username=username).first()
+            if user and user.check_password(password):
+                user.set_unusable_password()
+                user.is_active = False
+                user.save(using=using, update_fields=["password", "is_active"])

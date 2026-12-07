@@ -65,3 +65,11 @@ class DevelopmentAccountTests(TestCase):
         with self.assertRaises(CommandError):
             self.seed()
         self.assertFalse(get_user_model().objects.exists())
+
+    @override_settings(DEBUG=False)
+    def test_production_preserves_admin_with_private_password(self):
+        user = get_user_model().objects.create_superuser('admin', password='Private-password-123!')
+        ensure_dev_users(sender=None, using='default')
+        user.refresh_from_db()
+        self.assertTrue(user.is_active)
+        self.assertTrue(user.check_password('Private-password-123!'))

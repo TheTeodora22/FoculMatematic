@@ -23,8 +23,8 @@ function setup() {
     };
     const context = {
         data: {questions: [
-            {id:1, status:'unanswered', correctOptionId:7},
-            {id:2, status:'unanswered', correctOptionId:8},
+            {id:1, status:'unanswered'},
+            {id:2, status:'unanswered'},
         ]},
         currentIndex:0,
         cardEl: {querySelector(selector) { return selector === '.training-options-form' ? form : null; }},
@@ -116,6 +116,7 @@ test('after a rejected save the same selected answer can be retried successfully
     h.context.persistAnswer=async()=>({status:'correct',is_correct:true});
     await h.submit();
     assert.equal(h.context.data.questions[0].status,'correct');
+    assert.equal(h.context.data.questions[0].correctOptionId,7);
     assert.equal(h.context.data.questions[0].saveError,'');
 });
 

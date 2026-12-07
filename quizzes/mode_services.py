@@ -1079,15 +1079,16 @@ def build_training_payload(
             {
                 "id": question.id,
                 "text": question.text,
-                "explanation": (question.explanation if not is_vector or status == UserQuestionProgress.TRAINING_CORRECT else ""),
+                "explanation": (question.explanation if status == UserQuestionProgress.TRAINING_CORRECT else ""),
                 "type": question.question_type,
                 "format": question.format_tag,
                 "interactive": interactive,
-                "correctOptionId": correct_option.id if correct_option else None,
                 "status": status,
                 "options": [{"id": o.id, "text": o.text} for o in options],
             }
         )
+        if status == UserQuestionProgress.TRAINING_CORRECT and correct_option:
+            payload_questions[-1]["correctOptionId"] = correct_option.id
         if is_vector and status == UserQuestionProgress.TRAINING_CORRECT:
             from .vector_workbench import solved_values
             payload_questions[-1]["solvedValues"] = solved_values(question.interactive_data)

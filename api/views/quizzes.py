@@ -53,7 +53,10 @@ class QuizSubmitView(APIView):
         answers = {int(k): v for k, v in raw_answers.items()}
 
         try:
-            result = submit_quiz_attempt(request.user, quiz, answers)
+            result = submit_quiz_attempt(
+                request.user, quiz, answers,
+                submission_key=request.headers.get("Idempotency-Key"),
+            )
         except QuizSubmitError as exc:
             return Response({"detail": exc.message}, status=status.HTTP_400_BAD_REQUEST)
 
